@@ -1886,8 +1886,9 @@ function refreshD8Mats() {
   const std = tx => new THREE.MeshStandardMaterial({map: tx, roughness: 0.42, metalness: 0.05});
   R3.mats.d8 = R3.geo.d8vals.map(v => std(faceCanvas(st.bg, st.fg, x => {
     x.font = "bold 92px Barlow Condensed, Arial Narrow, sans-serif"; x.textAlign = "center"; x.textBaseline = "middle";
-    x.fillText(String(v), 128, 150);
-    if (v === 6) x.fillRect(104, 196, 48, 8);
+    x.lineJoin = "round"; x.strokeStyle = "#000000"; x.lineWidth = 16; x.strokeText(String(v), 128, 150);
+    x.fillStyle = "#ffffff"; x.fillText(String(v), 128, 150);
+    if (v === 6) { x.fillStyle = "#000000"; x.fillRect(104, 196, 48, 8); }
     x.strokeStyle = accent; x.lineWidth = 6; x.beginPath(); x.moveTo(128, 18); x.lineTo(18, 225); x.lineTo(238, 225); x.closePath(); x.globalAlpha = 0.5; x.stroke();
   })));
   R3.mats.d8sig = id;
