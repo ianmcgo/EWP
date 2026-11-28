@@ -497,8 +497,10 @@ footer a{color:var(--muted)}
   .pr-roster caption{font-family:var(--head);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding-bottom:2px}
   .pr-roster td.n{text-align:left}
   .pr-roster tr.tot td{font-weight:700;background:#f4f4f4}
-  .pr table.st{max-width:4.8in;margin:0 auto}
-  .pr table.st td.n,.pr table.st th:first-child{text-align:left}
+  .pr table.st{margin:0 auto}
+  .pr table.st td.n,.pr table.st td.e,.pr table.st th:nth-child(-n+2){text-align:left}
+  .pr table.st td.n{width:26%;font-weight:700}
+  .pr table.st td.e{font-size:8.5px;line-height:1.3}
   .pr table.st tr.tot td{font-weight:700;background:#f4f4f4}
   .pr-units{display:grid;grid-template-columns:1fr 1fr;gap:6px}
   .pu{break-inside:avoid;border:1px solid #999;border-radius:5px;overflow:hidden}
@@ -1475,12 +1477,15 @@ function openPrintDialog(preset) {
 function stratSectionHtml() {
   const sp = stratPts(), st = cur.strat, rows = [];
   DATA.stratagems.forEach(x => {
-    if (x.p && st[x.id]) rows.push([x.n, x.p]);
-    if (x.tiers && st.intel) { const tr = x.tiers.find(q => q[0] === st.intel); rows.push([x.n + " ×" + st.intel, tr[1]]); }
-    if (x.dice) x.dice.forEach(([c, v]) => { if (st.recon[c]) rows.push([x.n + ": " + st.recon[c] + " " + c + " Command Di" + (st.recon[c] > 1 ? "ce" : "e"), st.recon[c] * v]); });
+    if (x.p && st[x.id]) rows.push([x.n, x.d, x.p]);
+    if (x.tiers && st.intel) { const tr = x.tiers.find(q => q[0] === st.intel); rows.push([x.n + " ×" + st.intel, `${st.intel} intel chance${st.intel > 1 ? "s" : ""}. ${x.d}`, tr[1]]); }
+    if (x.dice) {
+      const parts = x.dice.filter(([c]) => st.recon[c]);
+      if (parts.length) rows.push([x.n, parts.map(([c]) => st.recon[c] + " " + c + " Command Di" + (st.recon[c] > 1 ? "ce" : "e")).join(", ") + ". " + x.d, parts.reduce((a, [c, v]) => a + st.recon[c] * v, 0)]);
+    }
   });
   const body = sp
-    ? `<table class="st"><tr><th style="text-align:left">Stratagem</th><th>Pts</th></tr>${rows.map(([n, p]) => `<tr><td class="n">${esc(n)}</td><td>${p}</td></tr>`).join("")}<tr class="tot"><td class="n">Total</td><td>${sp}</td></tr></table>`
+    ? `<table class="st"><tr><th style="text-align:left">Stratagem</th><th style="text-align:left">What it does</th><th>Pts</th></tr>${rows.map(([n, d, p]) => `<tr><td class="n">${esc(n)}</td><td class="e">${esc(d)}</td><td>${p}</td></tr>`).join("")}<tr class="tot"><td class="n">Total</td><td></td><td>${sp}</td></tr></table>`
     : `<p class="pr-foot">No Battlefield Stratagems or Advanced Recon bought for this list.</p>`;
   return `<div class="pr" style="break-inside:avoid"><h2 style="break-after:avoid">Battlefield Stratagems</h2>${body}</div>`;
 }
