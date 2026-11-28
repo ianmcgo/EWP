@@ -866,7 +866,40 @@ function sortKey(u) {
   return {"Troop": 1, "Specialist": 2, "Support": 3, "Transport": 5}[u.c] ?? 6;
 }
 
+function tidyLinks() {
+  cur.companies.forEach(co => {
+    const ids = new Set(co.units.map(e => e.id));
+    co.units.forEach(e => {
+      if (e.ld && !ids.has(e.ld)) delete e.ld;
+      if (e.emb && !ids.has(e.emb)) delete e.emb;
+    });
+  });
+}
+
+function setLoad(ci, t, key) {
+  const co = cur.companies[ci];
+  if (t.ld) { const k = co.units.findIndex(e => e.id === t.ld); if (k >= 0) co.units.splice(k, 1); delete t.ld; }
+  const pu = key ? UNIT[cur.faction + ":" + key] : null;
+  if (pu) {
+    const why = whyNot(pu, co);
+    if (why) toast("Can't load " + pu.n + ": " + why);
+    else {
+      const p = {id: uidGen(), key, ct: 0, emb: t.id};
+      co.units.push(p); t.ld = p.id;
+      toast(pu.n + " loaded in " + unitOf(t).n);
+    }
+  }
+  save(); render();
+}
+
+function loadSelectHtml(ci, e, co) {
+  const opts = fac().units.filter(x => x.c !== "Transport" && transportEligible(x) && !x.isCT);
+  const pe = e.ld ? co.units.find(x => x.id === e.ld) : null;
+  return `<label class="ct" onclick="event.stopPropagation()">Loaded unit: <select data-act="load" data-ci="${ci}" data-id="${e.id}" style="max-width:180px"><option value="">None</option>${opts.map(x => `<option value="${esc(x.id)}" ${pe && pe.key === x.id ? "selected" : ""}>${esc(x.n)}</option>`).join("")}</select></label>`;
+}
+
 function renderList() {
+  tidyLinks();
   const iss = issues();
   let h = "";
   if (iss.length) h += `<div class="issues"><h3>Fix before you play</h3><ul>${iss.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>`;
@@ -894,7 +927,8 @@ function renderList() {
       h += `<div class="row">
         ${thumbHtml(u, ck)}
         <div class="nm" data-act="toggle" data-ck="${ck}"><b>${esc(u.n)}</b>${u.u ? `<span class="u-badge">U</span>` : ""}${u.e ? `<span class="e-badge" title="Changed by FAQ &amp; Errata v1.2">ERRATA</span>` : ""}
-          <span class="sub">${esc(typeLabel(u))} · ${u.b} base${u.b > 1 ? "s" : ""}${e.ct && u.ct ? " · with " + esc(u.ct.name) : ""}</span>
+          <span class="sub">${esc(typeLabel(u))} · ${u.b} base${u.b > 1 ? "s" : ""}${e.ct && u.ct ? " · with " + esc(u.ct.name) : ""}${e.emb && co.units.find(x => x.id === e.emb) ? " · in " + esc(unitOf(co.units.find(x => x.id === e.emb)).n) : ""}</span>
+          ${u.c === "Transport" && !u.isCT ? loadSelectHtml(ci, e, co) : ""}
           ${u.ct ? `<label class="ct" onclick="event.stopPropagation()"><input type="checkbox" data-act="ct" data-ci="${ci}" data-i="${i}" ${e.ct ? "checked" : ""}> Command Transport: ${esc(u.ct.name)} (+${u.ct.p})</label>` : ""}
         </div>
         <span class="p">${unitPts(e)}</span>
@@ -1092,6 +1126,7 @@ document.addEventListener("change", e => {
     const [x] = cur.companies[from].units.splice(+t.dataset.i, 1);
     cur.companies[to].units.push(x); save(); render();
   }
+  else if (a === "load") { const co = cur.companies[+t.dataset.ci]; const tr = co.units.find(x => x.id === t.dataset.id); if (tr) setLoad(+t.dataset.ci, tr, t.value); }
   else if (a === "strat") { cur.strat[t.dataset.id] = t.checked ? 1 : 0; save(); render(); }
   else if (a === "intel") { cur.strat.intel = +t.value; save(); render(); }
 });
@@ -1193,7 +1228,7 @@ function sanitize(l) {
   const n = newList(l.faction);
   n.name = String(l.name || n.name).slice(0, 80);
   n.limit = Math.max(0, parseInt(l.limit) || 2000);
-  n.companies = l.companies.map(c => ({id: uidGen(), units: (c.units || []).filter(e => UNIT[l.faction + ":" + e.key]).map(e => ({id: uidGen(), key: e.key, ct: e.ct ? 1 : 0}))}));
+  n.companies = l.companies.map(c => ({id: c.id || uidGen(), units: (c.units || []).filter(e => UNIT[l.faction + ":" + e.key]).map(e => ({id: e.id || uidGen(), key: e.key, ct: e.ct ? 1 : 0, ld: e.ld, emb: e.emb}))}));
   if (!n.companies.length) n.companies = [{id: uidGen(), units: []}];
   if (l.strat) {
     n.strat.quick = l.strat.quick ? 1 : 0; n.strat.hold = l.strat.hold ? 1 : 0; n.strat.bombard = l.strat.bombard ? 1 : 0;
