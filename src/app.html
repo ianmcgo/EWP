@@ -497,6 +497,9 @@ footer a{color:var(--muted)}
   .pr-roster caption{font-family:var(--head);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding-bottom:2px}
   .pr-roster td.n{text-align:left}
   .pr-roster tr.tot td{font-weight:700;background:#f4f4f4}
+  .pr table.st{max-width:4.8in;margin:0 auto}
+  .pr table.st td.n,.pr table.st th:first-child{text-align:left}
+  .pr table.st tr.tot td{font-weight:700;background:#f4f4f4}
   .pr-units{display:grid;grid-template-columns:1fr 1fr;gap:6px}
   .pu{break-inside:avoid;border:1px solid #999;border-radius:5px;overflow:hidden}
   .pu .t{display:flex;align-items:baseline;justify-content:center;gap:6px;background:#222;color:#fff;padding:3px 6px;text-align:center}
@@ -1284,7 +1287,7 @@ const TACTICAL = [
   {n: "Fight On!", sub: "Re-roll", c: "1", w: "After rolling to hit or to damage a target.", e: "Re-roll up to two dice in a Unit's roll that failed to hit or damage a target with a Shooting or Assault attack. Dice already re-rolled for other reasons can't be re-rolled. Only once per roll against a specific target (with all the involved weapons) – but you may spend another CP on the damage roll, or on a roll against a different target."},
   {n: "Courage!", sub: "Clear Pin marker", c: "1+", w: "In the End Phase (Roll for Pin markers removal step), before any dice are rolled.", e: "Each Command Point spent removes one Pin marker from one friendly Unit."},
 ];
-let popts = {cardStyle: "color", bw: 0, roster: 1, rHead: 1, rRoster: 1, rProfiles: 1, rRules: 1, rOrders: 1, rKeywords: 1, tactical: 1, units: 0, perUnit: 0, cmds: 0, ref: 0};
+let popts = {cardStyle: "color", bw: 0, roster: 1, rHead: 1, rRoster: 1, rProfiles: 1, rRules: 1, rOrders: 1, rKeywords: 1, tactical: 1, strat: 1, units: 0, perUnit: 0, cmds: 0, ref: 0};
 try { popts = Object.assign(popts, JSON.parse(store(true, "ewp_print_v1") || "{}")); } catch (e) {}
 
 let cardMode = "";
@@ -1383,7 +1386,8 @@ function fitCards(root) {
 function buildPrint(o) {
   cardMode = (o.cardStyle === "pf" ? "pf" : "") + (o.bw ? " bw" : "");
   const parts = [];
-  if (o.roster && (o.rHead || o.rRoster || o.rProfiles || o.rRules || o.rOrders || o.rKeywords || o.tactical)) parts.push(`<div class="pr-sec">${rosterHtml(o)}</div>`);
+  const rosterOn = o.roster && (o.rHead || o.rRoster || o.rProfiles || o.rRules || o.rOrders || o.rKeywords || o.tactical);
+  if (rosterOn || o.strat) parts.push(`<div class="pr-sec">${rosterOn ? rosterHtml(o) : ""}${o.strat ? stratSectionHtml() : ""}</div>`);
   if (o.units) {
     const cards = [];
     unitCardList(o.perUnit).forEach(({u, e, n}) => cards.push({u, e, n}));
@@ -1438,13 +1442,14 @@ function openPrintDialog(preset) {
   const body = `${ck("roster", "Army summary", "Choose which parts to include:")}
     <div class="psub" ${popts.roster ? "" : "hidden"}>
     ${ck("rHead", "Top summary", "Army name, faction, points, units, Unit Strength, Army Nerve, Command Dice.", true)}
-    ${ck("rRoster", "Roster &amp; points lists", "Each Company's units and points, plus Battlefield Stratagems.", true)}
+    ${ck("rRoster", "Roster &amp; points lists", "Each Company's units and points.", true)}
     ${ck("rProfiles", "Unit profiles", "Full stats, weapons and special rules for every unit.", true)}
     ${ck("rRules", "Army rules", "Army Special Rule and Command Pool reminder.", true)}
     ${ck("rOrders", "Strategic Orders", "Your faction's Strategic Orders table.", true)}
     ${ck("tactical", "Universal Tactical Orders", "Keep Going!, Fight On! and Courage! – also added to the command cards.", true)}
     ${ck("rKeywords", "Keywords", "Definitions of every keyword your list uses.", true)}
     </div>
+    ${ck("strat", "Battlefield Stratagems &amp; Advanced Recon", "Stratagems you bought, Covert Intel and Advanced Recon dice, with points.")}
     ${ck("units", "Unit reference cards", "Trading-card size, 2.5 × 3.5 in, nine per page.")}
     ${ck("perUnit", "One card per unit taken (instead of one per unit type)", "", true)}
     <div class="pstyle"><b>Card style</b>
@@ -1460,11 +1465,24 @@ function openPrintDialog(preset) {
     o.querySelectorAll("[data-po]").forEach(inp => inp.onchange = () => { popts[inp.dataset.po] = inp.checked ? 1 : 0; store(false, "ewp_print_v1", JSON.stringify(popts)); if (inp.dataset.po === "roster") o.querySelector(".psub").hidden = !inp.checked; });
     o.querySelectorAll('input[name="cstyle"]').forEach(r => r.onchange = () => { popts.cardStyle = r.value; store(false, "ewp_print_v1", JSON.stringify(popts)); });
     o.querySelector("[data-go-print]").onclick = () => {
-      if (!popts.roster && !popts.units && !popts.cmds && !popts.ref) { toast("Pick something to print"); return; }
+      if (!popts.roster && !popts.strat && !popts.units && !popts.cmds && !popts.ref) { toast("Pick something to print"); return; }
       o.remove();
       runPrint(popts);
     };
   });
+}
+
+function stratSectionHtml() {
+  const sp = stratPts(), st = cur.strat, rows = [];
+  DATA.stratagems.forEach(x => {
+    if (x.p && st[x.id]) rows.push([x.n, x.p]);
+    if (x.tiers && st.intel) { const tr = x.tiers.find(q => q[0] === st.intel); rows.push([x.n + " ×" + st.intel, tr[1]]); }
+    if (x.dice) x.dice.forEach(([c, v]) => { if (st.recon[c]) rows.push([x.n + ": " + st.recon[c] + " " + c + " Command Di" + (st.recon[c] > 1 ? "ce" : "e"), st.recon[c] * v]); });
+  });
+  const body = sp
+    ? `<table class="st"><tr><th style="text-align:left">Stratagem</th><th>Pts</th></tr>${rows.map(([n, p]) => `<tr><td class="n">${esc(n)}</td><td>${p}</td></tr>`).join("")}<tr class="tot"><td class="n">Total</td><td>${sp}</td></tr></table>`
+    : `<p class="pr-foot">No Battlefield Stratagems or Advanced Recon bought for this list.</p>`;
+  return `<div class="pr" style="break-inside:avoid"><h2 style="break-after:avoid">Battlefield Stratagems</h2>${body}</div>`;
 }
 
 function rosterHtml(opts) {
@@ -1491,16 +1509,6 @@ function rosterHtml(opts) {
     });
     h += `<tr class="tot"><td class="n" colspan="3">Company total</td><td>${companyPts(co)}</td></tr></table>`;
   });
-  const sp = stratPts();
-  if (sp) {
-    const st = cur.strat, rows = [];
-    DATA.stratagems.forEach(x => {
-      if (x.p && st[x.id]) rows.push([x.n, x.p]);
-      if (x.tiers && st.intel) { const tr = x.tiers.find(q => q[0] === st.intel); rows.push([x.n + " ×" + st.intel, tr[1]]); }
-      if (x.dice) x.dice.forEach(([c, v]) => { if (st.recon[c]) rows.push([x.n + ": " + st.recon[c] + " " + c, st.recon[c] * v]); });
-    });
-    h += `<table><caption>Battlefield Stratagems</caption><tr><th>Stratagem</th><th>Pts</th></tr>${rows.map(([n, p]) => `<tr><td class="n">${esc(n)}</td><td>${p}</td></tr>`).join("")}<tr class="tot"><td class="n">Total</td><td>${sp}</td></tr></table>`;
-  }
   h += `</div>`;
   h += `<!--S:profiles--><h2>Unit Profiles</h2>`;
   const seen = new Map();
