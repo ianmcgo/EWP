@@ -858,6 +858,10 @@ function addCTs(list) {
   return out;
 }
 
+// Loaded-transport links for printouts: a transport entry points at its passenger (ld), a passenger at its transport (emb)
+function carriedIn(co, e) { return co && e && e.ld ? co.units.find(x => x.id === e.ld) : null; }
+function loadedInOf(co, e) { return co && e && e.emb ? co.units.find(x => x.id === e.emb) : null; }
+
 function sortKey(u) {
   if (u.isCT) return 0.5;
   const r = roles(u);
@@ -1334,10 +1338,19 @@ try { popts = Object.assign(popts, JSON.parse(store(true, "ewp_print_v1") || "{}
 let cardMode = "";
 function cardFrame(inner, cls) { return `<div class="tc ${cls || ""} ${cardMode}" style="--fc:${FAC_COLORS[cur.faction] || "#e0a63a"}"><div class="tc-in">${inner}</div></div>`; }
 
+// Printed note for loaded transports (searches all companies, since print cards have no company context)
+function loadNote(e) {
+  if (!e || !cur) return "";
+  const all = cur.companies.flatMap(c => c.units);
+  if (e.emb) { const t = all.find(x => x.id === e.emb); const tu = t && unitOf(t); return tu ? ` · Loaded at start in ${esc(tu.n)}` : ""; }
+  if (e.ld) { const p = all.find(x => x.id === e.ld); const pu = p && unitOf(p); return pu ? ` · Carries ${esc(pu.n)} at start` : ""; }
+  return "";
+}
+
 function unitCardHtml(u, e, n, part) {
   const f = fac();
   const head = `<div class="tc-top"><span class="tc-name">${esc(u.n)}</span><span class="tc-pts">${u.isCT ? "–" : unitPts(e)}<small>pts</small></span></div>
-    <div class="tc-sub">${esc(typeLabel(u))} · ${u.b} base${u.b > 1 ? "s" : ""} · ${u.isCT ? "Command Transport (" + esc(u.ctOf) + ")" : esc(roles(u).includes("HQ") ? "HQ" : u.c)}${u.u ? " · Unique" : ""}${n > 1 ? ` · ×${n}` : ""}${u.sold ? " · Sold in " + esc(u.sold) : ""}</div>`;
+    <div class="tc-sub">${esc(typeLabel(u))} · ${u.b} base${u.b > 1 ? "s" : ""} · ${u.isCT ? "Command Transport (" + esc(u.ctOf) + ")" : esc(roles(u).includes("HQ") ? "HQ" : u.c)}${u.u ? " · Unique" : ""}${n > 1 ? ` · ×${n}` : ""}${loadNote(e)}</div>`;
   if (part === 2) {
     return cardFrame(head + `<div class="tc-body"><div class="tc-cont">Special Rules (continued)</div>${(u.r || []).map(([rn, x]) => `<p class="tc-rule"><b>${esc(rn)}:</b> ${esc(x)}</p>`).join("")}</div><div class="tc-foot"><span>${esc(f.n)}</span><span>2/2</span></div>`, "unit");
   }
@@ -1547,7 +1560,8 @@ function rosterHtml(opts) {
   cur.companies.forEach((co, ci) => {
     h += `<table><caption>Company ${ci + 1}</caption><tr><th>Unit</th><th>Slot</th><th>Bases</th><th>Pts</th></tr>`;
     entries(co).forEach(({e, u}) => {
-      h += `<tr><td class="n">${esc(u.n)}${u.u ? " [U]" : ""}</td><td>${esc(roles(u).includes("HQ") ? "HQ" : u.c)}</td><td>${u.b}</td><td>${unitPts(e)}</td></tr>`;
+      const pax = carriedIn(co, e), pt = loadedInOf(co, e);
+      h += `<tr><td class="n">${esc(u.n)}${u.u ? " [U]" : ""}${pax ? ` <small>(carries ${esc(unitOf(pax).n)}, loaded at start)</small>` : ""}${pt ? ` <small>(loaded in ${esc(unitOf(pt).n)})</small>` : ""}</td><td>${esc(roles(u).includes("HQ") ? "HQ" : u.c)}</td><td>${u.b}</td><td>${unitPts(e)}</td></tr>`;
       const ctu = e.ct ? ctUnit(u) : null;
       if (ctu) h += `<tr><td class="n">↳ ${esc(ctu.n)} <small>(Command Transport, cost in HQ)</small></td><td>Transport</td><td>1</td><td>–</td></tr>`;
     });
@@ -1557,15 +1571,16 @@ function rosterHtml(opts) {
   h += `<!--S:profiles--><h2>Unit Profiles</h2>`;
   const seen = new Map();
   cur.companies.forEach(co => entries(co).forEach(({e, u}) => {
-    const k = u.id + (e.ct ? "+ct" : "");
-    if (seen.has(k)) seen.get(k).n++; else seen.set(k, {u, e, n: 1});
+    const k = u.id + (e.ct ? "+ct" : "") + (e.emb ? "+emb" + e.id : "");
+    if (seen.has(k)) seen.get(k).n++; else seen.set(k, {u, e, n: 1, co});
   }));
   h += `<div class="pr-units">`;
-  addCTs([...seen.values()].sort((a, b) => sortKey(a.u) - sortKey(b.u))).forEach(({u, e, n}) => {
+  addCTs([...seen.values()].sort((a, b) => sortKey(a.u) - sortKey(b.u))).forEach(({u, e, n, co}) => {
     h += `<div class="pu"><div class="t"><b>${esc(u.n)} (${u.b})</b><span>${u.isCT ? "Command Transport for " + esc(u.ctOf) + " · " : ""}${esc(typeLabel(u))}${u.u ? " · Unique" : ""}</span>${n > 1 ? `<span class="x">×${n}</span>` : ""}<em>${u.isCT ? "–" : unitPts(e) + " pts"}</em></div>
       ${e.ct && u.ct ? `<div class="ct">Includes ${esc(u.ct.name)} Command Transport (+${u.ct.p} pts)</div>` : ""}
       <table><tr>${["SP", "SH", "AS", "AR", "SV", "HT", "US"].map(k => `<th>${k}</th>`).join("")}</tr><tr>${[...u.s, u.ht, u.us].map(v => `<td>${esc(v || "-")}</td>`).join("")}</tr></table>
-      ${u.sold ? `<span class="kw">Sold in: ${esc(u.sold)}</span>` : ""}
+      ${carriedIn(co, e) ? `<div class="ct">Carries ${esc(unitOf(carriedIn(co, e)).n)} (loaded at start)</div>` : ""}
+      ${loadedInOf(co, e) ? `<div class="ct">Loaded in ${esc(unitOf(loadedInOf(co, e)).n)} at start</div>` : ""}
       <span class="kw">${esc(u.k.join(", ") || "No keywords")}</span>
       <table><tr><th style="text-align:left">Weapon</th><th>Range</th><th>ADice</th><th>Keywords</th></tr>${u.w.map(([g, nm, r, a, k, ch]) => `<tr><td class="w">${g ? esc(g) + " – " : ""}${esc(nm)}${ch ? "*" : ""}</td><td>${esc(r === "A" ? "Assault" : r + '"')}</td><td>${esc(a)}</td><td>${esc(k || "-")}</td></tr>`).join("")}</table>
       ${u.r ? `<div class="sr">${u.r.map(([rn, x]) => `<p><b>${esc(rn)}:</b> ${esc(x)}</p>`).join("")}</div>` : ""}</div>`;
