@@ -1,7 +1,11 @@
 {
  "enforcers": {
   "enforcer-strider": "Reinforcements box photo",
-  "peacekeeper-captain": "Stand-in: Peacekeepers unit"
+  "peacekeeper-captain": "Stand-in: Peacekeepers unit",
+  "ajax-siege-strider": "Reserves box photo",
+  "damantor-sniper-platform": "Reserves box photo",
+  "victor-gatling-tank": "Reserves box photo",
+  "victor-support-tank": "Reserves box photo"
  },
  "gcps": {
   "veterans": "Reinforcements box photo",
@@ -13,7 +17,13 @@
   "onager-artillery-vehicle": "Reinforcements box photo",
   "wolverine-apc": "Reinforcements box photo",
   "major": "Reinforcements box photo",
-  "canis-command-vehicle": "Reinforcements box photo"
+  "canis-command-vehicle": "Reinforcements box photo",
+  "light-recon-drone": "Reserves box photo",
+  "bronco-armoured-car": "Reserves box photo",
+  "gcps-shocktroops": "Reserves box photo",
+  "jouster-tank-hunter": "Armoured Company box photo",
+  "valiant-heavy-tank": "Armoured Company box photo",
+  "vanguard-heavy-tank-hunter": "Stand-in: GCPS Armoured Company photo"
  },
  "marauders": {
   "skyscrapers": "Reinforcements box photo",
@@ -23,7 +33,11 @@
   "wolverine-tank": "Reinforcements box photo",
   "marauder-thumper": "Reinforcements box photo",
   "rippermech": "Reinforcements box photo",
-  "ripper-warlord": "Reinforcements box photo"
+  "ripper-warlord": "Reinforcements box photo",
+  "gruntbots": "Reserves box photo",
+  "hrunka-jet-fighter": "Reserves box photo",
+  "skyhammer": "Reserves box photo",
+  "raider-command-vehicle": "Reserves box photo"
  },
  "nameless": {
   "gunslingers": "Reinforcements box photo",
@@ -32,7 +46,10 @@
   "goliath": "Reinforcements box photo",
   "bargocysts": "Reinforcements box photo",
   "psychotroid": "Reinforcements box photo",
-  "kuttunid": "Reinforcements box photo"
+  "kuttunid": "Reinforcements box photo",
+  "toxotidae-gunfish": "Reserves box photo",
+  "lophitidae-angler-beast": "Reserves box photo",
+  "toxicopheron-splatter-bug": "Reserves box photo"
  },
  "veer-myn": {
   "brood-guard": "Reinforcements box photo",
@@ -43,6 +60,23 @@
   "brood-mother": "Reinforcements box photo",
   "tangle": "Reinforcements box photo",
   "saturation-tunneller": "Stand-in: regular Tunneller model",
-  "shield-tunneller": "Stand-in: regular Tunneller model"
+  "shield-tunneller": "Stand-in: regular Tunneller model",
+  "rat-swarms": "Reserves box photo",
+  "virus-bomber": "Reserves box photo",
+  "toxin-bombardment-launcher": "Reserves box photo"
+ },
+ "asterians": {
+  "daidarabotchi": "Reserves box photo",
+  "wight-interceptor": "Reserves box photo",
+  "kalyshi-rai-mega": "Reserves box photo",
+  "weapon-platforms": "Reserves box photo"
+ },
+ "forge-fathers": {
+  "gungnir-artillery": "Forge Father Reserves box photo",
+  "brokkyr-land-hauler": "Forge Father Reserves box photo"
+ },
+ "plague": {
+  "teratons": "Reserves box photo",
+  "slaughter-bird": "Reserves box photo"
  }
 }

@@ -18,7 +18,11 @@
   "cypher-prime": "https://www.manticgames.com/wp-content/uploads/2025/09/ewp-asterian-cypher-prime-944x944.webp",
   "aedis-clade-warden": "https://www.manticgames.com/wp-content/uploads/2026/07/asterian-clade-warden-v2-500x500.webp",
   "cairn-command-centre": "https://www.manticgames.com/wp-content/uploads/2025/07/ewp-asterian-cairn-500x500.webp",
-  "spectra-blademaster": "https://vault.manticgames.com/uploads/packs/EWP/Asterians/spectra.webp"
+  "spectra-blademaster": "https://vault.manticgames.com/uploads/packs/EWP/Asterians/spectra.webp",
+  "daidarabotchi": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-asterian-battle-company.webp",
+  "wight-interceptor": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-asterian-battle-company.webp",
+  "kalyshi-rai-mega": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-asterian-battle-company.webp",
+  "weapon-platforms": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-asterian-battle-company.webp"
  },
  "enforcers": {
   "operatives": "https://www.manticgames.com/wp-content/uploads/2025/09/ewp-enforcer-operatives-944x944.webp",
@@ -41,7 +45,11 @@
   "victor-mkii-tank-hq": "https://www.manticgames.com/wp-content/uploads/2025/08/epic-warpath-enforcers-victor-tank-render-944x944.webp",
   "drakon-light-cruiser": "https://www.manticgames.com/wp-content/uploads/2025/07/ewp-enforcer-drakon-500x500.webp",
   "maven-iv-command-tank": "https://www.manticgames.com/wp-content/uploads/2026/07/maven-iv-command-tank-v2-500x500.webp",
-  "peacekeeper-captain": "https://www.manticgames.com/wp-content/uploads/2025/09/ewp-enforcer-peacekeeper-squad-944x944.webp"
+  "peacekeeper-captain": "https://www.manticgames.com/wp-content/uploads/2025/09/ewp-enforcer-peacekeeper-squad-944x944.webp",
+  "ajax-siege-strider": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-enforcer-battle-company.webp",
+  "damantor-sniper-platform": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-enforcer-battle-company.webp",
+  "victor-gatling-tank": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-enforcer-battle-company.webp",
+  "victor-support-tank": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-enforcer-battle-company.webp"
  },
  "forge-fathers": {
   "steel-warriors": "https://www.manticgames.com/wp-content/uploads/2025/09/ewp-forge-father-steel-warriors-944x944.webp",
@@ -67,7 +75,9 @@
   "hrungnir-magma-destroyer": "https://www.manticgames.com/wp-content/uploads/2025/07/ewp-forge-father-hrungnir-magma-destroyer-500x500.webp",
   "nidavellir-drop-fortress": "https://www.manticgames.com/wp-content/uploads/2026/07/nidavellir-drop-fortress-v2-500x500.webp",
   "heavy-inferno-drills": "https://www.manticgames.com/wp-content/uploads/2026/07/ewp-heavy-inferno-drill-webp-768x768.webp",
-  "sigr-nn-pattern-dropship": "https://vault.manticgames.com/uploads/packs/EWP/forgefathers/sigrunn-dropship.webp"
+  "sigr-nn-pattern-dropship": "https://vault.manticgames.com/uploads/packs/EWP/forgefathers/sigrunn-dropship.webp",
+  "gungnir-artillery": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-forgefather-armoured-company.webp",
+  "brokkyr-land-hauler": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-forgefather-armoured-company.webp"
  },
  "gcps": {
   "marines": "https://www.manticgames.com/wp-content/uploads/2025/09/gcps-marines-944x944.webp",
@@ -91,7 +101,13 @@
   "onager-artillery-vehicle": "https://www.manticgames.com/wp-content/uploads/2025/09/gcps-reinforcement-web-image-1.webp",
   "wolverine-apc": "https://www.manticgames.com/wp-content/uploads/2025/09/gcps-reinforcement-web-image-1.webp",
   "major": "https://www.manticgames.com/wp-content/uploads/2025/09/gcps-reinforcement-web-image-1.webp",
-  "canis-command-vehicle": "https://www.manticgames.com/wp-content/uploads/2025/09/gcps-reinforcement-web-image-1.webp"
+  "canis-command-vehicle": "https://www.manticgames.com/wp-content/uploads/2025/09/gcps-reinforcement-web-image-1.webp",
+  "light-recon-drone": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-gcps-battle-company.webp",
+  "bronco-armoured-car": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-gcps-battle-company.webp",
+  "gcps-shocktroops": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-gcps-battle-company.webp",
+  "jouster-tank-hunter": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-gcps-armoured-company.webp",
+  "valiant-heavy-tank": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-gcps-armoured-company.webp",
+  "vanguard-heavy-tank-hunter": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-gcps-armoured-company.webp"
  },
  "marauders": {
   "commandos": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-marauder-commandos-isolated-944x944.webp",
@@ -114,7 +130,11 @@
   "wolverine-tank": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-marauders-reinforcements.webp",
   "marauder-thumper": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-marauders-reinforcements.webp",
   "rippermech": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-marauders-reinforcements.webp",
-  "ripper-warlord": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-marauders-reinforcements.webp"
+  "ripper-warlord": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-marauders-reinforcements.webp",
+  "gruntbots": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-marauder-battle-company.webp",
+  "hrunka-jet-fighter": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-marauder-battle-company.webp",
+  "skyhammer": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-marauder-battle-company.webp",
+  "raider-command-vehicle": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-marauder-battle-company.webp"
  },
  "nameless": {
   "swarms": "https://www.manticgames.com/wp-content/uploads/2025/09/nameless-swarms-944x944.webp",
@@ -135,7 +155,10 @@
   "goliath": "https://www.manticgames.com/wp-content/uploads/2025/09/nameless-reinforcements-1.webp",
   "bargocysts": "https://www.manticgames.com/wp-content/uploads/2025/09/nameless-reinforcements-1.webp",
   "psychotroid": "https://www.manticgames.com/wp-content/uploads/2025/09/nameless-reinforcements-1.webp",
-  "kuttunid": "https://www.manticgames.com/wp-content/uploads/2025/09/nameless-reinforcements-1.webp"
+  "kuttunid": "https://www.manticgames.com/wp-content/uploads/2025/09/nameless-reinforcements-1.webp",
+  "toxotidae-gunfish": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-nameless-battle-company.webp",
+  "lophitidae-angler-beast": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-nameless-battle-company.webp",
+  "toxicopheron-splatter-bug": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-nameless-battle-company.webp"
  },
  "plague": {
   "stage-3a-ghouls": "https://www.manticgames.com/wp-content/uploads/2025/09/ewp-plague-ghouls-3a-944x944.webp",
@@ -157,7 +180,9 @@
   "plague-wolverine-tank": "https://vault.manticgames.com/uploads/packs/EWP/plague/plague-wolverine.webp",
   "plague-wolverine-apc": "https://vault.manticgames.com/uploads/packs/EWP/plague/plague-wolverine.webp",
   "stage-1a-lord": "https://vault.manticgames.com/uploads/packs/EWP/plague/plague-lord.webp",
-  "weapon-teams": "https://vault.manticgames.com/uploads/packs/EWP/plague/mortar.webp"
+  "weapon-teams": "https://vault.manticgames.com/uploads/packs/EWP/plague/mortar.webp",
+  "teratons": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-plague-battle-company-v2.webp",
+  "slaughter-bird": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-plague-battle-company-v2.webp"
  },
  "veer-myn": {
   "crawlers": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-veer-myn-crawlers-isolated-944x944.webp",
@@ -178,6 +203,9 @@
   "brood-mother": "https://www.manticgames.com/wp-content/uploads/2026/03/veer-myn-reinforcements-v3.webp",
   "tangle": "https://www.manticgames.com/wp-content/uploads/2026/03/veer-myn-reinforcements-v3.webp",
   "saturation-tunneller": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-veer-myn-tunneler-isolated-944x944.webp",
-  "shield-tunneller": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-veer-myn-tunneler-isolated-944x944.webp"
+  "shield-tunneller": "https://www.manticgames.com/wp-content/uploads/2026/03/ewp-veer-myn-tunneler-isolated-944x944.webp",
+  "rat-swarms": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-vm-battle-company.webp",
+  "virus-bomber": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-vm-battle-company.webp",
+  "toxin-bombardment-launcher": "https://www.manticgames.com/wp-content/uploads/2026/10/epicwarpath-vm-battle-company.webp"
  }
 }
