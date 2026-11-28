@@ -175,7 +175,7 @@ A few Strategic Orders tables (Forge Fathers' Born of Fire, Marauders' Hunker Do
 
 ## Command Protocols release (Reserves wave)
 
-- 27 new units from the Companion exports, with stats, points, keywords and weapons. Names follow the export, not the store. Nameless names use straight quotes for the subtitles (e.g. Toxotidae 'Gunfish').
+- 28 new units from the Companion exports (including Raider Command Vehicle, filed as Reserves), with stats, points, keywords and weapons. Names follow the export, not the store. Nameless names use straight quotes for the subtitles (e.g. Toxotidae 'Gunfish').
 - Existing-unit changes from the exports: Enforcer Strider save 7+; Rangers' Laser Carbines renamed Chain Laser Carbines; Lancer APC's ER Laser Carbine renamed Laser Carbine; Nidavellir Drop-Fortress Dragonbreath Flamers 4 to 3; The Great Underminer Lightning Projector 4 to 3; Maven IV Command Tank Twin Laser-blasters rebuilt from the export.
 - Every unit has a `sold` field with the box it is sold in: Core Army, Reinforcements, Reserves, Armoured Company, or Single model box. The text shows on screen cards, print cards and the print roster. Units with no confirmed box have an empty `sold` and show no line.
 - Units added so far have no special rules text (`r`), since the export doesn't carry it. Add it from the rulebook when available.
