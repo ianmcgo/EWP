@@ -173,6 +173,14 @@ When new errata comes out, add the changes to `build_data.py` and rebuild.
 
 A few Strategic Orders tables (Forge Fathers' Born of Fire, Marauders' Hunker Down and One Step Ahead, all of Plague and Veer-Myn) didn't extract cleanly from the PDF, so `build_data.py` overrides them with text transcribed from the page images (`ORDER_FIX`). Stray page numbers are also stripped from glossary text.
 
+## Command Protocols release (Reserves wave)
+
+- 27 new units from the Companion exports, with stats, points, keywords and weapons. Names follow the export, not the store. Nameless names use straight quotes for the subtitles (e.g. Toxotidae 'Gunfish').
+- Existing-unit changes from the exports: Enforcer Strider save 7+; Rangers' Laser Carbines renamed Chain Laser Carbines; Lancer APC's ER Laser Carbine renamed Laser Carbine; Nidavellir Drop-Fortress Dragonbreath Flamers 4 to 3; The Great Underminer Lightning Projector 4 to 3; Maven IV Command Tank Twin Laser-blasters rebuilt from the export.
+- Every unit has a `sold` field with the box it is sold in: Core Army, Reinforcements, Reserves, Armoured Company, or Single model box. The text shows on screen cards, print cards and the print roster. Units with no confirmed box have an empty `sold` and show no line.
+- Units added so far have no special rules text (`r`), since the export doesn't carry it. Add it from the rulebook when available.
+- `src/data.json` isn't in the repo, so `build_data.py` can't regenerate these changes. `data.min.json` is the source for them now.
+
 ## Legal
 
 Unofficial fan tool. Epic Warpath, its rules text and its product images are © Mantic Games. The rulebook isn't included in this repo.

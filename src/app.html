@@ -91,6 +91,7 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .row .p{font-family:var(--head);font-weight:600;font-size:17px;min-width:44px;text-align:right}
 .u-badge{font-size:10px;font-weight:700;border:1px solid var(--muted);color:var(--muted);border-radius:4px;padding:0 4px;margin-left:4px;vertical-align:1px}
 .ct{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-top:3px;cursor:pointer;width:max-content}
+.sold{display:block;font-size:12px;color:var(--muted);margin:4px 0 0}
 .ct input{accent-color:var(--fac)}
 .addc{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 4px}
 .picker .ph{position:sticky;top:0}
@@ -928,6 +929,7 @@ function typeLabel(u) {
 function unitCard(u) {
   const s = u.s;
   let h = `<div class="card">${u.img ? `<div class="uimg"><img src="${esc(u.img)}" alt="${esc(u.n)} miniatures" loading="lazy" onerror="this.parentNode.remove()">${u.imgNote ? `<span class="imgnote">${esc(u.imgNote)}</span>` : ""}</div>` : ""}<div class="chd"><b>${esc(u.n)} (${u.b})</b><span>${esc(typeLabel(u))}</span><span style="margin-left:auto">${u.isCT ? "Command Transport · – pts" : u.p + " pts"}</span></div>
+    ${u.sold ? `<span class="sold">Sold in: ${esc(u.sold)}</span>` : ""}
     <div class="stats">${[["SP", s[0]], ["SH", s[1]], ["AS", s[2]], ["AR", s[3]], ["SV", s[4]], ["HT", u.ht], ["US", u.us], ["Bases", u.b]].map(([k, v]) => `<div><small>${k}</small><strong>${esc(v || "-")}</strong></div>`).join("")}</div>
     <div class="kws">${u.k.length ? u.k.map(k => kwChip(k)).join("") : `<span class="kw none">No keywords</span>`}</div>
     <table class="wp"><tr><th>Weapon</th><th>Range</th><th>ADice</th><th>Keywords</th></tr>`;
@@ -1298,7 +1300,7 @@ function cardFrame(inner, cls) { return `<div class="tc ${cls || ""} ${cardMode}
 function unitCardHtml(u, e, n, part) {
   const f = fac();
   const head = `<div class="tc-top"><span class="tc-name">${esc(u.n)}</span><span class="tc-pts">${u.isCT ? "–" : unitPts(e)}<small>pts</small></span></div>
-    <div class="tc-sub">${esc(typeLabel(u))} · ${u.b} base${u.b > 1 ? "s" : ""} · ${u.isCT ? "Command Transport (" + esc(u.ctOf) + ")" : esc(roles(u).includes("HQ") ? "HQ" : u.c)}${u.u ? " · Unique" : ""}${n > 1 ? ` · ×${n}` : ""}</div>`;
+    <div class="tc-sub">${esc(typeLabel(u))} · ${u.b} base${u.b > 1 ? "s" : ""} · ${u.isCT ? "Command Transport (" + esc(u.ctOf) + ")" : esc(roles(u).includes("HQ") ? "HQ" : u.c)}${u.u ? " · Unique" : ""}${n > 1 ? ` · ×${n}` : ""}${u.sold ? " · Sold in " + esc(u.sold) : ""}</div>`;
   if (part === 2) {
     return cardFrame(head + `<div class="tc-body"><div class="tc-cont">Special Rules (continued)</div>${(u.r || []).map(([rn, x]) => `<p class="tc-rule"><b>${esc(rn)}:</b> ${esc(x)}</p>`).join("")}</div><div class="tc-foot"><span>${esc(f.n)}</span><span>2/2</span></div>`, "unit");
   }
@@ -1526,6 +1528,7 @@ function rosterHtml(opts) {
     h += `<div class="pu"><div class="t"><b>${esc(u.n)} (${u.b})</b><span>${u.isCT ? "Command Transport for " + esc(u.ctOf) + " · " : ""}${esc(typeLabel(u))}${u.u ? " · Unique" : ""}</span>${n > 1 ? `<span class="x">×${n}</span>` : ""}<em>${u.isCT ? "–" : unitPts(e) + " pts"}</em></div>
       ${e.ct && u.ct ? `<div class="ct">Includes ${esc(u.ct.name)} Command Transport (+${u.ct.p} pts)</div>` : ""}
       <table><tr>${["SP", "SH", "AS", "AR", "SV", "HT", "US"].map(k => `<th>${k}</th>`).join("")}</tr><tr>${[...u.s, u.ht, u.us].map(v => `<td>${esc(v || "-")}</td>`).join("")}</tr></table>
+      ${u.sold ? `<span class="kw">Sold in: ${esc(u.sold)}</span>` : ""}
       <span class="kw">${esc(u.k.join(", ") || "No keywords")}</span>
       <table><tr><th style="text-align:left">Weapon</th><th>Range</th><th>ADice</th><th>Keywords</th></tr>${u.w.map(([g, nm, r, a, k, ch]) => `<tr><td class="w">${g ? esc(g) + " – " : ""}${esc(nm)}${ch ? "*" : ""}</td><td>${esc(r === "A" ? "Assault" : r + '"')}</td><td>${esc(a)}</td><td>${esc(k || "-")}</td></tr>`).join("")}</table>
       ${u.r ? `<div class="sr">${u.r.map(([rn, x]) => `<p><b>${esc(rn)}:</b> ${esc(x)}</p>`).join("")}</div>` : ""}</div>`;
