@@ -8,7 +8,7 @@ if os.path.exists('images.json'):
     for f in data['factions']:
         for u in f['units']:
             url = imgs.get(f['id'], {}).get(u['id'])
-            if url and url.startswith(('https://www.manticgames.com/', 'https://vault.manticgames.com/')):
+            if url and url.startswith(('https://www.manticgames.com/', 'https://vault.manticgames.com/', 'https://assets.myminifactory.com/')):
                 u['img'] = url
                 note = notes.get(f['id'], {}).get(u['id'])
                 if note:
