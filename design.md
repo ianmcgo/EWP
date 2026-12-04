@@ -184,3 +184,7 @@ A few Strategic Orders tables (Forge Fathers' Born of Fire, Marauders' Hunker Do
 ## Legal
 
 Unofficial fan tool. Epic Warpath, its rules text and its product images are © Mantic Games. The rulebook isn't included in this repo.
+
+## Game switcher
+
+The header has a game selector (Epic Warpath, Firefight, Deadzone). The choice is kept in localStorage under `ewp.game`. Only Epic Warpath has unit data, so `GAMES` in `src/app.html` marks it `ready: true`. For Firefight and Deadzone (`ready: false`), the app hides the list-building controls and shows a placeholder. The faction picker is also skipped while a game is not ready. Adding a game means adding its data and rules, then setting its `ready` flag to true. Firefight and Deadzone have different rules from Epic Warpath, so their list-building logic is not built yet.
