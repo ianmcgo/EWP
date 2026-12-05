@@ -1,0 +1,629 @@
+{
+ "v": "Deadzone Rules (in progress: pages 13-43)",
+ "c": [
+  {
+   "n": 1,
+   "t": "Getting Started",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Model Stats",
+     "p": "P13",
+     "l": 1,
+     "h": "<p>Each model has a name and a set of stats. Speed (SP) has two numbers: the first for an Advance action, the second for a Sprint.</p><p>Ranged (RA), Fight (FI) and Survive (SV) are dice targets. A die that matches or beats the stat is a success. These values are never modified.</p><p>Armour (AR) reduces the damage a model takes. Health Points (HP) show how much damage it can take before it is removed. Size (SZ) sets how many models fit in a cube, which gaps it can pass through, and gives bonuses in close combat. Base size is given in mm.</p><p>Model keywords list special skills and attributes. A Leader's Special Order is listed between its keywords and its weapons. It is Strike Team doctrine, so it stays available on Command Dice even if the Leader is removed.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Weapon Stats",
+     "p": "P14",
+     "l": 1,
+     "h": "<p>Every model can fight in close combat with its basic Fight stat. Most models also carry one or more weapons. Each unit lists its weapon loadouts, and the chosen loadout sets the unit's Type, VPs and cost.</p><ul><li><b>Type</b>: Leader, Troop, Specialist, Living Legend or Support.</li><li><b>Range</b>: maximum range in cubes. A weapon with range CC works only in close combat.</li><li><b>Armour Piercing (AP)</b>: reduces the target's Armour for that attack.</li><li><b>Keywords</b>: the weapon's special abilities.</li><li><b>VPs</b>: victory points scored when the model is removed, depending on the scenario.</li><li><b>Cost</b>: the points cost of adding this model option to a Strike Team.</li></ul>"
+    },
+    {
+     "m": "c.",
+     "t": "Dice Tests",
+     "p": "P15",
+     "l": 1,
+     "h": "<p>Actions and game events call for a test: roll D8s and count successes against a target. A test states how many dice to roll, the target (a stat or a fixed number) and the successes needed, in brackets.</p><p>An (X) test is opposed. Both players roll and the player with more successes wins.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Attempting a Test",
+     "p": "P15",
+     "l": 2,
+     "h": "<p>Take the number of dice listed and apply modifiers to the number of dice, never to the target. If modifiers reduce the dice to zero or fewer, the test cannot be made and counts as zero successes.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "Blank Stats",
+     "p": "P15",
+     "l": 2,
+     "h": "<p>A '-' stat means the model cannot choose that action. If a model must roll a '-' stat, it rolls no dice and counts zero successes, whatever the modifiers.</p>"
+    },
+    {
+     "m": "f.",
+     "t": "Exploding 8!",
+     "p": "P15",
+     "l": 2,
+     "h": "<p>This applies to all test rolls unless a rule says otherwise. Each die showing an 8 is an automatic success and gives one bonus die. Keep rolling bonus dice for each further 8.</p>"
+    },
+    {
+     "m": "g.",
+     "t": "Re-rolls",
+     "p": "P15",
+     "l": 2,
+     "h": "<p>Some effects let you re-roll one or more dice. You must keep the second result, even if it is worse. A die that has already been re-rolled cannot be re-rolled again.</p>"
+    },
+    {
+     "m": "h.",
+     "t": "The Rules",
+     "p": "P16",
+     "l": 1,
+     "h": "<p>A game of Deadzone is a skirmish between two Strike Teams. Each game follows a scenario that sets the objectives and how models are deployed.</p><ul><li><b>Friendly models</b>: all models in your Strike Team.</li><li><b>Enemy models</b>: all models in your opponent's Strike Team.</li><li><b>Neutral models</b>: third-party models a scenario may bring in.</li></ul><p>The following sections introduce the rules in order: basic concepts (cubes, range, line of sight), the structure of the game (rounds, turns and Command Dice), actions, and how movement, shooting and fighting are resolved.</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Battlefield",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Cubes and Stacks",
+     "p": "P18",
+     "l": 1,
+     "h": "<p>A battlefield is a gridded mat of 8 by 8 squares, with buildings and scenery placed on it. The grid adds a third dimension: each square is a cube, and cubes stack into levels. Level 1 is the ground, and each cube above it is the next level up.</p><p>Terrain can be set up in many ways. Lots of smaller buildings, gaps and walkways between structures, and varied heights make a more interesting game.</p><p>Align building edges with the printed grid where you can. Before the game, agree with your opponent on gap sizes in buildings and which models can fit on each piece of scenery. Scenarios may also call for specific terrain.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Positioning within a Cube",
+     "p": "P19",
+     "l": 1,
+     "h": "<p>A model can be placed anywhere within its cube, including partly over the lines that form the grid. The centre of the model's base decides which cube it is in.</p><p>The edge of the board blocks movement unless a scenario allows models to leave. A model that leaves the battlefield cannot return during that game. A model can leave as part of an Advance or Sprint action, treating the move as going into a cube beyond the playing surface.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Cube Capacity",
+     "p": "P19",
+     "l": 2,
+     "h": "<p>Each cube holds up to 4 Size points of models from one faction. Two factions can share a cube, for a total of 8 Size points.</p><p>You cannot voluntarily move or insert models into a cube if that would go over its capacity. If a model must be fitted in, move friendly models out of the way first (and only by the minimum needed), then enemy models. The model's own player decides where displaced models go. Items do not count towards capacity.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Measuring Range",
+     "p": "P19",
+     "l": 1,
+     "h": "<p>Count the cubes from the shooter to the target as if they were all on one level. Then count the difference in levels between the two models. The higher of these two numbers is the range.</p><p>Never count the cube the shooter is in. Always count the cube the target is in. If the target is further away than the weapon's maximum Range, it cannot be shot and the Shoot action is not taken.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "Half-Cubes, Platforms and Walkways",
+     "p": "P19",
+     "l": 2,
+     "h": "<p>Platforms, walkways and half-cubes give more interesting terrain. The rules for them are on pages 42 and 43.</p>"
+    },
+    {
+     "m": "f.",
+     "t": "Line of Sight (LOS)",
+     "p": "P20",
+     "l": 1,
+     "h": "<p>Deadzone uses a variant of True Line of Sight (TLOS). Look from the model's eye view and ask whether it can see the target at all, even partly. Remember that the model includes its base.</p>"
+    },
+    {
+     "m": "",
+     "t": "What Defines a Model for LOS",
+     "p": "P20",
+     "l": 2,
+     "h": "<p>For both the model drawing LOS from and the model it is drawn to, only parts within the width of the base count, up to the highest point of the head (or the torso if that is higher). For vehicles and other models without a head, use the highest part of the torso or hull.</p><p>Parts such as weapons, fins, aerials, arms and tails that extend beyond the base width or above the high point cannot be used. For a model's eye view you can take LOS from anywhere within the model's cube, so models can crouch or lean to get a good view.</p>"
+    },
+    {
+     "m": "",
+     "t": "Can the Model Be Seen?",
+     "p": "P20",
+     "l": 2,
+     "h": "<p>Yes: a normal shot is possible. Normally you can see at least part of the model, and the clutter of the environment obscures the rest.</p><p>No: if you cannot see the model at all, you do not have LOS and cannot take the action.</p>"
+    },
+    {
+     "m": "",
+     "t": "Fairness",
+     "p": "P20",
+     "l": 2,
+     "h": "<p>The rules let players get down to a model's level to see what it can see. Models with dynamic poses or parts that extend beyond their base are not penalised.</p><p>Some situations need common sense. Where players cannot agree on a 50/50 call, they should roll a die to decide.</p>"
+    },
+    {
+     "m": "",
+     "t": "Drawing LOS to a Cube",
+     "p": "P21",
+     "l": 2,
+     "h": "<p>Some rules draw LOS to a cube rather than a model. Treat the cube as a solid three-dimensional shape and check whether LOS can reach any corner, edge or side of it. Building panels that form part of that cube block LOS to it.</p><p>If LOS is needed for any other reason, such as a grenade targeting a cube, use the same method.</p>"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Rounds and Turns",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Rounds and Turns",
+     "p": "P22",
+     "l": 1,
+     "h": "<p>A game is played over rounds. Within each round, players alternate taking turns, activating their Strike Team models. The scenario sets how many rounds are played, or the victory condition that ends the game.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Game Sequence",
+     "p": "P22",
+     "l": 2,
+     "h": "<ol><li>Set up the playing area.</li><li>Determine who takes the first turn.</li><li>Play rounds: (a) roll Command; (b) take alternating turns activating models; (c) end phase.</li><li>Determine the winner.</li></ol>"
+    },
+    {
+     "m": "c.",
+     "t": "Taking Turns",
+     "p": "P22",
+     "l": 2,
+     "h": "<p>On your turn you may act with a single model: this is called activating it. Each model gets one activation per round. Once it has acted, mark it as Activated by placing an Activation marker next to it.</p><p>When you have finished activating your models, declare yourself finished. The other player keeps taking turns until all their models are activated.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Passing a Turn",
+     "p": "P22",
+     "l": 2,
+     "h": "<p>If you have fewer models left to activate than your opponent, you may pass initiative back without activating anything. If all your models have been activated, you must pass.</p><p>The other player then keeps taking consecutive turns for the rest of the round.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "The End Phase",
+     "p": "P22",
+     "l": 2,
+     "h": "<ol><li>Award Victory Points. Each objective cube holding models from only one player scores for that player. Count each objective once, not once per model. VPs can also come from other sources, such as killing enemy models.</li><li>Count each player's VP pool to see whether either has won.</li><li>If the battle is not over, remove all Activation markers and start a new round by rolling Command.</li></ol>"
+    },
+    {
+     "m": "f.",
+     "t": "Who Goes First in the Next Round?",
+     "p": "P22",
+     "l": 2,
+     "h": "<p>The player who finishes activating their models first in the current round takes the first turn of the next round.</p>"
+    },
+    {
+     "m": "g.",
+     "t": "Rolling Command",
+     "p": "P23",
+     "l": 1,
+     "h": "<p>Command Dice represent how well a led force coordinates. At the start of each round, before any turns are taken, each player rolls their Command Dice:</p><ol><li><b>Roll</b>: roll 3 Command Dice plus any extra dice from a model with the Tactician (n) keyword, usually your Leader.</li><li><b>Re-roll</b>: starting with the player who has Initiative, you may re-roll as many of your Command Dice as you choose, once. Keep the new results. If fewer than half of your Strike Team (by model count) remain on the battlefield, you lose the ability to re-roll Command.</li><li><b>Set</b>: place the results beside your board edge. You may spend as many as you like during a turn. Each die is discarded when used, and any unspent dice are discarded at the end of the round.</li></ol>"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "t": "Command Dice",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Spending Command Dice",
+     "p": "P24",
+     "l": 1,
+     "h": "<p>Once you have used a Command Die result, place it to one side until the start of the next round. Command Dice results give extra free actions (Advance, Shoot or Assault) or other effects. These free actions do not count towards a model's limit of one long action or two short actions per turn.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "+1 Model",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Activate a second model that has not yet been activated. Spend it after you have finished a model's activation.</p><p>Each player's first turn in a round must be a single activation. Unless a rule says otherwise, you may activate a maximum of two models per turn before you must hand initiative back. Passing does not count as taking a turn.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Dice Symbol",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Add 1 die to any Ranged, Fight or Survive test. You may spend it during your opponent's turn too, for example on a Survive test against a shot. Several Dice Symbol results can be spent on one test. They are modifiers, so decide how many to spend before any dice are rolled.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Advance",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Take a free Advance action with the active model. It can be played before or after the model's actions, and can be used on models that have already taken an Advance or Sprint action. A model with a Speed stat of '-' cannot use this Advance to move.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "Shoot",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Take a free Shoot action with the active model. It can be played before or after the model's actions, and can be used on models that have already taken a Shoot action.</p>"
+    },
+    {
+     "m": "f.",
+     "t": "Assault",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Take a free Assault action with the active model. It can be played before or after the model's actions, and can be used on models that have already taken an Assault action.</p>"
+    },
+    {
+     "m": "g.",
+     "t": "Special Order",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Activate your Leader's Special Order. Each Strike Team has its own Special Order, listed in its force list. Special Orders do not count towards the limit on actions unless they say so, and only one may be spent per activation unless the rule says otherwise.</p><p>A Special Order result can still be spent if the Leader has been removed from play.</p>"
+    },
+    {
+     "m": "h.",
+     "t": "Purchase a Re-roll",
+     "p": "P24",
+     "l": 2,
+     "h": "<p>Spend any Command Die result to re-roll a single die as part of a Fight, Ranged or Survive test. You may do this once per test, and must declare it immediately after the initial roll.</p>"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Actions",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Actions",
+     "p": "P25",
+     "l": 1,
+     "h": "<p>When a model is activated during a player's turn, it may take either one long action, or up to two different short actions. A player may activate a model and take no actions with it: simply mark the model as Activated. During its activation, the model is called the active model.</p><ul><li><b>Short actions</b>: Advance, Stand Up, Shoot, Special Action.</li><li><b>Long actions</b>: Sprint, Assault.</li></ul>"
+    },
+    {
+     "m": "b.",
+     "t": "Restrictions",
+     "p": "P25",
+     "l": 2,
+     "h": "<p>A model may only perform each type of action once per turn. Extra actions granted by Command Dice do not count towards this limit, and can produce duplicate actions for the same model in a turn.</p><ul><li>A model that starts its activation Pinned (lying down) must choose Stand Up as its first action.</li><li>A model that is not Pinned, and is in the same cube as one or more unpinned enemy models, may only choose an Assault or Advance action.</li></ul>"
+    },
+    {
+     "m": "c.",
+     "t": "Advance (Short)",
+     "p": "P25",
+     "l": 2,
+     "h": "<p>Each model has two movement values in its stat line, separated by a dash. When taking Advance, the model can move a number of cubes up to its first value, or reposition itself within the cube it is currently in.</p><p>Each step of the move must go into a cube next to the one the model is in, respecting cube capacity and the rules on scenery. Diagonal movement is permitted.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Sprint (Long)",
+     "p": "P26",
+     "l": 2,
+     "h": "<p>The model may move up to its second Speed value in cubes. Otherwise the movement rules are the same as for Advance. A Sprint cannot be taken if the active model is in the same cube as an enemy model.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "Moving into Enemies",
+     "p": "P25",
+     "l": 2,
+     "h": "<p>If a model moves into a cube that already contains an enemy model, voluntarily or otherwise, the two must fight immediately. The movement action ends and a free Assault action begins. This does not count towards the active model's limit of actions.</p><p>The moving model must use its Fight stat. If more than one enemy model is in the cube, the moving model chooses which one to fight.</p>"
+    },
+    {
+     "m": "f.",
+     "t": "Moving Away from Enemies (Breaking Away)",
+     "p": "P25",
+     "l": 2,
+     "h": "<p>An active model in a cube containing one or more enemy models may leave it as an Advance action. Before it moves, one of the enemy models in that cube (chosen by the opposing player) may make a free Assault action against it.</p><p>The moving model must roll a Survive test, not a Fight test. If it is not Killed, Stunned or Pinned (see page 33), it has broken away and may continue any further movement. If the chosen enemy model is Pinned, it cannot Fight, so it does nothing and remains Pinned.</p>"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "t": "Shooting",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Shoot (Short)",
+     "p": "P26",
+     "l": 1,
+     "h": "<p>To take this action a model must be equipped with a Ranged weapon, one that has a Range number (R) on its stat line, e.g. R3 means 3 cubes. Weapons with Range CC can only be used in an Assault. A model whose Ranged (RA) stat is '-' cannot make a ranged attack.</p><ul><li>The Shoot action cannot be taken if the active model is in the same cube as an enemy model, unless a rule says otherwise.</li><li>The Shoot action targets a single model. Other models in the same or intervening cubes are not affected unless a weapon's keywords say so.</li><li>You may not target a friendly model, or a model in the same cube as the active model, unless a weapon or model keyword allows it.</li><li>The target must be within the weapon's maximum Range and in Line of Sight.</li><li>If a model has more than one weapon, the player must state which one is being used before any dice are rolled.</li><li>Some weapons or abilities make Shoot a long action for a model rather than a short one (for example Heavy and Sniper Scope).</li></ul>"
+    },
+    {
+     "m": "b.",
+     "t": "Shooting Roll",
+     "p": "P27",
+     "l": 1,
+     "h": "<p>The player making the Shoot action rolls a 3-dice Ranged test (X). Modifiers:</p><ul><li><b>Clear Shot, +2 dice</b>: a completely unobstructed view to all parts of the target model (the green area, page 20).</li><li><b>High Ground, +1 die</b>: the shooter is on a higher level than the target.</li><li><b>Friendly Fire, -2 dice</b>: there are friendly models in the target's cube.</li></ul>"
+    },
+    {
+     "m": "c.",
+     "t": "Target Survive Roll",
+     "p": "P27",
+     "l": 2,
+     "h": "<p>At the same time as the shooting model, the target model's player rolls a 3-dice Survive test (X).</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Shooting Results",
+     "p": "P27",
+     "l": 1,
+     "h": "<p>Both players compare the number of successes they have rolled.</p><p>If the shooter wins, the difference in successes is the amount of HP the target loses. Apply Armour and Armour Piercing as normal (see page 31). A draw, or a Survive win, means the target is unharmed.</p>"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "t": "Assault",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Assault (Long)",
+     "p": "P28",
+     "l": 1,
+     "h": "<p>If a model begins its Turn in the same cube as an enemy model, it may choose to fight it in close combat. Weapons that can be used in close combat have Range CC. If a model has more than one CC weapon, it must choose which one to use before dice are rolled, and only that weapon's keywords apply.</p><p>A model can always make an Assault, even with no close combat weapon. It uses its fists, knives, teeth or tentacles. A model with a Fight stat of '-' cannot choose to roll a Fight test when it is targeted by an Assault, and counts as rolling zero successes if it is forced to initiate one.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Assault Roll",
+     "p": "P28",
+     "l": 2,
+     "h": "<p>Before either player rolls any dice, the target model chooses whether to fight back with a 3-dice Fight test (X) or to survive with a 3-dice Survive test (X). Neither choice counts as an action for the target that round.</p><p>The player making the Assault rolls a 3-dice Fight test (X). Both players roll their chosen tests at the same time.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Fight Test Modifiers",
+     "p": "P28",
+     "l": 2,
+     "h": "<ul><li>+1 die if the model moved into this cube during this action.</li><li>+1 die if one or more other friendly models are in the same cube.</li><li>+1 die if the opposing model is Injured.</li><li>+1 die if the model is a larger Size than its opponent.</li><li>+1 die if the opposing model was Pinned at the start of the action.</li></ul>"
+    },
+    {
+     "m": "d.",
+     "t": "Survive Test Modifiers",
+     "p": "P28",
+     "l": 2,
+     "h": "<ul><li>+1 die if one or more other friendly models are in the same cube.</li><li>+1 die if the opposing model is Injured.</li><li>+1 die if the model is a larger Size than its opponent.</li></ul>"
+    },
+    {
+     "m": "e.",
+     "t": "Assault Results",
+     "p": "P29",
+     "l": 1,
+     "h": "<p>Both players compare the number of successes they have rolled.</p><p>If it is a draw, or a Survive test wins, nothing happens and the Assault action is over.</p><p>If a Fight test wins, the difference in successes is the amount of HP the loser loses. Apply Armour and Armour Piercing as normal (see page 31).</p>"
+    },
+    {
+     "m": "f.",
+     "t": "Pinned Targets",
+     "p": "P29",
+     "l": 2,
+     "h": "<p>If the active model targets a Pinned model with an Assault, the target automatically Stands Up without it counting as an action. It may then only choose the Survive reaction, not Fight.</p>"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "t": "Other Actions",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Special Action (Short)",
+     "p": "P30",
+     "l": 1,
+     "h": "<p>A catch-all action required by some scenarios and keywords, for example calling in a drop ship or setting the timer on detonators. The scenario or keyword that calls for it describes its effect.</p><p>A model can perform two different Special Actions in the same turn.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Stand Up (Short)",
+     "p": "P30",
+     "l": 1,
+     "h": "<p>A Pinned model must choose Stand Up as its first action, if it acts at all. Its owner places the model standing up anywhere in the same cube.</p><p>If a Pinned model stands up in a cube containing an enemy model, nothing else happens. It does not trigger an Assault, and does not cause any other models to Stand Up.</p>"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "t": "Damage and Death",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Health Points",
+     "p": "P31",
+     "l": 1,
+     "h": "<p>A model's ability to keep going as it takes damage is represented by its Health Points (HP) stat. If a model takes damage equal to or more than its HP, it is immediately removed from play and counts as Killed.</p><p>A model that has taken damage but is not Killed is Injured.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Resolving Damage",
+     "p": "P31",
+     "l": 2,
+     "h": "<p>When a model loses HP for any reason, such as a shooting attack, close combat or a fall, the damage is applied straight away. Use damage counters to track how much damage a model has taken, and keep them next to the model as a reminder.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Armour and Armour Piercing",
+     "p": "P31",
+     "l": 2,
+     "h": "<ul><li><b>Armour (AR)</b>: automatically reduces the damage a target takes by its AR stat.</li><li><b>Armour Piercing (AP)</b>: reduces the target's Armour for that attack by the AP value of the weapon used, to a minimum of zero. This is not a permanent effect and only applies to that attack. If an attack has an AP value but the target has no AR, there is no effect.</li></ul>"
+    },
+    {
+     "m": "d.",
+     "t": "Worked Examples",
+     "p": "P31",
+     "l": 2,
+     "h": "<p>A model with 2 HP and 1 AR is hit by a shot that would cause 2 damage. Its Armour reduces the damage to 1, so it is Injured rather than Killed.</p><p>The same model is later attacked in an Assault and takes 1 damage. The attack has an AP of 1, which reduces its AR to zero, so Armour has no effect. The model can take at most 2 damage before it is dead.</p>"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "t": "Additional Rules",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Pinned",
+     "p": "P32",
+     "l": 1,
+     "h": "<p>In the midst of combat, models sometimes get knocked off their feet or hit the deck to avoid incoming fire. This is called being Pinned. To show a model is Pinned, lie it down.</p><ul><li>If an active model becomes Pinned, it may not start any new actions this activation.</li><li>A model that starts its activation Pinned must choose Stand Up as its first action. Its owner positions it anywhere in its cube.</li><li>A Pinned model that is attacked in an Assault will Stand Up automatically, but may only Survive as its reaction. Its opponent gets +1 for fighting a Pinned enemy in that Assault.</li><li>If forced movement (Knockback, Falling, Scatter and so on) moves a model into a cube with enemy models and this makes it Pinned, an Assault is triggered if an enemy in that cube wants to fight it.</li><li>A Pinned model cannot be voluntarily moved by either player, and cannot take actions or do anything else, not even through a Leader Special Order. It can only be moved by forced movement such as Blast or Knockback.</li><li>A Pinned model never makes a Fight test.</li></ul>"
+    },
+    {
+     "m": "b.",
+     "t": "Slammed into Walls",
+     "p": "P33",
+     "l": 1,
+     "h": "<p>If a model is thrown into a wall that blocks its movement, it stays in its original cube and makes a 3-dice Survive test (X). The opposing player rolls a 3-dice 5+ test (X) on behalf of the wall, which counts as an attack. Both players compare successes.</p><ul><li><b>Model wins, or the roll is a tie</b>: the model is unharmed.</li><li><b>Wall wins</b>: the model is Pinned and loses HP equal to the difference in successes. This attack has no Armour Piercing, so the model's Armour still reduces the HP lost.</li></ul>"
+    },
+    {
+     "m": "c.",
+     "t": "Falling",
+     "p": "P33",
+     "l": 1,
+     "h": "<p>If a model falls or jumps down more than one cube, it makes a Survive test (X). The opposing player rolls Gravity dice on behalf of gravity, which counts as an attack. The number of Gravity dice depends on the fall height:</p><ul><li>1 cube: no test required.</li><li>2 cubes: 3 Gravity dice.</li><li>3 cubes: 4 Gravity dice.</li><li>4 cubes: 5 Gravity dice.</li></ul><p>Fall height is measured from the last floor the model was standing on. The further a model falls, the greater the risk of damage.</p><ul><li><b>Model wins, or the roll is a tie</b>: the model is unharmed but Pinned.</li><li><b>Gravity wins</b>: the model is Pinned and loses HP equal to the difference in successes. The attack has no Armour Piercing, so any Armour the model has still reduces the HP lost.</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "t": "Scatter and Directly Away",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Directly Away",
+     "p": "P34",
+     "l": 1,
+     "h": "<p>A number of weapon effects move a target directly away from the attacker or from an explosion.</p><ul><li>If the attacker and target are in the same cube, the attacker chooses which adjacent cube the target moves into.</li><li>Otherwise, draw a normal Line of Sight from the attacker through the target and into the first new cube beyond the target, on the same level. The target moves into that cube. If there is a choice of cubes, the attacker decides.</li></ul>"
+    },
+    {
+     "m": "b.",
+     "t": "Scatter",
+     "p": "P34",
+     "l": 1,
+     "h": "<p>Sometimes an explosion or other effect moves a model or item into a random adjacent cube. Scatter is worked out with the scatter diagram: roll a D8 and move the model or item one cube in the direction indicated. The eight numbers surround a central crosshair.</p><p>Agree which cube matches each number before you roll. The player who controls the model positions it in its new cube.</p><p>Scatter is always worked out on the same level first. If the model or item then scatters into a cube with no floor on that level, it falls until it lands on something.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Scatter on Partial Floors and Blocked Scatter",
+     "p": "P34",
+     "l": 2,
+     "h": "<ul><li>If a cube has a partial floor, such as a half-width walkway, roll one die to see whether the model lands on it or carries on falling. On a 1-4 it misses the walkway and continues to fall. On a 5+ it lands on the walkway. It can then scatter into another cube on the same level, or fall into a lower level. Nothing ever scatters upward.</li><li>If scatter is completely blocked by solid walls (including the edge of the battlefield), the model or item bounces back into its original cube. Models that fall or are thrown into walls may take damage.</li><li>Indirect weapons scattering off the battlefield miss completely and have no effect.</li><li>Items always fit in a cube and do not count towards capacity. If a model scatters into a cube it cannot fit into because of Size limits, it stays in its original cube (if on the same level), or scatters again from that cube (if it has already fallen to a lower level).</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "t": "Movement and Terrain",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Moving on the Same Level",
+     "p": "P35",
+     "l": 1,
+     "h": "<p>To move into an adjacent cube on the same level, use the shortest orthogonal path between the two cubes. Trace the path to check it is not blocked by solid walls.</p><p>The cube face the model passes through must have enough empty space for the model to fit over, under or through it. A partial wall or obstacle between two adjacent cubes can be moved over without penalty. The smallest gap a model can pass through depends on its Size (see Gap Types).</p><p>Discuss any unclear obstacles or gaps with your opponent before starting the game.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Diagonal Moves",
+     "p": "P35",
+     "l": 2,
+     "h": "<p>For a diagonal move, trace the shortest orthogonal route to the destination. There are two possible routes: forward then across, or across then forward. Check that each cube face the model must cross is empty or has a viable gap.</p><p>If one route is viable, the move can go ahead. If neither route has space, the move is not possible. A diagonal move uses one cube of movement, and only the terrain on the orthogonal route is checked. Models and items on that route are ignored, and the cube does not need a floor at the model's level.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Gap Types",
+     "p": "P36",
+     "l": 1,
+     "h": "<ul><li><b>Blocked</b>: 100% of the cube face, e.g. a solid wall. No models fit.</li><li><b>Small Gap</b>: about 25% of the cube face, e.g. a small window. Size 1 models only.</li><li><b>Medium Gap</b>: about 50% of the cube face, e.g. a large window. Size 1-2 models.</li><li><b>Large Gap</b>: about 75% of the cube face, e.g. a large door. Size 1-3 models.</li></ul><p><b>Hatch (n)</b> is a rule that can be assigned to any solid 3\" x 3\" surface before the game. It can represent a door, hatchway or other portal. A Hatch lets a model up to Size n pass through a solid floor or wall unimpeded, opens and closes automatically, and always blocks LOS just like the terrain it is assigned to.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Moving Up and Down Levels",
+     "p": "P36",
+     "l": 1,
+     "h": "<p>Models can climb up or down scenery to move between cubes using a movement action. This includes moving diagonally up or down. Models may also jump down to lower levels (see Jumping Down, page 42).</p><p>Scenery is required for climbing up or descending: a wall, ladder or large obstacle in the cube the model is in. It must be more than half a cube high, even if it is only a slim section of that height, such as a door frame.</p><p>The edge of a wall panel in an adjacent cube is not enough. If there are no walls or terrain on the four sides or corners of the starting cube, a model cannot climb to a higher level. Tall scatter terrain on a side or corner can be used for climbing, provided it connects to the level above. Tall scatter in the centre of a cube can only be used to climb to the cube directly above.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "Climbing and Descending Directly",
+     "p": "P36",
+     "l": 2,
+     "h": "<p>To climb directly up the stack, there must be a gap in the ceiling large enough to pass through to the cube above, and suitable scenery in the starting cube. A wall on any of the four sides, or terrain in any of the four corners, can be used for this.</p><p>To descend directly, there must be a gap in the floor large enough to pass through to the cube below, and suitable scenery in the cube below to descend to. A wall on any of the four sides, or terrain in any of the four corners, can be used.</p>"
+    },
+    {
+     "m": "f.",
+     "t": "Climbing Diagonally",
+     "p": "P37",
+     "l": 1,
+     "h": "<p>To climb diagonally up, trace an orthogonal route that first climbs to the cube directly above, through an open space or gap in the ceiling. Then move to one of the allowed adjacent cubes on that level, using the normal rules for moving on one level.</p><p>To make the climb, the starting cube needs a suitable wall or terrain piece on its side or corner that connects to the floor of the destination cube:</p><ul><li>A wall on the side of the cube can access the cube that connects along an edge straight ahead, or the cube on either side diagonally left or right (see Climbing Up a Wall, page 38).</li><li>A terrain piece in a corner can access the three cubes that connect to the top of that piece, going left or right or diagonally ahead (see Climbing in a Corner, page 38).</li><li>A wall across the middle of a cube can be used to climb directly up. If its ends connect to the cube sides, it can be used on those sides. If its ends connect to the cube corners, it can be used in those corners.</li></ul>"
+    },
+    {
+     "m": "g.",
+     "t": "Descending Diagonally",
+     "p": "P37",
+     "l": 2,
+     "h": "<p>To descend diagonally, reverse the process for climbing. The model traces an orthogonal route to an adjacent cube on that level, then descends to the cube below. The destination cube must have a suitable wall or scenery on the side or corner that connects to the floor of the starting cube.</p><p>On the orthogonal route only terrain is checked. The model does not interact with enemy models, items or weapons in the other cubes along that route, and those cubes do not need floors on the model's level. The model moves directly from the start cube to the adjacent diagonal destination cube using one cube of movement.</p>"
+    },
+    {
+     "m": "h.",
+     "t": "Climbing Up a Wall",
+     "p": "P38",
+     "l": 2,
+     "h": "<p>A model in a cube with one wall in it can move diagonally to three cubes with a single cube of movement, if the wall connects to the floor of the middle cube and the other two cubes lie on either side of it. Cubes that cannot be reached by climbing that wall cannot be entered by that move.</p>"
+    },
+    {
+     "m": "i.",
+     "t": "Climbing in a Corner",
+     "p": "P38",
+     "l": 2,
+     "h": "<p>Terrain pieces in a cube corner can be used for climbing, and can give access to the three cubes they connect to. The terrain must be more than half a cube high to be used. Scatter terrain that is half a cube high or less cannot be used for climbing, so that move is not possible.</p>"
+    },
+    {
+     "m": "j.",
+     "t": "Climbing Without Walls and Jump Pack",
+     "p": "P39",
+     "l": 2,
+     "h": "<p>A cube with no walls on its four sides and no terrain in its corners cannot be climbed diagonally in an Advance action. The model must first move to an adjacent cube with a suitable wall, then climb. This can need a Sprint action.</p><p>Models with the Jump Pack keyword can move up or down levels without needing a wall to climb. They can reach a cube two cubes away with a single cube of movement, using the orthogonal route first up, then sideways, then forward.</p><p>A wall or half-cube floor that does not form a solid, full-height barrier, or a gap too small for the model to fit through, does not stop movement. Models of any Size can move over such an obstacle, just as on the same level.</p>"
+    },
+    {
+     "m": "k.",
+     "t": "Climbing Outside a Building",
+     "p": "P40",
+     "l": 2,
+     "h": "<p>A model inside a building that wants to reach the floor above, with no gaps in the ceiling large enough to go straight up, must climb up the outside of the building. This is a longer orthogonal route.</p><p>Because climbing needs scenery more than half a cube high, a window frame in front of the model can allow this, but a half-cube panel on the side may not. Here the model needs a Sprint action to make two cubes of movement: first out of the window, then up the window frame and across to the roof.</p>"
+    },
+    {
+     "m": "l.",
+     "t": "Climbing and Descending Multiple Levels in One Action",
+     "p": "P41",
+     "l": 1,
+     "h": "<p>If a model wants to spend more than one cube of movement climbing or descending, it can do so only if the walls used for the vertical movement are connected to the floors of each cube along the path, or to each other, so the cube sides form a continuous surface to climb or stand on during the move.</p><p>If connected walls are used, the model does not need a floor to stand on during each cube of the move. It may keep climbing or descending until all cubes of the move are complete. 'Connected' means the wall or floor of each cube meets the next along an edge or a corner. A full cube-sized gap between one wall and the next breaks the connection. A gap no larger than half a cube in a floor can be crossed.</p>"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "t": "Partial Cubes",
+   "s": [
+    {
+     "m": "a.",
+     "t": "Finishing Movement in a Cube with No Floor",
+     "p": "P42",
+     "l": 1,
+     "h": "<p>If a model ends a move action in a cube on the same or a lower level with no floor, or moves into a cube on a lower level with no floor, it falls vertically until it enters a cube with a floor. If the floor is a half-cube, use the Scatter rules (see page 34).</p><p>Resolve falling damage as normal (see Falling, page 33). Fall height is measured from the last floor the model was standing on. The movement that caused the fall cannot continue after the fall: a Sprint cannot be one cube of movement, then a fall, then another cube.</p><p>If the model is not Pinned, it may then perform other actions. A model may not move to a cube on a higher level with no floor and then fall.</p>"
+    },
+    {
+     "m": "b.",
+     "t": "Jumping Down",
+     "p": "P42",
+     "l": 2,
+     "h": "<p>During a move action a model may descend to a lower-level cube without using walls to climb down. It may do this because no walls are available, or because it wishes to descend more levels than its movement would normally allow.</p><p>Jumping down counts as a fall, so use the Falling rules for any damage it causes. Jumping down ends the move in the cube the model lands in, even if no damage is caused. If the model is not Pinned, it may then perform other actions.</p>"
+    },
+    {
+     "m": "c.",
+     "t": "Climbing over Walls",
+     "p": "P42",
+     "l": 2,
+     "h": "<p>A model may climb up a one-level wall panel and descend the other side, if there are no floors, ceilings or walls blocking the route. This normally needs 2 cubes of movement to complete. Models with the Jump Pack keyword need only 1 cube of movement.</p>"
+    },
+    {
+     "m": "d.",
+     "t": "Gaps in Floors",
+     "p": "P43",
+     "l": 1,
+     "h": "<p>Sometimes there is a gap in the floorspace of a cube. As long as the gap is less than a full cube wide, a model may move across it to the other side and end its move at the same level. This lets models cross small gaps from a balcony or walkway to a roof.</p><p>If a model moves to a lower level, it may take falling damage as normal. Models cannot move across a cube-sized gap to a higher level, or through walls.</p>"
+    },
+    {
+     "m": "e.",
+     "t": "Half-Cubes",
+     "p": "P43",
+     "l": 1,
+     "h": "<p>If the available floorspace of a cube is half of a normal cube or less, its cube capacity is also halved. It is normally 2 Size points per side and 4 in total.</p><p>Sometimes a solid wall bisects a cube to its full height with no gaps. Each side of the wall is then its own half-cube, with its own capacity. Models on either side cannot interact with each other, so they can move away from enemies on the other side, for example. For contesting or scoring objectives, however, models on both halves are considered to be in the same cube.</p><p>If the bisecting wall has any gap in it, such as a window, then the whole cube counts as one cube and models interact as normal.</p>"
+    }
+   ]
+  }
+ ]
+}
