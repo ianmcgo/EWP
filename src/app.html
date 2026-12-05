@@ -55,7 +55,8 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .gamesel{padding:6px 8px;background:var(--panel2);font-weight:600}
 .soon{max-width:560px;margin:48px auto;padding:0 16px;text-align:center;color:var(--muted)}
 .soon h2{font-family:var(--head);color:var(--text);letter-spacing:.04em;text-transform:uppercase}
-.app.nogame .listname,.app.nogame #btnRules,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t],.app.nogame [data-rules]{display:none!important}
+.app.nogame .listname,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t]{display:none!important}
+.app.norules #btnRules,.app.norules [data-rules]{display:none!important}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}
 .ph{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
 .ph h2{margin:0;font-family:var(--head);font-size:19px;letter-spacing:.05em;text-transform:uppercase;font-weight:700;flex:1}
@@ -617,9 +618,9 @@ function store(get, key, val) {
 }
 
 const GAMES = {
-  ew: {name: "Epic Warpath", ready: true},
-  ff: {name: "Firefight", ready: false},
-  dz: {name: "Deadzone", ready: false}
+  ew: {name: "Epic Warpath", ready: true, rules: true},
+  ff: {name: "Firefight", ready: false, rules: false},
+  dz: {name: "Deadzone", ready: false, rules: true}
 };
 let game = GAMES[store(true, "ewp.game")] ? store(true, "ewp.game") : "ew";
 
@@ -629,6 +630,8 @@ function renderGame() {
   document.title = `${g.name} Army Builder`;
   $("#gameSel").value = game;
   $("#app").classList.toggle("nogame", !g.ready);
+  $("#app").classList.toggle("norules", !g.rules);
+  loadRules();
 }
 
 function renderSoon() {
@@ -2687,17 +2690,29 @@ async function play3D(kind, arg) {
   R3.el.querySelector(".r3-ok").focus();
 }
 
-const RULES = __RULES__;
+const RULESETS = {
+  ew: {rules: __RULES__, ext: true, ref: true, intro: "From the Mantic Companion online rules, with FAQ &amp; Errata v1.2 keyword changes."},
+  dz: {rules: __DZRULES__, ext: false, ref: false, intro: "Deadzone rules, summarised with page references. Work in progress: more chapters are added as the rulebook is transcribed."}
+};
+const NO_RULES = {v: "", c: []};
 let rd = {ch: -1, q: ""};
+let RS, RULES, RCH, rulesFor = null;
 const stripTags = h => h.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;|&rsquo;/g, "'").replace(/\s+/g, " ").trim();
-const RCH = RULES.c.map(c => {
-  if (/^keywords$/i.test(c.t)) {
-    const extra = DATA.glossary.map(([n, t]) => ({m: "", t: n, p: "", l: 2, h: `<p>${esc(t.replace(/\s*\[Errata v1\.2\]$/, ""))}${/\[Errata v1\.2\]$/.test(t) ? ` <span class="e-badge">ERRATA</span>` : ""}</p>`}));
-    return Object.assign({}, c, {s: [{m: "", t: "Keywords", p: "P46", l: 1, h: "<p>Every keyword in the game. Entries marked ERRATA are updated by FAQ &amp; Errata v1.2.</p>"}].concat(extra)});
-  }
-  return c;
-});
-RCH.forEach(c => c.s.forEach(s => { s.x = (s.t + " " + stripTags(s.h)).toLowerCase(); }));
+function loadRules() {
+  if (rulesFor === game) return;
+  rulesFor = game;
+  RS = RULESETS[game] || {rules: NO_RULES, ext: false, ref: false, intro: ""};
+  RULES = RS.rules;
+  rd = {ch: -1, q: ""};
+  RCH = RULES.c.map(c => {
+    if (game === "ew" && /^keywords$/i.test(c.t)) {
+      const extra = DATA.glossary.map(([n, t]) => ({m: "", t: n, p: "", l: 2, h: `<p>${esc(t.replace(/\s*\[Errata v1\.2\]$/, ""))}${/\[Errata v1\.2\]$/.test(t) ? ` <span class="e-badge">ERRATA</span>` : ""}</p>`}));
+      return Object.assign({}, c, {s: [{m: "", t: "Keywords", p: "P46", l: 1, h: "<p>Every keyword in the game. Entries marked ERRATA are updated by FAQ &amp; Errata v1.2.</p>"}].concat(extra)});
+    }
+    return c;
+  });
+  RCH.forEach(c => c.s.forEach(s => { s.x = (s.t + " " + stripTags(s.h)).toLowerCase(); }));
+}
 
 function openRules(ch, si) {
   if (ch !== undefined) { rd.ch = ch; rd.q = ""; }
@@ -2724,10 +2739,10 @@ function secHead(s, ci, si) {
 function renderReader() {
   const q = rd.q.trim().toLowerCase();
   const n = RCH.length;
-  const ext = [[RULES_URL, "Rulebook PDF"], [ERRATA_URL, "FAQ &amp; Errata PDF"]];
+  const ext = RS.ext ? [[RULES_URL, "Rulebook PDF"], [ERRATA_URL, "FAQ &amp; Errata PDF"]] : [];
   let nav = `<button class="rn" data-rch="-1" ${!q && rd.ch === -1 ? 'aria-current="true"' : ""}>Contents</button>` + RCH.map((c, i) => `<button class="rn" data-rch="${i}" ${!q && rd.ch === i ? 'aria-current="true"' : ""}><span>${i + 1}</span>${esc(c.t)}</button>`).join("")
     + ext.map(([u, t], k) => `<a class="rn ext" href="${u}" target="_blank" rel="noopener"><span>${n + k + 1}</span>${t} ↗</a>`).join("")
-    + `<button class="rn" data-rch="-2" ${!q && rd.ch === -2 ? 'aria-current="true"' : ""}><span>${n + 3}</span>Rules Reference</button>`;
+    + (RS.ref ? `<button class="rn" data-rch="-2" ${!q && rd.ch === -2 ? 'aria-current="true"' : ""}><span>${n + 3}</span>Rules Reference</button>` : "");
   let main = "";
   if (q) {
     const terms = q.split(/\s+/).filter(Boolean);
@@ -2745,11 +2760,11 @@ function renderReader() {
   } else if (rd.ch === -2) {
     main = `<div class="rchead"><small>Reference</small><h2>Rules Reference</h2></div><div class="qr-view">${quickRefHtml()}</div><div class="rpager"><span></span><button class="tbtn" data-qrprint>🖨 Print this sheet</button></div>`;
   } else if (rd.ch < 0 || rd.ch >= RCH.length) {
-    main = `<h2>${esc(RULES.v || "Epic Warpath Rules")}</h2><p class="hint">From the Mantic Companion online rules, with FAQ &amp; Errata v1.2 keyword changes. Tap a chapter or search above.</p><div class="rtoc">` +
+    main = `<h2>${esc(RULES.v || "Rules")}</h2><p class="hint">${RS.intro} Tap a chapter or search above.</p><div class="rtoc">` +
       RCH.map((c, i) => `<button class="rtc" data-rch="${i}"><span>${i + 1}</span><b>${esc(c.t)}</b><small>${(k => k + " section" + (k === 1 ? "" : "s"))(c.s.filter(s => s.t && s.l === 1).length || c.s.length)}</small></button>`).join("") +
-      `<a class="rtc ext" href="${RULES_URL}" target="_blank" rel="noopener"><span>${n + 1}</span><b>Rulebook PDF ↗</b><small>Full Epic Warpath rulebook (Mantic)</small></a>` +
-      `<a class="rtc ext" href="${ERRATA_URL}" target="_blank" rel="noopener"><span>${n + 2}</span><b>FAQ &amp; Errata PDF ↗</b><small>v1.2 – free download from Mantic's store</small></a>` +
-      `<button class="rtc" data-rch="-2"><span>${n + 3}</span><b>Rules Reference</b><small>One-page quick reference sheet</small></button>` + `</div>`;
+      (RS.ext ? `<a class="rtc ext" href="${RULES_URL}" target="_blank" rel="noopener"><span>${n + 1}</span><b>Rulebook PDF ↗</b><small>Full Epic Warpath rulebook (Mantic)</small></a>` +
+      `<a class="rtc ext" href="${ERRATA_URL}" target="_blank" rel="noopener"><span>${n + 2}</span><b>FAQ &amp; Errata PDF ↗</b><small>v1.2 – free download from Mantic's store</small></a>` : "") +
+      (RS.ref ? `<button class="rtc" data-rch="-2"><span>${n + (RS.ext ? 3 : 1)}</span><b>Rules Reference</b><small>One-page quick reference sheet</small></button>` : "") + `</div>`;
   } else {
     const c = RCH[rd.ch];
     const toc = c.s.map((s, si) => s.t && s.l === 1 ? `<button class="rt" data-go="${rd.ch}:${si}">${esc(s.t)}</button>` : "").join("");
