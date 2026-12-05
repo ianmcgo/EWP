@@ -624,6 +624,40 @@
      "h": "<p>If the available floorspace of a cube is half of a normal cube or less, its cube capacity is also halved. It is normally 2 Size points per side and 4 in total.</p><p>Sometimes a solid wall bisects a cube to its full height with no gaps. Each side of the wall is then its own half-cube, with its own capacity. Models on either side cannot interact with each other, so they can move away from enemies on the other side, for example. For contesting or scoring objectives, however, models on both halves are considered to be in the same cube.</p><p>If the bisecting wall has any gap in it, such as a window, then the whole cube counts as one cube and models interact as normal.</p>"
     }
    ]
+  },
+  {
+   "m": "",
+   "t": "Scenarios",
+   "s": [
+    {
+     "m": "",
+     "t": "The Crossroads",
+     "p": "P84",
+     "l": 1,
+     "h": "<p>An area of high-rise skyscrapers has been hit by heavy bombing. The rubble is dangerous, so the only safe ground is the roads between the buildings. Both sides have set up defences at the intersections, which are now the key objectives for controlling the city.</p><h4>Scenario setup</h4><ul><li>Recommended for 150 points or less. The board is 10 cubes across, made from overlapping 2x8 strips or several mats. It can also be played on an 8x8 board by reducing the depth of the deployment zones. Place some ruined building terrain in the centre and scatter pieces along each road.</li><li>There are four purple deployment zones. The starting player deploys half of their Strike Team (by model count, not counting models that start off the table) in one zone. The opponent does the same in any other zone. The starting player then places their remaining models in another empty zone, followed by the opponent in the last zone.</li><li>The scenario can also be played as a four-player game, with each player taking one deployment zone.</li></ul><h4>Victory points</h4><ul><li>Killing an enemy model: the VP value on its stat line.</li><li>Discovering Intel: gain 1 VP immediately and discard the Intel token.</li><li>Claiming an objective: you must have the only models in the cube. You gain 2 VP per objective claimed at the end of each Round. VPs are awarded per objective, not per model.</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "Sliding Floors",
+     "p": "P85",
+     "l": 1,
+     "h": "<p>This is not a new scenario. It is an alternate board layout that can be used with several existing scenarios to add variety: 1, 3, 4, 5, 6, 7, 11, 12, 13, 14, 15 and 16, plus Plant the Flag, The Monster's Lair and The Floor is Lava from this book. The area has been hit by seismic activity, so the battle zone is unusual, but the mission objectives must still be achieved.</p><h4>Scenario setup</h4><ul><li>The board uses one mat cut into four 2x8 cube strips, or two mats side by side with the play area marked out. Place strip 1 on the table.</li><li>Roll a d8 to set the offset of strip 2 using the table below. Roll again for strip 3, offset from strip 2, and again for strip 4, offset from strip 3. The result is a board 8 cubes deep, with each strip 1 or 2 cubes offset from the one before.</li><li>Example: strip 2 rolls 5, strip 3 rolls 8 and strip 4 rolls 3. Each strip is then offset from the previous one as shown in the layout diagram.</li><li>Place the terrain within the board. Board edges block line of sight and count as solid walls as usual. Indirect weapons and grenades may fire over board edges if they are in range.</li><li>Use the deployment zones, objectives and victory conditions from your chosen scenario. Objectives are placed as shown for that scenario, shifting with each strip. The example layout in the book is set up for the Patrol scenario.</li></ul><h4>Strip offset table (d8)</h4><ul><li>1-2: strip is offset 2 cubes left.</li><li>3-4: strip is offset 1 cube left.</li><li>5-6: strip is offset 1 cube right.</li><li>7-8: strip is offset 2 cubes right.</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "Multiplayer Games",
+     "p": "P86",
+     "l": 1,
+     "h": "<p>Follow this guidance for games with more than two players.</p><h4>Initiative and Recon</h4><ul><li>Round 1: players roll Recon and take the initiative in order of highest to lowest successes, re-rolling ties to decide who is highest among the tied players. The top half of scoring players roll on the Winner's Recon Table (one player when there are three players, two with four or five players, and so on). The rest roll on the Loser's Recon Table.</li><li>Round 2 onwards: for initiative, each player rolls a number of D8s equal to the Command Dice they have available this Round, plus these modifiers. The player who went first last Round uses two fewer dice. The player who finished activating first last Round uses one more die. A 5+ is a success. Initiative goes in order of highest to lowest successes. Ties are broken by the order in which players finished last Round, with the player who finished earlier winning the tie.</li><li>For a three-player game, use the deployment layout shown in the book.</li></ul><h4>Scenario setup</h4><ul><li>A single-mat game for three Strike Teams of 100-150 points. Three coloured areas show the deployment zones.</li><li>Grey cubes are objectives that can only be claimed by the Strike Team deployed in the matching colour area. This means each player has to choose between going left to claim their objective or defending the one near their deployment from the opponent on their right.</li></ul><h4>Victory points</h4><ul><li>Claiming an objective: you must have the only models in the cube. You gain 4 VP for each objective you claim at the end of each Round. VPs are awarded per objective claimed, not per model.</li><li>Killing an enemy model: the VP value on its stat line.</li><li>Picking up Intel: gain 1 VP immediately and discard the Intel token when it is picked up.</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "Multimat Games",
+     "p": "P87",
+     "l": 1,
+     "h": "<p>Follow this guidance for games with two mats. This is recommended for games of 350 points or more, and can be used for two or more Strike Teams on each side.</p><h4>Scenario setup</h4><ul><li>Each player states which cube in the stack will be their cache cube, marked X in their deployment zone. It can be at any level the player chooses.</li><li>Use all 18 item tokens in this game rather than the usual eight. Use additional Command Dice for large games, using the table below. Add your Tactician value to the base number.</li><li>Place a terminal model (for example, a terrain crate sci-fi scenery piece, or a token marked T) in the cubes on the lowest accessible level. Any model in a cube with a terminal may perform a Special Action to access it. The terminal dispenses one Intel item. If the model accessing it can pick up the item, it does so immediately without any further action. Otherwise, place a token in the cube to represent the Intel item. The normal rules for picking up items apply to it. Then roll one d8: on a 7 or 8, the model has triggered a Booby Trap. Models may not perform a Special Action if there are unpinned enemy models in the cube.</li></ul><h4>Victory points</h4><ul><li>Killing an enemy model: the VP value on its stat line.</li><li>Discovering Intel: gain 1 VP immediately and discard the Intel token.</li><li>Recovering items and depositing them at your cache (X): to retrieve an item, you must first pick up an item token placed during set-up, then the model must move into their nominated cache cube. The item is removed from play when the model enters the cube by any means, and no other action is needed. Gain 2 VP per item scored.</li></ul><h4>Large game values</h4><table><thead><tr><th>Strike Team points</th><th>VP required to win</th><th>Base Command Dice used</th></tr></thead><tbody><tr><td>250</td><td>25</td><td>4</td></tr><tr><td>300</td><td>30</td><td>5</td></tr><tr><td>350</td><td>35</td><td>6</td></tr><tr><td>400</td><td>40</td><td>7</td></tr></tbody></table>"
+    }
+   ]
   }
  ]
 }
