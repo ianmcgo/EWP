@@ -3762,6 +3762,918 @@
      }
     ]
    }
+  ],
+  "enforcers": [
+   {
+    "name": "Kyro, Teraton Pest Control",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, ,, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Es345 'Monarch'",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(3), Jump Pack, Scout, Tactician(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Genling Bullpup",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Forward Observer",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "3+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Communications Relay, Hacker, Jump Pack, Scout, Tactician(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     },
+     {
+      "name": "Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(3), ,, Indirect"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Sergeant Howlett",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Frenzy(1), Jump Pack, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Phase Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Lt Commander Roca",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Jump Pack, Scout, Tactician(2)",
+    "orders": "",
+    "vp": 3,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, ,, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), ,, Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder Sergeant (Shotgun)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(3+), Scout, Tactician(1), Target Acquisition",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Shotgun",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder Sergeant (TAG Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(3+), Scout, Tactician(1), Target Acquisition",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "TAG Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder Sergeant (TAG Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(3+), Scout, Tactician(1), Target Acquisition",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "TAG Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Sergeant (Energy Gauntlet + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack, Recon(4+), Tactician(1), Mobile Infantry",
+    "orders": "",
+    "vp": 2,
+    "pts": 23,
+    "weapons": [
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Sergeant (Wristblade + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack, Recon(4+), Tactician(1), Mobile Infantry",
+    "orders": "",
+    "vp": 2,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Wristblade",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Sergeant (Laser Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack, Recon(4+), Tactician(1), Mobile Infantry",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Captain (Energy Gauntlet + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack, Recon(5+), Tactician(2), Stalwart",
+    "orders": "",
+    "vp": 2,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Captain (Laser Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack, Recon(5+), Tactician(2), Stalwart",
+    "orders": "",
+    "vp": 2,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Captain (Phase Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack, Recon(5+), Tactician(2), Stalwart",
+    "orders": "",
+    "vp": 2,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Phase Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Peacekeeper Captain (Wristblade + Db Laser Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Recon(5+), Solid, Tactician(2), Bastion",
+    "orders": "",
+    "vp": 3,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Wristblade",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Db Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, ,, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Peacekeeper Captain (Phase Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Recon(5+), Solid, Tactician(2), Bastion",
+    "orders": "",
+    "vp": 3,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Phase Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Sentry Gun",
+    "type": "Troop",
+    "stats": {
+     "SP": "0/0",
+     "RA": "4+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct",
+    "orders": "",
+    "vp": 0,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Heavy Rifle",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Defender",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Defender Shield, Headstrong, Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Shotgun",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Defender Shield",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback, ,, Stun"
+     }
+    ]
+   },
+   {
+    "name": "D.o.g. Drone",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/4",
+     "RA": "6+",
+     "FI": "7+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Construct, Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Burst Laser",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, ,, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Medi-bot",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defender Shield, Medic",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Electro Shock",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Stun"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Jet Bike (Dominator Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/5",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Evade, Flight, Resilient(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Dominator Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, ,, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Jet Bike (Burst Laser)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/5",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Evade, Flight, Resilient(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Burst Laser",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, ,, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Jet Bike (Missile Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/5",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Evade, Flight, Resilient(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Missile Launcher",
+      "range": "R8",
+      "ap": "AP5",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder Infiltrator",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/5",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Scout",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "Damantor Sniper Platform",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/1",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Resilient(1), Vehicle",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Polaris Railgun",
+      "range": "R8",
+      "ap": "AP2",
+      "keywords": "Firing Platform(1), ,, Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Mk IV Novashock Peacekeeper (Heavy Fusion Gun)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/1",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "3+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Heavy Fusion Gun",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Explosive, ,, Frag(4)"
+     }
+    ]
+   },
+   {
+    "name": "Mk IV Novashock Peacekeeper (Heavy Thermal Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/1",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "3+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Heavy Thermal Rifle",
+      "range": "R3",
+      "ap": "AP2",
+      "keywords": "Dismantle, ,, Firing Platform(1)"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Heavy Burst Laser)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 39,
+    "weapons": [
+     {
+      "name": "Heavy Burst Laser",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Suppression, ,, Weight of Fire(2)"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Polaris Cannon)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 41,
+    "weapons": [
+     {
+      "name": "Polaris Cannon",
+      "range": "R10",
+      "ap": "AP4",
+      "keywords": "Firing Platform(1)"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Chainsaw + Assault Flamer)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 44,
+    "weapons": [
+     {
+      "name": "Chainsaw",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Assault Flamer",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Grav-ram Spear + Grav-ram Spear + Agressor Shield)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 5,
+    "pts": 46,
+    "weapons": [
+     {
+      "name": "Grav-ram Spear",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Smash(1)"
+     },
+     {
+      "name": "Grav-ram Spear",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "Explosive, ,, Frag(3)"
+     },
+     {
+      "name": "Agressor Shield",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Defender Shield"
+     }
+    ]
+   }
   ]
  }
 }
