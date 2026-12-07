@@ -71,6 +71,9 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-btn.primary{border-color:var(--fac);background:var(--fac);color:#111}
 .dz-btn.danger{border-color:#c0504d;color:#e08080}
 .dz-btn.small{padding:3px 8px;font-size:12px;margin-left:auto}
+.dz-btn:disabled{opacity:.4;cursor:not-allowed}
+.dz-why{display:block;font-size:12px;color:#e08080;margin-top:4px;text-align:right}
+.dz-why:empty{display:none}
 .dz-input{width:100%;max-width:420px;padding:8px;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text);font:inherit}
 .dz-field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);margin-bottom:6px}
 .dz-over{color:#e08080}
@@ -768,10 +771,10 @@ function dzCatalogueHtml(fid) {
     const pts = g.items.map(i => cat[i].pts), vps = g.items.map(i => cat[i].vp);
     const range = Math.min(...pts) === Math.max(...pts) ? `${pts[0]} pts, ${vps[0]} VP` : `${Math.min(...pts)}–${Math.max(...pts)} pts`;
     const head = `<summary><b>${esc(g.base)}</b><span>${first.type ? esc(first.type) + ", " : ""}${range}</span></summary>`;
-    if (g.items.length === 1) return `<details class="dz-fold dz-addunit">${head}${dzUnitHtml(first)}<button class="dz-btn primary small" data-addunit="${g.items[0]}">Add to list</button></details>`;
+    if (g.items.length === 1) return `<details class="dz-fold dz-addunit">${head}${dzUnitHtml(first)}${dzAddBtn(dzCurList(), cat, g.items[0])}</details>`;
     const opts = g.items.map(i => `<option value="${i}">${esc(loadout(cat[i].name))}: ${cat[i].pts} pts, ${cat[i].vp} VP</option>`).join("");
     const variants = g.items.map((i, k) => `<div class="dz-variant"${k ? " hidden" : ""} data-variant="${i}">${dzUnitHtml(cat[i])}</div>`).join("");
-    return `<details class="dz-fold dz-addunit">${head}<label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}<button class="dz-btn primary small" data-addunit="${g.items[0]}">Add to list</button></details>`;
+    return `<details class="dz-fold dz-addunit">${head}<label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}${dzAddBtn(dzCurList(), cat, g.items[0])}</details>`;
   };
   return `<h3 class="dz-h3">Add units</h3>${groups.map(row).join("")}`;
 }
@@ -930,6 +933,16 @@ function dzVariantsOf(fid, u) {
   return ((DZ.catalogue || {})[fid] || []).filter(c => c.name.split(" (")[0].trim() === base);
 }
 
+function dzAddBlock(l, u) {
+  if (!l || !u) return "";
+  if (dzSum(l.units, "pts") + (u.pts || 0) > dzLimitOf(l)) return `Over the ${dzLimitOf(l)} point limit`;
+  const before = dzCheck(l.units), after = dzCheck([...l.units, u]);
+  return after.find(m => !before.includes(m)) || "";
+}
+function dzAddBtn(l, cat, i) {
+  const r = dzAddBlock(l, cat[i]);
+  return `<button class="dz-btn primary small" data-addunit="${i}"${r ? ` disabled title="${esc(r)}"` : ""}>Add to list</button><span class="dz-why">${esc(r)}</span>`;
+}
 function dzCurList() { return dzNav.screen === "list" ? dzFindList(dzNav.list) : null; }
 
 function dzBarHtml(l) {
@@ -1005,6 +1018,8 @@ document.querySelector("main").addEventListener("click", e => {
   if ((x = hit("data-addunit"))) {
     const l = dzFindList(dzNav.list);
     const u = l && ((DZ.catalogue || {})[l.faction] || [])[+x.dataset.addunit];
+    const why = dzAddBlock(l, u);
+    if (why) { toast(why); return; }
     if (u) { l.units.push(JSON.parse(JSON.stringify(u))); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
     return;
   }
@@ -1030,7 +1045,11 @@ document.querySelector("main").addEventListener("change", e => {
   if (!e.target.matches("[data-loadout]")) return;
   const d = e.target.closest("details"), v = e.target.value;
   d.querySelectorAll(".dz-variant").forEach(x => x.hidden = x.dataset.variant !== v);
-  d.querySelector("[data-addunit]").dataset.addunit = v;
+  const btn = d.querySelector("[data-addunit]"), l = dzCurList(), cat = (DZ.catalogue || {})[l ? l.faction : null] || [];
+  btn.dataset.addunit = v;
+  const why = dzAddBlock(l, cat[+v]);
+  btn.disabled = !!why; btn.title = why;
+  btn.nextElementSibling.textContent = why;
 });
 
 $("#bar").addEventListener("change", e => {
@@ -2057,7 +2076,7 @@ $("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", 
 $("#closeDice").onclick = () => $("#drawer").classList.remove("open");
 
 const DEFAULT_FACES = {Black: [0, 0, 1, 1, 1, 2], Orange: [0, 1, 1, 1, 2, 2], Green: [1, 1, 2, 2, 2, 3]};
-let dice = {n: 6, need: 5, explode: false, last: null, cmd: {Black: 3, Orange: 0, Green: 0}, rolled: [], rerolls: 0, spent: 0, tgt: null, faces: JSON.parse(JSON.stringify(DEFAULT_FACES))};
+let dice = {n: 6, need: 5, explode: false, last: null, cmd: {Black: 3, Orange: 0, Green: 0}, rolled: [], rerolls: 0, rrOverride: null, spent: 0, tgt: null, faces: JSON.parse(JSON.stringify(DEFAULT_FACES))};
 try { const sd = JSON.parse(store(true, "ewp_dice_v2") || "null"); if (sd) dice = Object.assign(dice, sd, {last: null, rolled: [], tgt: null, explode: false}); } catch (e) {}
 if (dice.anim3d === undefined) dice.anim3d = true;
 if (dice.sound === undefined) dice.sound = true;
@@ -2113,8 +2132,9 @@ function rollTgt() {
 function rollCmd() {
   dice.rolled = [];
   ["Black", "Orange", "Green"].forEach(c => { for (let i = 0; i < (dice.cmd[c] || 0); i++) dice.rolled.push(Object.assign({c, rr: 0}, cmdRoll(c))); });
-  dice.rerolls = armyDice().cmdUnits;
+  dice.rerolls = rerollsPerRoll();
 }
+function rerollsPerRoll() { return dice.rrOverride !== null ? dice.rrOverride : armyDice().cmdUnits; }
 
 
 const SCN = [
@@ -2313,7 +2333,8 @@ function renderDice() {
     h += back("Command Dice") + `<div class="dsec">
     <div class="drow">${["Black", "Orange", "Green"].map(c => `<span class="die"><i class="${c}"></i>${c}<span class="stepper"><button data-cstep="${c}" data-d="-1">−</button><b>${dice.cmd[c] || 0}</b><button data-cstep="${c}" data-d="1">+</button></span></span>`).join("")}</div>
     <div class="drow"><button class="tbtn" data-roll="fromarmy">Use my army: 3 Black + Tacticians (${ad.Black}B ${ad.Orange}O ${ad.Green}G)</button></div>
-    <p class="hint" style="margin:0 0 10px">After rolling, tap a die to re-roll it: one re-roll per Command Unit in your list (${ad.cmdUnits}).</p>
+    <div class="drow"><span class="hint">Re-rolls per roll</span><span class="stepper"><button data-rrstep="-1">−</button><b style="min-width:24px;text-align:center">${rerollsPerRoll()}</b><button data-rrstep="1">+</button></span>${dice.rrOverride !== null ? `<button class="tbtn" data-rrstep="auto">Use army (${ad.cmdUnits})</button>` : ""}</div>
+    <p class="hint" style="margin:0 0 10px">After rolling, tap a die to re-roll it. Re-rolls default to one per Command Unit in your army (${ad.cmdUnits}); change the number above.</p>
     <button class="rollbtn wide" data-roll="cmd">Roll ${(dice.cmd.Black || 0) + (dice.cmd.Orange || 0) + (dice.cmd.Green || 0)} Command Dice</button>
     <details style="margin-top:12px"><summary class="hint" style="cursor:pointer">Command dice faces</summary>
     <p class="hint">Black: 2 blank, 3 × one sword, 1 × two swords. Orange: 1 blank, 3 × one, 2 × two. Green: 2 × one, 3 × two, 1 × three. Edit if your dice differ (0 = blank).</p>
@@ -2335,6 +2356,7 @@ $("#diceBody").addEventListener("click", e => {
   if (b.dataset.dn) dice.n = +b.dataset.dn;
   else if (b.dataset.dstep) dice.n = Math.max(1, Math.min(60, dice.n + +b.dataset.dstep));
   else if (b.dataset.need) dice.need = +b.dataset.need;
+  else if (b.dataset.rrstep) { if (b.dataset.rrstep === "auto") dice.rrOverride = null; else dice.rrOverride = Math.max(0, Math.min(20, rerollsPerRoll() + +b.dataset.rrstep)); }
   else if (b.dataset.cstep) { const c = b.dataset.cstep; dice.cmd[c] = Math.max(0, Math.min(20, (dice.cmd[c] || 0) + +b.dataset.d)); }
   else if (b.dataset.roll) {
     const r = b.dataset.roll;
