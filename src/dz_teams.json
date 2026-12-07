@@ -4319,6 +4319,744 @@
     ]
    },
    {
+    "name": "Enforcer Drone (Accutek Shotgun)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct, Flight",
+    "orders": "",
+    "vp": 1,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Accutek Shotgun",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Drone (Stealth Drone)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct, Flight",
+    "orders": "",
+    "vp": 0,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Stealth Drone",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Shield Generator(2)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Drone (Command Drone)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct, Flight",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Command Drone",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Combat Team Training, ,, Tactician(2)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Drone (Minelayer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct, Flight",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Minelayer",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Trap(Frag (3))"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder (TAG Pistol)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Scout",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "TAG Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder (TAG Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Scout",
+    "orders": "",
+    "vp": 2,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "TAG Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder (TAG Pistol, Engineer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Scout",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "TAG Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Dismantle, ,, Engineer"
+     }
+    ]
+   },
+   {
+    "name": "Pathfinder (Sniper Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Scout",
+    "orders": "",
+    "vp": 3,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "Assault Enforcer (Wristblade + Pistol)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Wristblade",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Assault Enforcer (Phase Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Phase Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Assault Enforcer (Thermal Mines + Pistol, Breach & Eradicate)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Thermal Mines",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "Dismantle"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Assault Enforcer (Fusion Gun, Breach & Eradicate)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Fusion Gun",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Explosive, ,, Frag(3)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Laser Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Incinerator)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Incinerator",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Thermal Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Thermal Rifle",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Pistol, Engineer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Dismantle, ,, Engineer, Hacker"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Pistol, Medic)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Medic"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Laser Rifle, Engineer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Dismantle, ,, Engineer, Hacker, Rapid Fire"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Burst Laser)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Burst Laser",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, ,, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Operative Missile Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 3,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Operative Missile Launcher",
+      "range": "R8",
+      "ap": "AP5",
+      "keywords": "Heavy, ,, Holo-Sight"
+     }
+    ]
+   },
+   {
+    "name": "Enforcer Operative (Sniper Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Jump Pack",
+    "orders": "",
+    "vp": 3,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "Peacekeeper (Incinerator + Energy Gauntlet)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Incinerator",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Peacekeeper (Dominator Rifle + Energy Gauntlet)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 23,
+    "weapons": [
+     {
+      "name": "Dominator Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, ,, Weight of Fire(1)"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Peacekeeper (Dominator Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Dominator Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Defender Shield, ,, Rapid Fire, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Peacekeeper (Burst Laser + Energy Gauntlet)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Burst Laser",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, ,, Weight of Fire(1)"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Assault Peacekeeper (Dominator Rifle + Wristblade)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Solid",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Dominator Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, ,, Weight of Fire(1)"
+     },
+     {
+      "name": "Wristblade",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Assault Peacekeeper (Phase Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Jump Pack, Solid",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Phase Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
     "name": "D.o.g. Drone",
     "type": "Specialist",
     "stats": {
@@ -4553,7 +5291,7 @@
     ]
    },
    {
-    "name": "Strider (Heavy Burst Laser)",
+    "name": "Strider (Heavy Burst Laser, Heavy Support)",
     "type": "Support",
     "stats": {
      "SP": "1/2",
@@ -4579,7 +5317,7 @@
     ]
    },
    {
-    "name": "Strider (Polaris Cannon)",
+    "name": "Strider (Polaris Cannon, Tank Buster)",
     "type": "Support",
     "stats": {
      "SP": "1/2",
@@ -4605,7 +5343,7 @@
     ]
    },
    {
-    "name": "Strider (Chainsaw + Assault Flamer)",
+    "name": "Strider (Chainsaw + Assault Flamer, Urban Assault)",
     "type": "Support",
     "stats": {
      "SP": "1/2",
@@ -4637,7 +5375,7 @@
     ]
    },
    {
-    "name": "Strider (Grav-ram Spear + Grav-ram Spear + Agressor Shield)",
+    "name": "Strider (Grav-ram Spear + Grav-ram Spear + Agressor Shield, Ajax)",
     "type": "Support",
     "stats": {
      "SP": "1/2",
