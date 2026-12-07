@@ -701,13 +701,16 @@ const dzListsOf = fid => dzLists.filter(l => fid === null || (l.faction || null)
 const dzFindList = id => dzLists.find(l => l.id === id) || null;
 let dzNav = {screen: "home", fac: null, team: -1, list: null};
 
+function dzKwChips(str) {
+  return str.split(/,\s*/).filter(Boolean).map(k => kwChip(k.trim(), true)).join(" ");
+}
 function dzUnitHtml(u, removeIdx, variants) {
-  const kw = u.keywords ? `<p><b>Keywords:</b> ${esc(u.keywords)}</p>` : "";
+  const kw = u.keywords ? `<p><b>Keywords:</b> ${dzKwChips(u.keywords)}</p>` : "";
   const ord = u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : "";
   const typeRow = u.type ? `<p><b>Type:</b> ${esc(u.type)}</p>` : "";
   const loadSel = removeIdx !== undefined && variants && variants.length > 1 ? `<label class="dz-field">Loadout <select class="dz-input" data-setloadout="${removeIdx}">${variants.map(v => `<option value="${esc(v.name)}"${v.name === u.name ? " selected" : ""}>${esc(dzLoadoutName(v.name))}: ${v.pts} pts, ${v.vp} VP</option>`).join("")}</select></label>` : "";
   const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
-  const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${esc(w.keywords || "-")}</td></tr>`).join("");
+  const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${w.keywords ? dzKwChips(w.keywords) : "-"}</td></tr>`).join("");
   const rm = removeIdx === undefined ? "" : `<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
   return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${loadSel}${typeRow}${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
 }
@@ -1355,14 +1358,15 @@ function unitCard(u) {
   return h;
 }
 
+function GLOSS() { return game === "dz" ? ((RULESETS.dz.rules.g) || []) : DATA.glossary; }
 function glossFor(k) {
   const base = k.replace(/\s*[\(\[].*$/, "").trim().toLowerCase();
   const alias = {"apc": "apc", "ap1": "armour penetration", "ap2": "armour penetration", "ap3": "armour penetration", "ap4": "armour penetration",
     "orbital deployment": "orbital (or subterranean) deployment", "quick fix": "quick-fix", "indirect only": "indirect (only)"};
   let key = alias[base] || base;
   if (/^indirect\s*\(only\)/i.test(k)) key = "indirect (only)";
-  return DATA.glossary.find(([n]) => n.toLowerCase().replace(/\s*[\(\[].*$/, "") === key.replace(/\s*[\(\[].*$/, "") && (key !== "indirect (only)" || n.toLowerCase().startsWith("indirect (only)")))
-    || DATA.glossary.find(([n]) => n.toLowerCase().startsWith(key));
+  return GLOSS().find(([n]) => n.toLowerCase().replace(/\s*[\(\[].*$/, "") === key.replace(/\s*[\(\[].*$/, "") && (key !== "indirect (only)" || n.toLowerCase().startsWith("indirect (only)")))
+    || GLOSS().find(([n]) => n.toLowerCase().startsWith(key));
 }
 
 function kwChip(k, inline) {

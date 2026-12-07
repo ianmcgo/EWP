@@ -1,5 +1,5 @@
 {
- "v": "Deadzone Rules (in progress: pages 13-43)",
+ "v": "Deadzone Rules (in progress: pages 13-56, keywords on 48-49 and 54-56)",
  "c": [
   {
    "n": 1,
@@ -837,6 +837,406 @@
      "img": "multimat.jpg"
     }
    ]
+  },
+  {
+   "n": 15,
+   "t": "Keywords",
+   "s": [
+    {
+     "m": "",
+     "t": "Keywords",
+     "p": "P48",
+     "l": 1,
+     "h": "<p>Deadzone keywords, transcribed from the rulebook (pages 48, 49, 54, 55 and 56). Tap a keyword anywhere in the app for its popup.</p>"
+    },
+    {
+     "m": "",
+     "t": "Defence Cloud",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>A model with this keyword may deploy Toxic Smoke (3) in the cube it occupies at the beginning or end of its activation as a free action, even if there are enemy models in the same cube. One-Use.</p>"
+    },
+    {
+     "m": "",
+     "t": "Defender Shield",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>The model with this keyword / equipment, and all Size 1 or 2 friendly models in the same cube, have +1 to their Armour (AR) stat. Each model can only benefit from a single Defender Shield Armour bonus at a time. Only Size 1 or 2 models may take a Defender Shield from their Equipment list.</p>"
+    },
+    {
+     "m": "",
+     "t": "Dismantle",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>A model with any of the Vehicle, Bike, Walker or Construct keywords will take 1 additional damage if it takes damage from a weapon or environmental effect with Dismantle. Resolve the dice test for the attack, take Armour and AP into account, then apply any Dismantle, Tough and Toxic (if applicable) at the same time to increase/decrease total damage.</p>"
+    },
+    {
+     "m": "",
+     "t": "Drop Suit",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>A model with this keyword is not deployed with the rest of the Strike Team. Instead, the active friendly model already in play may call in a Drop Suit model currently off table using a Special Action. The Drop Suit model must activate in every Round of the game, even if it has not been called into play yet. Don't forget to include it when passing a Turn. When called in, the controlling player may place the Drop Suit model in any cube on the table which contains no models. If there is a stack, place it on the top level. The force of the model's entry may send nearby models flying - the Drop Suit model rolls a 3 dice 4+ test (X) for the strength of the attack. Models in all adjacent cubes must roll a 3 dice Survive test (X). Roll once for the attack and separately for each target model's survival roll. Draw or Survive has more successes: Nothing happens to this model. Drop Suit roll has more successes: No direct damage is caused but the target model is moved directly away from the Drop Suit model into a different cube on the same level and is Pinned. Damage may be caused by a model falling or hitting a wall. If the Drop Suit model was activated while off the board, it will still be marked as activated when it is placed on the board. Otherwise, the Drop Suit model is able to activate as normal during one of the controlling player's following Turns (you may not use a +1 Model Command die to activate it on the current Turn). For the rest of the game, the model equipped with Drop Suit counts as having a Jump Pack.</p>"
+    },
+    {
+     "m": "",
+     "t": "Elusive (N)",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>A model with this keyword applies +n dice modifier when performing a Survive test when they are the target of a Shoot action which uses a Ranged test (X). Elusive is cumulative.</p>"
+    },
+    {
+     "m": "",
+     "t": "Energy Shield (N)",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>Energy Shields take effect whenever the model is due to take damage following an opposed dice roll, but before any Armour or Armour Piercing (or Tough, Toxic etc) is taken into account or damage applied. If you wish to purchase a re-roll for the attack or Survive dice roll, this must be done before Energy Shields are rolled. The model with Energy Shields must make an (n) dice 6+ test. For each success you roll, 1 point of the damage due is absorbed by the Energy Shields. After the roll, if any damage is still due, adjust by any Armour and Armour Piercing before finally calculating if the model will actually take any damage. If a model is protected by more than one Energy Shield / Shield Generator then all apply. Roll for each separately and reduce the potential damage by the total number of successes.</p>"
+    },
+    {
+     "m": "",
+     "t": "Engineer",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>A model with this keyword reveals a Booby Trap item or enters a cube with a Trap marker, then it may choose to defuse and discard the Trap. This ability is blocked if there is a non-pinned enemy model already in that cube. If the Trap is not defused by choice or because of enemy presence, resolve the Trap explosion and then determine if any assaults are triggered by movement (the original move by the Engineer into the Trap cube if those models are still there, and then any new assaults caused by scattered models). A model with this keyword may take a Special Action to remove either a single point of damage or a fire marker (not both) from another model with the Vehicle, Walker or Construct keyword which is: a) within LOS and b) in the same cube or an adjacent cube.</p>"
+    },
+    {
+     "m": "",
+     "t": "Evade",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>When an unpinned model with this keyword is the subject of a Shoot action but is not killed or Pinned, it may make an immediate 1 cube move in any direction. This may trigger an Assault as normal.</p>"
+    },
+    {
+     "m": "",
+     "t": "Explosive",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>Explosive weapons are fired using a Shoot action but follows these alternate rules: Choose a target cube within range and LOS. To hit the cube, roll a 3 dice Ranged test (1) with no modifiers applied or re-rolls allowed. Success means the attack hits the target cube. Failure requires a Scatter roll (see page 34) to determine which cube on the same level is affected instead (never up or down a level). An Explosive shot that scatters off the board has no effect. Where the Explosive lands, resolve the type of attack using the other listed keywords (e.g. Frag or Blast).</p>"
+    },
+    {
+     "m": "",
+     "t": "Fire Control",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>When the model takes a Shoot action it can use two weapons instead of one. Each weapon may choose the same or a different target. Declare the target of both weapons before rolling any attack dice. A model with Fire Control that uses a Shoot symbol on a Command Die only benefits from a single extra Shoot action from only one of the available weapons.</p>"
+    },
+    {
+     "m": "",
+     "t": "Firing Platform (N)",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>A model with this keyword applies +n dice modifier when performing a Ranged test. Firing Platform is cumulative. If more than one Firing Platform modifier applies to the test then add together the (n) value from each source.</p>"
+    },
+    {
+     "m": "",
+     "t": "Flight",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>A model with Flight: does not need to climb a wall to change levels; may move through cubes without walls or floors. The model must end its move in a cube with sufficient capacity and floor space.</p>"
+    },
+    {
+     "m": "",
+     "t": "Rapid Fire",
+     "p": "P54",
+     "l": 2,
+     "h": "<p>A model using a weapon with the Rapid Fire keyword in a Shoot action may choose to make a normal Ranged test, or declare they will Blaze Away. If they Blaze Away, choose a target model within range and LOS and roll a 4 dice Ranged test (X) applying the normal Shoot action modifiers and any re-rolls available. The target model now rolls a 3 dice Survive test (X). Both players compare the number of successes they have rolled. The active model has more successes: the target model is Pinned. No damage is caused, so Armour and keywords that prevent damage are irrelevant. Any other result: nothing happens. If a weapon has the keywords Dismantle, Knockback, Prey or Toxic, these do not apply when Blazing Away.</p>"
+    },
+    {
+     "m": "",
+     "t": "Resilient (N)",
+     "p": "P54",
+     "l": 2,
+     "h": "<p>A model with this keyword may re-roll (n) dice when making Survive tests. Resilient is cumulative. If more than one Resilient source applies to the test then add together the (n) value from each source.</p>"
+    },
+    {
+     "m": "",
+     "t": "Scout",
+     "p": "P54",
+     "l": 2,
+     "h": "<p>After deployment, but before the first Turn of the first Round, a model with the Scout keyword may make a free one-cube Advance action. If both sides have models with Scout then the player with Initiative moves all their scouts first. A Scout may not enter a cube containing an enemy model during this movement but may pick up items.</p>"
+    },
+    {
+     "m": "",
+     "t": "Shield Generator (N)",
+     "p": "P54",
+     "l": 2,
+     "h": "<p>When a weapon with this keyword also has the Grenade keyword, follow the Grenade rules to Shoot it. If the test is successful, place a Shield Generator marker in the target cube. If the test is failed, roll to scatter to see where the marker is placed. The Shield Generator operates in the cube where the marker is. Otherwise, a unit with this keyword in the unit profile or a weapon profile is the Shield Generator and the cube occupied by the model is where the Shield Generator operates. A Shield Generator is a more advanced version of the Energy Shield and works in the same way. Instead of covering a single model, however, a marker or model with the Shield Generator keyword provides protection for every model, friend or enemy, in the same cube.</p>"
+    },
+    {
+     "m": "",
+     "t": "Smash (N)",
+     "p": "P54",
+     "l": 2,
+     "h": "<p>A model with this keyword applies a +n dice modifier when performing a Fight test. Smash is cumulative.</p>"
+    },
+    {
+     "m": "",
+     "t": "Smoke",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>When a weapon with this keyword also has the Grenade or Indirect keyword, follow those rules to Shoot it. A Smoke marker is placed in the cube hit, but no damage is caused. Smoke markers: the Smoke filled cube blocks all LOS through it; models inside the cube cannot draw LOS out of it; models outside the cube cannot draw LOS to models inside the cube; models can still draw LOS to the cube itself for weapons which target cubes. Shoot attacks that trace a LOS through a cube adjacent to a Smoke-filled cube apply a -1 die modifier (regardless of how many such cubes they cross). At the end of each Round, roll one die for each Smoke-filled cube. On a 1-4 the Smoke in that cube remains in place. On a 5-8 the Smoke is removed.</p>"
+    },
+    {
+     "m": "",
+     "t": "Smokescreen",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>At the beginning or end of its activation, this model may place a Smoke marker in its cube, even if there are enemy models in the same cube. One-Use.</p>"
+    },
+    {
+     "m": "",
+     "t": "Sniper Scope",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>This weapon may be used to make either a normal short action Shoot or a special long action Shoot, including when spending a Shoot command die result. Declare before rolling any dice. If a long action is selected, the Ranged test applies a +2 dice modifier. No modifier applies to a short action Shoot.</p>"
+    },
+    {
+     "m": "",
+     "t": "Solid",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>A model with this keyword is never pinned and is not moved by weapon effects that move their target to a new cube (e.g. Blast, Frag or Knockback). It may still take damage from such attacks.</p>"
+    },
+    {
+     "m": "",
+     "t": "Stealthy",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>If a model with this keyword is the target of a Shoot action, the attacking model cannot apply the Clear Shot modifier.</p>"
+    },
+    {
+     "m": "",
+     "t": "Stun",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>If shown on a weapon with the Grenade keyword, no damage is caused but all models in the cube hit are marked as activated. Otherwise, make a normal Ranged or Fight test as appropriate for that weapon. If the attacker rolls more successes than the target, calculate any damage as normal and the target model is immediately marked as Activated. If the active model is stunned, it may not perform any more actions - its activation is immediately over. If the model was attempting to Break Away from an enemy-occupied cube when stunned, it fails and the model is not moved.</p>"
+    },
+    {
+     "m": "",
+     "t": "Suppression",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>Make a normal Ranged or Fight test as appropriate. A weapon with this keyword will cause all models in the target's cube to be Pinned and cause damage as normal.</p>"
+    },
+    {
+     "m": "",
+     "t": "Tactician (N)",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>At the start of each Round, the controlling player adds (n) Command Dice to their Command Dice roll while the Tactician model is in play (not left the game, yet to deploy or killed). You may only use one model with a Tactician value each Round, select the model with the highest Tactician value.</p>"
+    },
+    {
+     "m": "",
+     "t": "Teleport",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>A model with this keyword may Teleport as a long action. Teleport allows the model to move up to 3 cubes in any direction irrespective of LOS, terrain and models and does not interact with any models or items along that path. A model using Teleport must end its move in a cube where it can be physically placed on the table and respecting the normal cube capacity rules. If a teleporting model ends this move in the same cube as an enemy model then it will trigger an Assault as if it had moved into the cube normally. A model may Teleport out of a cube containing an enemy model but will be subject to the 'Break Away' rule.</p>"
+    },
+    {
+     "m": "",
+     "t": "Tenacious",
+     "p": "P55",
+     "l": 2,
+     "h": "<p>When a friendly model with this keyword is Fighting an enemy model who is leaving the cube (a Break Away), the enemy applies a -1 die modifier to their Survive test. If the keyword is on a weapon profile, that weapon must be used for the Fight to apply the Tenacious modifier.</p>"
+    },
+    {
+     "m": "",
+     "t": "Tough",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>A model with this keyword reduces the amount of damage taken during an attack on it by 1. Resolve the dice test for the attack, take Armour and AP into account, then apply any Tough, Dismantle and Toxic (if applicable) at the same time to increase/decrease total damage.</p>"
+    },
+    {
+     "m": "",
+     "t": "Toxic (N)",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>A model that takes damage from a weapon or environmental effect with Toxic will take (n) additional damage. Resolve the dice test for the attack, take Armour and AP into account, then apply any Toxic, Dismantle and Tough (if applicable) at the same time to increase/decrease total damage. Models with the Construct keyword are immune to this effect. Toxic is cumulative.</p>"
+    },
+    {
+     "m": "",
+     "t": "Toxic Smoke (N)",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>Place a Smoke marker in the affected cube, and also mark it as Toxic. While the Toxic Smoke is present, models in that cube are subject to the Toxic (n) keyword if they take any damage (including from the weapon causing the toxic smoke). Use the n value of the Toxic Smoke for the Toxic n value. Adjacent cubes are not affected by this Toxic effect but are affected by the Smoke for LOS purposes. At the end of each Round, roll one die for each Toxic Smoke filled cube. On a 1-4 the Toxic Smoke in that cube remains in place. On a 5-8 the Toxic Smoke is removed.</p>"
+    },
+    {
+     "m": "",
+     "t": "Trap",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>When a weapon with this keyword is used, follow Grenade rules if that keyword is listed. Otherwise, if a model or weapon has the ability to shoot a Trap into a target cube, roll a 3 dice Ranged test (1) with only High Ground and Smoke modifiers applied. If successful, place a Trap marker in the target cube. If failed, roll for Scatter to see where the Trap is placed. When any model enters a cube containing a Trap marker, immediately resolve the effect of the Trap (e.g. Trap [Frag(3)] resolves a Frag (3) attack in the cube). The Trap marker is then removed from play.</p>"
+    },
+    {
+     "m": "",
+     "t": "Under Control",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>An Injured model with the Rampage keyword will automatically behave normally if it begins its activation in a cube with a friendly model with Under Control on their profile or on a weapon they hold.</p>"
+    },
+    {
+     "m": "",
+     "t": "Vehicle",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>A Vehicle must deploy on Level 1 and may never move up a level by climbing walls. A Vehicle cannot pick up, carry or use Items and cannot purchase equipment (they may still select optional upgrades in their unit profile). A Vehicle can never be pinned and is not moved by weapon effects that move their target to a new cube (e.g. Blast, Frag or a Knockback). It may still take damage from such attacks.</p>"
+    },
+    {
+     "m": "",
+     "t": "Walker",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>A Walker must deploy on Level 1 but may climb using the normal movement rules. A Walker cannot pick up, carry or use items and cannot purchase equipment (they may still select optional upgrades in their unit profile). A Walker can never be pinned and is not moved by weapon effects that move their target to a new cube (e.g. Blast, Frag or Knockback). It may still take damage from such attacks.</p>"
+    },
+    {
+     "m": "",
+     "t": "Weight of Fire (N)",
+     "p": "P56",
+     "l": 2,
+     "h": "<p>A model with this keyword may re-roll (n) dice when making Ranged tests. Weight of Fire is cumulative.</p>"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "Defence Cloud",
+   "A model with this keyword may deploy Toxic Smoke (3) in the cube it occupies at the beginning or end of its activation as a free action, even if there are enemy models in the same cube. One-Use."
+  ],
+  [
+   "Defender Shield",
+   "The model with this keyword / equipment, and all Size 1 or 2 friendly models in the same cube, have +1 to their Armour (AR) stat. Each model can only benefit from a single Defender Shield Armour bonus at a time. Only Size 1 or 2 models may take a Defender Shield from their Equipment list."
+  ],
+  [
+   "Dismantle",
+   "A model with any of the Vehicle, Bike, Walker or Construct keywords will take 1 additional damage if it takes damage from a weapon or environmental effect with Dismantle. Resolve the dice test for the attack, take Armour and AP into account, then apply any Dismantle, Tough and Toxic (if applicable) at the same time to increase/decrease total damage."
+  ],
+  [
+   "Drop Suit",
+   "A model with this keyword is not deployed with the rest of the Strike Team. Instead, the active friendly model already in play may call in a Drop Suit model currently off table using a Special Action. The Drop Suit model must activate in every Round of the game, even if it has not been called into play yet. Don't forget to include it when passing a Turn. When called in, the controlling player may place the Drop Suit model in any cube on the table which contains no models. If there is a stack, place it on the top level. The force of the model's entry may send nearby models flying - the Drop Suit model rolls a 3 dice 4+ test (X) for the strength of the attack. Models in all adjacent cubes must roll a 3 dice Survive test (X). Roll once for the attack and separately for each target model's survival roll. Draw or Survive has more successes: Nothing happens to this model. Drop Suit roll has more successes: No direct damage is caused but the target model is moved directly away from the Drop Suit model into a different cube on the same level and is Pinned. Damage may be caused by a model falling or hitting a wall. If the Drop Suit model was activated while off the board, it will still be marked as activated when it is placed on the board. Otherwise, the Drop Suit model is able to activate as normal during one of the controlling player's following Turns (you may not use a +1 Model Command die to activate it on the current Turn). For the rest of the game, the model equipped with Drop Suit counts as having a Jump Pack."
+  ],
+  [
+   "Elusive (N)",
+   "A model with this keyword applies +n dice modifier when performing a Survive test when they are the target of a Shoot action which uses a Ranged test (X). Elusive is cumulative."
+  ],
+  [
+   "Energy Shield (N)",
+   "Energy Shields take effect whenever the model is due to take damage following an opposed dice roll, but before any Armour or Armour Piercing (or Tough, Toxic etc) is taken into account or damage applied. If you wish to purchase a re-roll for the attack or Survive dice roll, this must be done before Energy Shields are rolled. The model with Energy Shields must make an (n) dice 6+ test. For each success you roll, 1 point of the damage due is absorbed by the Energy Shields. After the roll, if any damage is still due, adjust by any Armour and Armour Piercing before finally calculating if the model will actually take any damage. If a model is protected by more than one Energy Shield / Shield Generator then all apply. Roll for each separately and reduce the potential damage by the total number of successes."
+  ],
+  [
+   "Engineer",
+   "A model with this keyword reveals a Booby Trap item or enters a cube with a Trap marker, then it may choose to defuse and discard the Trap. This ability is blocked if there is a non-pinned enemy model already in that cube. If the Trap is not defused by choice or because of enemy presence, resolve the Trap explosion and then determine if any assaults are triggered by movement (the original move by the Engineer into the Trap cube if those models are still there, and then any new assaults caused by scattered models). A model with this keyword may take a Special Action to remove either a single point of damage or a fire marker (not both) from another model with the Vehicle, Walker or Construct keyword which is: a) within LOS and b) in the same cube or an adjacent cube."
+  ],
+  [
+   "Evade",
+   "When an unpinned model with this keyword is the subject of a Shoot action but is not killed or Pinned, it may make an immediate 1 cube move in any direction. This may trigger an Assault as normal."
+  ],
+  [
+   "Explosive",
+   "Explosive weapons are fired using a Shoot action but follows these alternate rules: Choose a target cube within range and LOS. To hit the cube, roll a 3 dice Ranged test (1) with no modifiers applied or re-rolls allowed. Success means the attack hits the target cube. Failure requires a Scatter roll (see page 34) to determine which cube on the same level is affected instead (never up or down a level). An Explosive shot that scatters off the board has no effect. Where the Explosive lands, resolve the type of attack using the other listed keywords (e.g. Frag or Blast)."
+  ],
+  [
+   "Fire Control",
+   "When the model takes a Shoot action it can use two weapons instead of one. Each weapon may choose the same or a different target. Declare the target of both weapons before rolling any attack dice. A model with Fire Control that uses a Shoot symbol on a Command Die only benefits from a single extra Shoot action from only one of the available weapons."
+  ],
+  [
+   "Firing Platform (N)",
+   "A model with this keyword applies +n dice modifier when performing a Ranged test. Firing Platform is cumulative. If more than one Firing Platform modifier applies to the test then add together the (n) value from each source."
+  ],
+  [
+   "Flight",
+   "A model with Flight: does not need to climb a wall to change levels; may move through cubes without walls or floors. The model must end its move in a cube with sufficient capacity and floor space."
+  ],
+  [
+   "Rapid Fire",
+   "A model using a weapon with the Rapid Fire keyword in a Shoot action may choose to make a normal Ranged test, or declare they will Blaze Away. If they Blaze Away, choose a target model within range and LOS and roll a 4 dice Ranged test (X) applying the normal Shoot action modifiers and any re-rolls available. The target model now rolls a 3 dice Survive test (X). Both players compare the number of successes they have rolled. The active model has more successes: the target model is Pinned. No damage is caused, so Armour and keywords that prevent damage are irrelevant. Any other result: nothing happens. If a weapon has the keywords Dismantle, Knockback, Prey or Toxic, these do not apply when Blazing Away."
+  ],
+  [
+   "Resilient (N)",
+   "A model with this keyword may re-roll (n) dice when making Survive tests. Resilient is cumulative. If more than one Resilient source applies to the test then add together the (n) value from each source."
+  ],
+  [
+   "Scout",
+   "After deployment, but before the first Turn of the first Round, a model with the Scout keyword may make a free one-cube Advance action. If both sides have models with Scout then the player with Initiative moves all their scouts first. A Scout may not enter a cube containing an enemy model during this movement but may pick up items."
+  ],
+  [
+   "Shield Generator (N)",
+   "When a weapon with this keyword also has the Grenade keyword, follow the Grenade rules to Shoot it. If the test is successful, place a Shield Generator marker in the target cube. If the test is failed, roll to scatter to see where the marker is placed. The Shield Generator operates in the cube where the marker is. Otherwise, a unit with this keyword in the unit profile or a weapon profile is the Shield Generator and the cube occupied by the model is where the Shield Generator operates. A Shield Generator is a more advanced version of the Energy Shield and works in the same way. Instead of covering a single model, however, a marker or model with the Shield Generator keyword provides protection for every model, friend or enemy, in the same cube."
+  ],
+  [
+   "Smash (N)",
+   "A model with this keyword applies a +n dice modifier when performing a Fight test. Smash is cumulative."
+  ],
+  [
+   "Smoke",
+   "When a weapon with this keyword also has the Grenade or Indirect keyword, follow those rules to Shoot it. A Smoke marker is placed in the cube hit, but no damage is caused. Smoke markers: the Smoke filled cube blocks all LOS through it; models inside the cube cannot draw LOS out of it; models outside the cube cannot draw LOS to models inside the cube; models can still draw LOS to the cube itself for weapons which target cubes. Shoot attacks that trace a LOS through a cube adjacent to a Smoke-filled cube apply a -1 die modifier (regardless of how many such cubes they cross). At the end of each Round, roll one die for each Smoke-filled cube. On a 1-4 the Smoke in that cube remains in place. On a 5-8 the Smoke is removed."
+  ],
+  [
+   "Smokescreen",
+   "At the beginning or end of its activation, this model may place a Smoke marker in its cube, even if there are enemy models in the same cube. One-Use."
+  ],
+  [
+   "Sniper Scope",
+   "This weapon may be used to make either a normal short action Shoot or a special long action Shoot, including when spending a Shoot command die result. Declare before rolling any dice. If a long action is selected, the Ranged test applies a +2 dice modifier. No modifier applies to a short action Shoot."
+  ],
+  [
+   "Solid",
+   "A model with this keyword is never pinned and is not moved by weapon effects that move their target to a new cube (e.g. Blast, Frag or Knockback). It may still take damage from such attacks."
+  ],
+  [
+   "Stealthy",
+   "If a model with this keyword is the target of a Shoot action, the attacking model cannot apply the Clear Shot modifier."
+  ],
+  [
+   "Stun",
+   "If shown on a weapon with the Grenade keyword, no damage is caused but all models in the cube hit are marked as activated. Otherwise, make a normal Ranged or Fight test as appropriate for that weapon. If the attacker rolls more successes than the target, calculate any damage as normal and the target model is immediately marked as Activated. If the active model is stunned, it may not perform any more actions - its activation is immediately over. If the model was attempting to Break Away from an enemy-occupied cube when stunned, it fails and the model is not moved."
+  ],
+  [
+   "Suppression",
+   "Make a normal Ranged or Fight test as appropriate. A weapon with this keyword will cause all models in the target's cube to be Pinned and cause damage as normal."
+  ],
+  [
+   "Tactician (N)",
+   "At the start of each Round, the controlling player adds (n) Command Dice to their Command Dice roll while the Tactician model is in play (not left the game, yet to deploy or killed). You may only use one model with a Tactician value each Round, select the model with the highest Tactician value."
+  ],
+  [
+   "Teleport",
+   "A model with this keyword may Teleport as a long action. Teleport allows the model to move up to 3 cubes in any direction irrespective of LOS, terrain and models and does not interact with any models or items along that path. A model using Teleport must end its move in a cube where it can be physically placed on the table and respecting the normal cube capacity rules. If a teleporting model ends this move in the same cube as an enemy model then it will trigger an Assault as if it had moved into the cube normally. A model may Teleport out of a cube containing an enemy model but will be subject to the 'Break Away' rule."
+  ],
+  [
+   "Tenacious",
+   "When a friendly model with this keyword is Fighting an enemy model who is leaving the cube (a Break Away), the enemy applies a -1 die modifier to their Survive test. If the keyword is on a weapon profile, that weapon must be used for the Fight to apply the Tenacious modifier."
+  ],
+  [
+   "Tough",
+   "A model with this keyword reduces the amount of damage taken during an attack on it by 1. Resolve the dice test for the attack, take Armour and AP into account, then apply any Tough, Dismantle and Toxic (if applicable) at the same time to increase/decrease total damage."
+  ],
+  [
+   "Toxic (N)",
+   "A model that takes damage from a weapon or environmental effect with Toxic will take (n) additional damage. Resolve the dice test for the attack, take Armour and AP into account, then apply any Toxic, Dismantle and Tough (if applicable) at the same time to increase/decrease total damage. Models with the Construct keyword are immune to this effect. Toxic is cumulative."
+  ],
+  [
+   "Toxic Smoke (N)",
+   "Place a Smoke marker in the affected cube, and also mark it as Toxic. While the Toxic Smoke is present, models in that cube are subject to the Toxic (n) keyword if they take any damage (including from the weapon causing the toxic smoke). Use the n value of the Toxic Smoke for the Toxic n value. Adjacent cubes are not affected by this Toxic effect but are affected by the Smoke for LOS purposes. At the end of each Round, roll one die for each Toxic Smoke filled cube. On a 1-4 the Toxic Smoke in that cube remains in place. On a 5-8 the Toxic Smoke is removed."
+  ],
+  [
+   "Trap",
+   "When a weapon with this keyword is used, follow Grenade rules if that keyword is listed. Otherwise, if a model or weapon has the ability to shoot a Trap into a target cube, roll a 3 dice Ranged test (1) with only High Ground and Smoke modifiers applied. If successful, place a Trap marker in the target cube. If failed, roll for Scatter to see where the Trap is placed. When any model enters a cube containing a Trap marker, immediately resolve the effect of the Trap (e.g. Trap [Frag(3)] resolves a Frag (3) attack in the cube). The Trap marker is then removed from play."
+  ],
+  [
+   "Under Control",
+   "An Injured model with the Rampage keyword will automatically behave normally if it begins its activation in a cube with a friendly model with Under Control on their profile or on a weapon they hold."
+  ],
+  [
+   "Vehicle",
+   "A Vehicle must deploy on Level 1 and may never move up a level by climbing walls. A Vehicle cannot pick up, carry or use Items and cannot purchase equipment (they may still select optional upgrades in their unit profile). A Vehicle can never be pinned and is not moved by weapon effects that move their target to a new cube (e.g. Blast, Frag or a Knockback). It may still take damage from such attacks."
+  ],
+  [
+   "Walker",
+   "A Walker must deploy on Level 1 but may climb using the normal movement rules. A Walker cannot pick up, carry or use items and cannot purchase equipment (they may still select optional upgrades in their unit profile). A Walker can never be pinned and is not moved by weapon effects that move their target to a new cube (e.g. Blast, Frag or Knockback). It may still take damage from such attacks."
+  ],
+  [
+   "Weight of Fire (N)",
+   "A model with this keyword may re-roll (n) dice when making Ranged tests. Weight of Fire is cumulative."
+  ]
  ]
 }
