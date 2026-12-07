@@ -790,9 +790,62 @@ function dzCheck(units) {
 function dzPrint(l) {
   const w = window.open("", "_blank");
   if (!w) { toast("Allow pop-ups to print the list"); return; }
-  const units = l.units.map(u => `<div class="u"><h3>${esc(u.name)} <small>${esc(u.type || "")} · ${u.vp}VP${u.pts ? ` · ${u.pts} pts` : ""}</small></h3><p>${DZ_STATS.map(k => `${k} ${esc(u.stats[k])}`).join(" · ")}</p>${u.keywords ? `<p><b>Keywords:</b> ${esc(u.keywords)}</p>` : ""}${u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : ""}<table><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr>${u.weapons.map(x => `<tr><td>${esc(x.name)}</td><td>${esc(x.range)}</td><td>${esc(x.ap)}</td><td>${esc(x.keywords || "-")}</td></tr>`).join("")}</table></div>`).join("");
-  w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(l.name)}</title><style>body{font:13px sans-serif;margin:24px;color:#000}h1{font-size:20px}h3{margin:12px 0 4px;font-size:15px}table{border-collapse:collapse;width:100%;margin:4px 0}td,th{border:1px solid #999;padding:2px 5px;text-align:left}.u{break-inside:avoid;border-bottom:1px solid #ccc;margin-bottom:8px}</style></head><body><h1>${esc(l.name)}</h1><p>${esc(dzFacName(l.faction || null))} · ${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts · ${dzSum(l.units, "vp")} VP · ${l.units.length} units</p>${units}<script>window.onload = () => print();<\/script></body></html>`);
+  const pts = dzSum(l.units, "pts"), vp = dzSum(l.units, "vp"), lim = dzLimitOf(l);
+  const probs = dzCheck(l.units);
+  const cards = l.units.map(u => {
+    const kw = u.keywords ? `<span class="kw">${esc(u.keywords)}</span>` : `<span class="kw">No keywords</span>`;
+    const ord = u.orders ? `<div class="sr"><p><b>Special Orders:</b> ${esc(u.orders)}</p></div>` : "";
+    return `<div class="pu"><div class="t"><b>${esc(u.name)}</b><span>${esc(u.type || "")}</span><span class="x">${u.vp}VP</span><em>${u.pts ? u.pts + " pts" : "–"}</em></div>
+      <table><tr>${DZ_STATS.map(k => `<th>${k}</th>`).join("")}</tr><tr>${DZ_STATS.map(k => `<td>${esc(u.stats[k] || "-")}</td>`).join("")}</tr></table>
+      ${kw}
+      ${(u.weapons || []).length ? `<table><tr><th style="text-align:left">Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr>${u.weapons.map(x => `<tr><td class="w">${esc(x.name)}</td><td>${esc(x.range || "-")}</td><td>${esc(x.ap || "-")}</td><td>${esc(x.keywords || "-")}</td></tr>`).join("")}</table>` : ""}
+      ${ord}</div>`;
+  }).join("");
+  const kws = dzUsedGlossary(l).map(([n, t]) => `<div><b>${esc(n)}:</b> ${esc(t)}</div>`).join("");
+  w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(l.name)}</title><style>
+  @page{margin:.3in}
+  body{font:10px/1.3 Arial,Helvetica,sans-serif;color:#111;margin:0;padding:0}
+  *{box-sizing:border-box}
+  .head{text-align:center;padding-bottom:6px;border-bottom:2px solid #111;margin-bottom:8px}
+  .head h1{font:700 22px Georgia,serif;letter-spacing:.04em;text-transform:uppercase;margin:0}
+  .head .fac{font:700 13px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#555;margin:2px 0 6px}
+  .strip{display:flex;justify-content:center;width:max-content;margin:0 auto;border:1px solid #bbb;border-radius:6px;overflow:hidden}
+  .strip div{padding:3px 12px;text-align:center;border-right:1px solid #bbb}
+  .strip div:last-child{border-right:0}
+  .strip small{display:block;font-size:7.5px;letter-spacing:.08em;text-transform:uppercase;color:#666;font-weight:700}
+  .strip b{font-size:15px}
+  .warn{text-align:center;color:#b3261e;font-weight:700;margin:5px 0 0}
+  h2{font:700 14px Georgia,serif;letter-spacing:.1em;text-transform:uppercase;text-align:center;margin:10px 0 5px}
+  .units{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:start}
+  .pu{break-inside:avoid;border:1px solid #999;border-radius:5px;overflow:hidden;margin-bottom:2px}
+  .pu .t{display:flex;align-items:baseline;justify-content:center;gap:6px;background:#222;color:#fff;padding:3px 6px;text-align:center}
+  .pu .t b{font:700 13px Georgia,serif}
+  .pu .t span{font-size:9px;color:#ccc}
+  .pu .t .x{background:#fff;color:#111;border-radius:3px;padding:0 4px;font-weight:700;font-size:10px}
+  .pu .t em{font-style:normal;font-weight:700;font-size:12px;margin-left:auto}
+  table{border-collapse:collapse;width:100%}
+  th,td{border:1px solid #ddd;padding:1.5px 4px;text-align:center;vertical-align:middle}
+  th{background:#ececec;font-size:7.5px;letter-spacing:.06em;text-transform:uppercase;color:#333}
+  td.w{text-align:left;font-weight:700}
+  .kw{display:block;text-align:center;font-style:italic;padding:2px 6px;border-bottom:1px solid #ddd;font-size:9.5px}
+  .sr{padding:2px 6px 3px;font-size:9px}
+  .sr p{margin:1px 0}
+  .kwgrid{columns:3;column-gap:12px;font-size:8.8px}
+  .kwgrid div{break-inside:avoid;margin:0 0 3px}
+  .foot{text-align:center;color:#888;font-size:8px;margin-top:8px}
+  .list-issues{border:1px solid #b3261e;color:#b3261e;border-radius:5px;padding:4px 8px;margin:6px auto;max-width:520px;font-size:9px}
+  </style></head><body>
+  <div class="head"><h1>${esc(l.name)}</h1><div class="fac">${esc(dzFacName(l.faction || null))} · Deadzone</div>
+    <div class="strip"><div><small>Points</small><b>${pts} / ${lim}</b></div><div><small>Victory Points</small><b>${vp}</b></div><div><small>Units</small><b>${l.units.length}</b></div></div>
+    ${probs.length ? `<div class="warn">List invalid: ${probs.map(esc).join(" · ")}</div>` : ""}</div>
+  <h2>Army List</h2>
+  <div class="units">${cards || '<p>No units added.</p>'}</div>
+  <h2>Keywords Used</h2>
+  <div class="kwgrid">${kws || "<div>No keywords in this list.</div>"}</div>
+  <div class="foot">Deadzone Army Builder · Created by Ian McGonigal · Rules © Mantic Games</div>
+  </body></html>`);
   w.document.close();
+  setTimeout(() => { w.focus(); w.print(); }, 300);
 }
 
 function dzListPage(l) {
