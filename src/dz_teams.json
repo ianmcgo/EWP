@@ -2521,7 +2521,8 @@
  "catalogue": {
   "asterians": [
    {
-    "name": "NEM-RATH",
+    "name": "Nem-rath (Noh Pistol + Charge Blast + Energy Pulse)",
+    "type": "Living Legend",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2555,11 +2556,11 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "KYRO, TERATON PEST CONTROL",
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2570,8 +2571,8 @@
      "SZ": "2",
      "BASE": "25mm"
     },
-    "keywords": "Fire Control, Hacker, Tactician(1), Teleport",
-    "orders": "Quick Reposition",
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
     "vp": 2,
     "pts": 27,
     "weapons": [
@@ -2587,11 +2588,11 @@
       "ap": "-",
       "keywords": "-"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "SO-HIN",
+    "name": "So-hin (Asterian Warbird + Glaive)",
+    "type": "Living Legend",
     "stats": {
      "SP": "2/3",
      "RA": "5+",
@@ -2619,11 +2620,11 @@
       "ap": "AP1",
       "keywords": "Frenzy(1)"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "OTA SORA",
+    "name": "Ota Sora (Ion Cannon + Body Slam)",
+    "type": "Living Legend",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2651,11 +2652,11 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "NASTANZA",
+    "name": "Nastanza (Nastanza Sniper Rifle)",
+    "type": "Living Legend",
     "stats": {
      "SP": "1/2",
      "RA": "3+",
@@ -2677,11 +2678,11 @@
       "ap": "-",
       "keywords": "Sniper Scope"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "TEN'UR-GO",
+    "name": "Ten'ur-go (Noh Pistol + LightBlade)",
+    "type": "Living Legend",
     "stats": {
      "SP": "1/2",
      "RA": "3+",
@@ -2709,11 +2710,11 @@
       "ap": "AP2",
       "keywords": "-"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "XYRESSA DAWNSTRIKE, MOGUL RIDER (BETA)",
+    "name": "Xyressa Dawnstrike, Mogul Rider (Beta) (Energy Bow + Razor Talons and Blades + Raptor Tail Whip)",
+    "type": "Living Legend",
     "stats": {
      "SP": "2/3",
      "RA": "4+",
@@ -2747,11 +2748,11 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "WARMONGER BLAINE - LEGENDARY MERCENARY",
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2762,8 +2763,8 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Headstrong, Tactician(2), Tough",
-    "orders": "His Own Agenda",
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
     "vp": 4,
     "pts": 40,
     "weapons": [
@@ -2779,11 +2780,11 @@
       "ap": "AP2",
       "keywords": "Frenzy(1), Toxic(3)"
      }
-    ],
-    "type": "Living Legend"
+    ]
    },
    {
-    "name": "MARIONETTE PRIME",
+    "name": "Marionette Prime (Noh Rifle)",
+    "type": "Leader",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2794,8 +2795,8 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Construct, Recon(5+), Tactician(1)",
-    "orders": "Linked",
+    "keywords": "Construct, Recon(5+), Tactician(1), Linked",
+    "orders": "",
     "vp": 2,
     "pts": 20,
     "weapons": [
@@ -2806,10 +2807,57 @@
       "keywords": "-"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "CYPHER PRIME",
+    "name": "Cypher Prime (LightBlade + Noh Pistol)",
+    "type": "Leader",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2820,8 +2868,8 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Construct, Defence Cloud, Energy Shield(3), Hacker, Recon(5+), Tactician(1)",
-    "orders": "Overcharge",
+    "keywords": "Construct, Defence Cloud, Energy Shield(3), Hacker, Recon(5+), Tactician(1), Overcharge",
+    "orders": "",
     "vp": 2,
     "pts": 22,
     "weapons": [
@@ -2838,10 +2886,42 @@
       "keywords": "-"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "KALYSHI DEATHSTRIKE",
+    "name": "Kalyshi Deathstrike (Energy Bow + Razor Flails)",
+    "type": "Leader",
     "stats": {
      "SP": "2/3",
      "RA": "5+",
@@ -2852,8 +2932,8 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Recon(6+), Resilient(1), Tactician(1)",
-    "orders": "Dance of Death",
+    "keywords": "Recon(6+), Resilient(1), Tactician(1), Dance of Death",
+    "orders": "",
     "vp": 2,
     "pts": 24,
     "weapons": [
@@ -2870,10 +2950,57 @@
       "keywords": "Frenzy(2)"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "MATSUDAN TOSHIYORI (Ion Pistol)",
+    "name": "Matsudan Toshiyori (Ion Pistol + Body Slam)",
+    "type": "Leader",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2884,8 +3011,8 @@
      "SZ": "2",
      "BASE": "25mm"
     },
-    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious",
-    "orders": "Bringing Honour to the Machine",
+    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious, Bringing Honour to the Machine",
+    "orders": "",
     "vp": 2,
     "pts": 25,
     "weapons": [
@@ -2902,10 +3029,57 @@
       "keywords": "Knockback"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "MATSUDAN TOSHIYORI (Ion Rifle)",
+    "name": "Matsudan Toshiyori (Ion Rifle + Body Slam)",
+    "type": "Leader",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2916,8 +3090,8 @@
      "SZ": "2",
      "BASE": "25mm"
     },
-    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious",
-    "orders": "Bringing Honour to the Machine",
+    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious, Bringing Honour to the Machine",
+    "orders": "",
     "vp": 2,
     "pts": 29,
     "weapons": [
@@ -2934,10 +3108,57 @@
       "keywords": "Knockback"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "BLACK TALON PRIME",
+    "name": "Black Talon Prime (Noh Pistol + LightBlade)",
+    "type": "Leader",
     "stats": {
      "SP": "1/2",
      "RA": "3+",
@@ -2948,8 +3169,8 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Aerial Deployment, Construct, Defence Cloud, Energy Shield(4), Flight, Recon(4+), Stealthy, Tactician(1)",
-    "orders": "Stealth",
+    "keywords": "Aerial Deployment, Construct, Defence Cloud, Energy Shield(4), Flight, Recon(4+), Stealthy, Tactician(1), Stealth",
+    "orders": "",
     "vp": 2,
     "pts": 28,
     "weapons": [
@@ -2966,10 +3187,42 @@
       "keywords": "-"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "OVERSEER",
+    "name": "Overseer (Staff of Command + Charge Blast + Energy Pulse)",
+    "type": "Leader",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -2980,8 +3233,8 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Combat Team Training, Energy Shield(4), Recon(4+), Tactician(2)",
-    "orders": "Wheels Within Wheels",
+    "keywords": "Combat Team Training, Energy Shield(4), Recon(4+), Tactician(2), Wheels Within Wheels",
+    "orders": "",
     "vp": 3,
     "pts": 30,
     "weapons": [
@@ -3004,10 +3257,42 @@
       "keywords": "Knockback"
      }
     ],
-    "type": "Leader"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "KALYSHI",
+    "name": "Kalyshi (Energy Bow + Glaive)",
+    "type": "Troop",
     "stats": {
      "SP": "2/3",
      "RA": "5+",
@@ -3018,7 +3303,7 @@
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "-",
+    "keywords": "",
     "orders": "",
     "vp": 2,
     "pts": 16,
@@ -3036,36 +3321,57 @@
       "keywords": "Frenzy(1)"
      }
     ],
-    "type": "Troop"
-   },
-   {
-    "name": "MARIONETTE (Sniper Rifle)",
-    "stats": {
-     "SP": "1/2",
-     "RA": "5+",
-     "FI": "6+",
-     "SV": "5+",
-     "AR": "-",
-     "HP": "2",
-     "SZ": "1",
-     "BASE": "25mm"
-    },
-    "keywords": "Construct",
-    "orders": "",
-    "vp": 2,
-    "pts": 16,
-    "weapons": [
+    "opts": [
      {
-      "name": "Sniper Rifle",
-      "range": "R12",
-      "ap": "-",
-      "keywords": "Sniper Scope"
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
      }
-    ],
-    "type": "Troop"
+    ]
    },
    {
-    "name": "MARIONETTE (Grenade Launcher)",
+    "name": "Marionette (Noh Rifle)",
+    "type": "Troop",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3078,20 +3384,67 @@
     },
     "keywords": "Construct",
     "orders": "",
-    "vp": 2,
-    "pts": 14,
+    "vp": 1,
+    "pts": 9,
     "weapons": [
      {
-      "name": "Grenade Launcher",
+      "name": "Noh Rifle",
       "range": "R5",
       "ap": "-",
-      "keywords": "Frag(3), Indirect"
+      "keywords": "-"
      }
     ],
-    "type": "Troop"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "MARIONETTE (Phlogistor)",
+    "name": "Marionette (Phlogistor)",
+    "type": "Troop",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3114,10 +3467,57 @@
       "keywords": "It Burns!(3)"
      }
     ],
-    "type": "Troop"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "MARIONETTE (Noh Rifle)",
+    "name": "Marionette (Grenade Launcher)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3130,98 +3530,140 @@
     },
     "keywords": "Construct",
     "orders": "",
-    "vp": 1,
-    "pts": 9,
+    "vp": 2,
+    "pts": 14,
     "weapons": [
      {
-      "name": "Noh Rifle",
+      "name": "Grenade Launcher",
       "range": "R5",
       "ap": "-",
-      "keywords": "-"
+      "keywords": "Frag(3), Indirect"
      }
     ],
-    "type": "Troop"
-   },
-   {
-    "name": "CYPHER (Fission Beamer)",
-    "stats": {
-     "SP": "1/2",
-     "RA": "3+",
-     "FI": "5+",
-     "SV": "5+",
-     "AR": "1",
-     "HP": "1",
-     "SZ": "1",
-     "BASE": "25mm"
-    },
-    "keywords": "Construct, Defence Cloud, Hacker",
-    "orders": "",
-    "vp": 3,
-    "pts": 25,
-    "weapons": [
+    "opts": [
      {
-      "name": "Fission Beamer",
-      "range": "R10",
-      "ap": "AP3",
-      "keywords": "Dismantle, Heavy"
-     }
-    ],
-    "type": "Troop"
-   },
-   {
-    "name": "CYPHER (Light Missile Launcher)",
-    "stats": {
-     "SP": "1/2",
-     "RA": "3+",
-     "FI": "5+",
-     "SV": "5+",
-     "AR": "1",
-     "HP": "1",
-     "SZ": "1",
-     "BASE": "25mm"
-    },
-    "keywords": "Construct, Defence Cloud, Hacker",
-    "orders": "",
-    "vp": 2,
-    "pts": 18,
-    "weapons": [
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
      {
-      "name": "Light Missile Launcher",
-      "range": "R5",
-      "ap": "AP1",
-      "keywords": "-"
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
      }
-    ],
-    "type": "Troop"
+    ]
    },
    {
-    "name": "CYPHER (Noh Rifle)",
+    "name": "Marionette (Sniper Rifle)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
-     "RA": "3+",
-     "FI": "5+",
+     "RA": "5+",
+     "FI": "6+",
      "SV": "5+",
-     "AR": "1",
-     "HP": "1",
+     "AR": "-",
+     "HP": "2",
      "SZ": "1",
      "BASE": "25mm"
     },
-    "keywords": "Construct, Defence Cloud, Hacker",
+    "keywords": "Construct",
     "orders": "",
     "vp": 2,
-    "pts": 15,
+    "pts": 16,
     "weapons": [
      {
-      "name": "Noh Rifle",
-      "range": "R5",
+      "name": "Sniper Rifle",
+      "range": "R12",
       "ap": "-",
-      "keywords": "-"
+      "keywords": "Sniper Scope"
      }
     ],
-    "type": "Troop"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "CYPHER (Force Rifle)",
+    "name": "Cypher (Force Rifle)",
+    "type": "Troop",
     "stats": {
      "SP": "1/2",
      "RA": "3+",
@@ -3244,10 +3686,276 @@
       "keywords": "Explosive(Blast)"
      }
     ],
-    "type": "Troop"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "CYPHER WARDEN",
+    "name": "Cypher (Noh Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 2,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
+   },
+   {
+    "name": "Cypher (Light Missile Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Light Missile Launcher",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
+   },
+   {
+    "name": "Cypher (Fission Beamer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 3,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Fission Beamer",
+      "range": "R10",
+      "ap": "AP3",
+      "keywords": "Dismantle, Heavy"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
+   },
+   {
+    "name": "Cypher Warden (Energy Pulse + Charge Blast)",
+    "type": "Troop",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -3276,10 +3984,42 @@
       "keywords": "Knockback"
      }
     ],
-    "type": "Troop"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "CYPHER GUARDIAN",
+    "name": "Cypher Warden (Charge Blast + Focused Flare Gun + Dispersed Flare Gun)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "4+",
@@ -3296,6 +4036,12 @@
     "pts": 15,
     "weapons": [
      {
+      "name": "Charge Blast",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
       "name": "Focused Flare Gun",
       "range": "CC",
       "ap": "AP1",
@@ -3307,10 +4053,43 @@
       "ap": "-",
       "keywords": "Suppression"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
     ]
    },
    {
-    "name": "SUPPORT DRONE (Twin Noh Rifles)",
+    "name": "Support Drone (Twin Noh Rifles)",
+    "type": "Troop",
     "stats": {
      "SP": "2/3",
      "RA": "5+",
@@ -3332,11 +4111,11 @@
       "ap": "-",
       "keywords": "Weight of Fire(2)"
      }
-    ],
-    "type": "Troop"
+    ]
    },
    {
-    "name": "SUPPORT DRONE (Cloaking Device)",
+    "name": "Support Drone (Cloaking Device)",
+    "type": "Troop",
     "stats": {
      "SP": "2/3",
      "RA": "5+",
@@ -3358,11 +4137,11 @@
       "ap": "-",
       "keywords": "Cloaking Device"
      }
-    ],
-    "type": "Troop"
+    ]
    },
    {
-    "name": "SUPPORT DRONE (Communications Relay)",
+    "name": "Support Drone (Communications Relay)",
+    "type": "Specialist",
     "stats": {
      "SP": "2/3",
      "RA": "5+",
@@ -3382,13 +4161,13 @@
       "name": "Communications Relay",
       "range": "R2",
       "ap": "-",
-      "keywords": "Hacker, Non-Lethal, Psychic, Suppression, Tactician(1)"
+      "keywords": "Communications Relay, Hacker, Non-Lethal, Psychic, Suppression, Tactician(1)"
      }
-    ],
-    "type": "Troop"
+    ]
    },
    {
-    "name": "MATSUDAN SEKIWAKE",
+    "name": "Matsudan (Shock Maul + Body Slam)",
+    "type": "Troop",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3416,10 +4195,58 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
     ]
    },
    {
-    "name": "MATSUDAN OZEKI",
+    "name": "Matsudan (Ion Barrage + Body Slam)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3447,10 +4274,58 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
     ]
    },
    {
-    "name": "MATSUDAN YOKOZUNA",
+    "name": "Matsudan (Ion Cannon + Body Slam)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3478,10 +4353,58 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
     ]
    },
    {
-    "name": "WEAPONS DRONE (Shield Generator)",
+    "name": "Weapons Drone (Shield Generator)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3503,11 +4426,11 @@
       "ap": "-",
       "keywords": "Shield Generator(4)"
      }
-    ],
-    "type": "Specialist"
+    ]
    },
    {
-    "name": "WEAPONS DRONE (Fission Beamer)",
+    "name": "Weapons Drone (Fission Beamer)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3529,11 +4452,11 @@
       "ap": "AP3",
       "keywords": "Dismantle"
      }
-    ],
-    "type": "Specialist"
+    ]
    },
    {
-    "name": "WEAPONS DRONE (Pulse Bombard)",
+    "name": "Weapons Drone (Pulse Bombard)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3555,11 +4478,11 @@
       "ap": "-",
       "keywords": "Frag(4), Indirect"
      }
-    ],
-    "type": "Specialist"
+    ]
    },
    {
-    "name": "WEAPONS DRONE (Plasma Vortex)",
+    "name": "Weapons Drone (Plasma Vortex)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3581,11 +4504,11 @@
       "ap": "-",
       "keywords": "Explosive, Frag(5)"
      }
-    ],
-    "type": "Specialist"
+    ]
    },
    {
-    "name": "BLACK TALON",
+    "name": "Black Talon (Noh Rifle)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "3+",
@@ -3608,10 +4531,42 @@
       "keywords": "-"
      }
     ],
-    "type": "Specialist"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "SKY RAZOR",
+    "name": "Sky Razor (Twin Noh Rifles)",
+    "type": "Specialist",
     "stats": {
      "SP": "2/4",
      "RA": "4+",
@@ -3633,11 +4588,11 @@
       "ap": "-",
       "keywords": "Weight of Fire(1)"
      }
-    ],
-    "type": "Specialist"
+    ]
    },
    {
-    "name": "MATSUDAN INASHI",
+    "name": "Matsudan Inashi (Dual Light Blades + Body Slam)",
+    "type": "Specialist",
     "stats": {
      "SP": "1/2",
      "RA": "-",
@@ -3666,10 +4621,57 @@
       "keywords": "Knockback"
      }
     ],
-    "type": "Specialist"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "MARIONETTE PHANTOM",
+    "name": "Marionette Phantom (Twin Noh Rifles + Spirit Fists)",
+    "type": "Support",
     "stats": {
      "SP": "1/2",
      "RA": "5+",
@@ -3698,10 +4700,57 @@
       "keywords": "Frenzy(1)"
      }
     ],
-    "type": "Support"
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (4)",
+      "p": 12,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "k": "Defender Shield"
+     }
+    ]
    },
    {
-    "name": "SPECTRA BLADEMASTER",
+    "name": "Spectra (Solar Blade + Plasma Salvo)",
+    "type": "Support",
     "stats": {
      "SP": "2/3",
      "RA": "4+",
@@ -3732,7 +4781,8 @@
     ]
    },
    {
-    "name": "SPECTRA ASSASSIN",
+    "name": "Spectra (Micro Fission Beamer + Plasma Salvo)",
+    "type": "Support",
     "stats": {
      "SP": "2/3",
      "RA": "4+",
