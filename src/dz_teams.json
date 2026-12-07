@@ -2517,5 +2517,1215 @@
     }
    ]
   }
- ]
+ ],
+ "catalogue": {
+  "asterians": [
+   {
+    "name": "NEM-RATH",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Communications Relay, Energy Shield(3), Tactician(2)",
+    "orders": "",
+    "vp": 3,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Noh Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Charge Blast",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Energy Pulse",
+      "range": "R1",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "KYRO, TERATON PEST CONTROL",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport",
+    "orders": "Quick Reposition",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "SO-HIN",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Companion",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Asterian Warbird",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Frag(2), Grenade"
+     },
+     {
+      "name": "Glaive",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "OTA SORA",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tactician(1), Tenacious",
+    "orders": "",
+    "vp": 3,
+    "pts": 31,
+    "weapons": [
+     {
+      "name": "Ion Cannon",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "Firing Platform(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "NASTANZA",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(3), Evade, Stealthy",
+    "orders": "",
+    "vp": 3,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Nastanza Sniper Rifle",
+      "range": "R14",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "TEN'UR-GO",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Construct, Defence Cloud, Energy Shield(4), Flight, Frenzy(2), Stealthy, Tactician(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Noh Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "LightBlade",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "XYRESSA DAWNSTRIKE, MOGUL RIDER (BETA)",
+    "stats": {
+     "SP": "2/3",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "5",
+     "SZ": "3",
+     "BASE": "50mm"
+    },
+    "keywords": "Beast, Companion, Fire Control, Tactician(1), Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Energy Bow",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Razor Talons and Blades",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Raptor Tail Whip",
+      "range": "R1",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "WARMONGER BLAINE - LEGENDARY MERCENARY",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough",
+    "orders": "His Own Agenda",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "MARIONETTE PRIME",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Recon(5+), Tactician(1)",
+    "orders": "Linked",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER PRIME",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Energy Shield(3), Hacker, Recon(5+), Tactician(1)",
+    "orders": "Overcharge",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "LightBlade",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     },
+     {
+      "name": "Noh Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "KALYSHI DEATHSTRIKE",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(6+), Resilient(1), Tactician(1)",
+    "orders": "Dance of Death",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Energy Bow",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Razor Flails",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(2)"
+     }
+    ]
+   },
+   {
+    "name": "MATSUDAN TOSHIYORI (Ion Pistol)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious",
+    "orders": "Bringing Honour to the Machine",
+    "vp": 2,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Ion Pistol",
+      "range": "R4",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "MATSUDAN TOSHIYORI (Ion Rifle)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious",
+    "orders": "Bringing Honour to the Machine",
+    "vp": 2,
+    "pts": 29,
+    "weapons": [
+     {
+      "name": "Ion Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "BLACK TALON PRIME",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Construct, Defence Cloud, Energy Shield(4), Flight, Recon(4+), Stealthy, Tactician(1)",
+    "orders": "Stealth",
+    "vp": 2,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Noh Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "LightBlade",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "OVERSEER",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Combat Team Training, Energy Shield(4), Recon(4+), Tactician(2)",
+    "orders": "Wheels Within Wheels",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Staff of Command",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Smash(1)"
+     },
+     {
+      "name": "Charge Blast",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Energy Pulse",
+      "range": "R1",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "KALYSHI",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "-",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Energy Bow",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Glaive",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "MARIONETTE (Sniper Rifle)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R12",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "MARIONETTE (Grenade Launcher)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(3), Indirect"
+     }
+    ]
+   },
+   {
+    "name": "MARIONETTE (Phlogistor)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Phlogistor",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ]
+   },
+   {
+    "name": "MARIONETTE (Noh Rifle)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER (Fission Beamer)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 3,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Fission Beamer",
+      "range": "R10",
+      "ap": "AP3",
+      "keywords": "Dismantle, Heavy"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER (Light Missile Launcher)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Light Missile Launcher",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER (Noh Rifle)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 2,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER (Force Rifle)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Force Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Explosive(Blast)"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER WARDEN",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Energy Shield(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Energy Pulse",
+      "range": "R1",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Charge Blast",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "CYPHER GUARDIAN",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defence Cloud, Energy Shield(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Focused Flare Gun",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle, Suppression"
+     },
+     {
+      "name": "Dispersed Flare Gun",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Suppression"
+     }
+    ]
+   },
+   {
+    "name": "SUPPORT DRONE (Twin Noh Rifles)",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Construct, Engineer",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Twin Noh Rifles",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Weight of Fire(2)"
+     }
+    ]
+   },
+   {
+    "name": "SUPPORT DRONE (Cloaking Device)",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Construct, Engineer",
+    "orders": "",
+    "vp": 0,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Cloaking Device",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Cloaking Device"
+     }
+    ]
+   },
+   {
+    "name": "SUPPORT DRONE (Communications Relay)",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Construct, Engineer",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Communications Relay",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Hacker, Non-Lethal, Psychic, Suppression, Tactician(1)"
+     }
+    ]
+   },
+   {
+    "name": "MATSUDAN SEKIWAKE",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Shock Maul",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Hacker, Smash(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "MATSUDAN OZEKI",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Ion Barrage",
+      "range": "R8",
+      "ap": "AP1",
+      "keywords": "Suppression"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "MATSUDAN YOKOZUNA",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Ion Cannon",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "Firing Platform(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "WEAPONS DRONE (Shield Generator)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Shield Generator",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Shield Generator(4)"
+     }
+    ]
+   },
+   {
+    "name": "WEAPONS DRONE (Fission Beamer)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Fission Beamer",
+      "range": "R10",
+      "ap": "AP3",
+      "keywords": "Dismantle"
+     }
+    ]
+   },
+   {
+    "name": "WEAPONS DRONE (Pulse Bombard)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 3,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Pulse Bombard",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Frag(4), Indirect"
+     }
+    ]
+   },
+   {
+    "name": "WEAPONS DRONE (Plasma Vortex)",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 3,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Plasma Vortex",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Explosive, Frag(5)"
+     }
+    ]
+   },
+   {
+    "name": "BLACK TALON",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Construct, Defence Cloud, Energy Shield(2), Flight, Hacker, Stealthy",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "SKY RAZOR",
+    "stats": {
+     "SP": "2/4",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Construct, Evade, Flight, Resilient(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Twin Noh Rifles",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "MATSUDAN INASHI",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Dual Light Blades",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "MARIONETTE PHANTOM",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Construct, Solid",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Twin Noh Rifles",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Weight of Fire(1)"
+     },
+     {
+      "name": "Spirit Fists",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "SPECTRA BLADEMASTER",
+    "stats": {
+     "SP": "2/3",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Construct, Energy Shield(4), Fire Control, Flight, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 38,
+    "weapons": [
+     {
+      "name": "Solar Blade",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Plasma Salvo",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "Explosive, Frag(2), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "SPECTRA ASSASSIN",
+    "stats": {
+     "SP": "2/3",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Construct, Energy Shield(4), Fire Control, Flight, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Micro Fission Beamer",
+      "range": "R6",
+      "ap": "AP3",
+      "keywords": "-"
+     },
+     {
+      "name": "Plasma Salvo",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "Explosive, Frag(2), One-Use"
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -19,3 +19,10 @@
 - Lists are stored in localStorage under ewp_dz_lists_v1 as {id, name, faction, source, units, updated}. source is the team index a list was copied from, or null.
 - A new list starts empty. Unit data for Deadzone is not in the app, so units come only from copying a pre-constructed team. Adding units needs the Deadzone catalogue.
 - Points are summed from unit pts against a 200-point limit, and the list turns red when over.
+
+## Deadzone unit catalogue (Asterians)
+
+- src/dz_teams.json has a "catalogue" object keyed by faction id. Asterians has 42 entries from the printed Asterians list (918 points, 89 VP).
+- Each entry is one unit with one weapon option, so a model with several weapon options has one entry per option (for example MARIONETTE (Sniper Rifle) and MARIONETTE (Phlogistor)). Entries that share one printed datasheet use its shared stat line.
+- A list page shows "Add units" for its faction. Adding copies the entry into the list, so a list unit can later differ from the catalogue without affecting it.
+- The printed builder uses a 150-point list limit. Lists use the 200-point limit of the pre-constructed teams.

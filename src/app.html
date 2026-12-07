@@ -66,6 +66,8 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-input{width:100%;max-width:420px;padding:8px;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text);font:inherit}
 .dz-field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);margin-bottom:6px}
 .dz-over{color:#e08080}
+.dz-addcard{cursor:default}
+.dz-addcard .dz-btn{align-self:flex-start;margin-top:4px}
 .dz-note{color:var(--muted);margin:0 0 14px;font-size:14px}
 .dz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .dz-card{display:flex;flex-direction:column;gap:4px;text-align:left;padding:12px;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--text);cursor:pointer;font:inherit}
@@ -734,6 +736,12 @@ function dzTeamPage(i) {
     ${t.units.map(u => dzUnitHtml(u)).join("")}`;
 }
 
+function dzCatalogueHtml(fid) {
+  const cat = (DZ.catalogue || {})[fid] || [];
+  if (!cat.length) return `<p class="dz-note">No unit catalogue for this faction yet.</p>`;
+  return `<h3 class="dz-h3">Add units</h3><div class="dz-grid">${cat.map((u, i) => `<div class="dz-card dz-addcard"><b>${esc(u.name)}</b><span>${u.pts} pts, ${u.vp} VP</span><span>${esc(u.weapons.map(w => w.name).join(", "))}</span><button class="dz-btn small" data-addunit="${i}">Add</button></div>`).join("")}</div>`;
+}
+
 function dzListPage(l) {
   const pts = dzSum(l.units, "pts"), vp = dzSum(l.units, "vp");
   const src = l.source !== null && l.source !== undefined ? ` · copied from ${esc(DZ_TEAMS[l.source].name)}` : "";
@@ -741,7 +749,8 @@ function dzListPage(l) {
     <label class="dz-field">List name<input class="dz-input" data-listname value="${esc(l.name)}"></label>
     <p class="dz-note">${esc(dzFacName(l.faction || null))}${src}</p>
     <p class="dz-note${pts > DZ_LIMIT ? " dz-over" : ""}"><b>${pts} / ${DZ_LIMIT} pts</b>, ${vp} VP, ${l.units.length} units</p>
-    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i)).join("") : `<p class="dz-note">No units yet. Deadzone unit data is not in the app yet, so a list gets units by copying a pre-constructed team.</p>`}
+    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i)).join("") : `<p class="dz-note">No units yet. Add units from the catalogue below, or copy a pre-constructed team.</p>`}
+    ${dzCatalogueHtml(l.faction || null)}
     <div class="dz-actions"><button class="dz-btn danger" data-dellist="${esc(l.id)}">Delete list</button></div>`;
 }
 
@@ -786,6 +795,12 @@ $("#colList").addEventListener("click", e => {
     return dzGo(dzListNav(l));
   }
   if ((x = hit("data-list"))) { const l = dzFindList(x.dataset.list); if (l) return dzGo(dzListNav(l)); }
+  if ((x = hit("data-addunit"))) {
+    const l = dzFindList(dzNav.list);
+    const u = l && ((DZ.catalogue || {})[l.faction] || [])[+x.dataset.addunit];
+    if (u) { l.units.push(JSON.parse(JSON.stringify(u))); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
+    return;
+  }
   if ((x = hit("data-rmunit"))) {
     const l = dzFindList(dzNav.list);
     if (l) { l.units.splice(+x.dataset.rmunit, 1); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
