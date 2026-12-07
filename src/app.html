@@ -86,7 +86,6 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-wp th,.dz-wp td{border-top:1px solid var(--line2);padding:4px 6px;text-align:left;vertical-align:top}
 @media (max-width:600px){.dz-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .app.nogame .listname,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t]{display:none!important}
-.app.dzmode .listname,.app.dzmode #btnExport,.app.dzmode #btnShare,.app.dzmode #bar,.app.dzmode [data-t]{display:none!important}
 .app.norules #btnRules,.app.norules [data-rules]{display:none!important}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}
 .ph{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
@@ -661,7 +660,6 @@ function renderGame() {
   document.title = `${g.name} Army Builder`;
   $("#gameSel").value = game;
   $("#app").classList.toggle("nogame", !g.ready && !g.teams);
-  $("#app").classList.toggle("dzmode", !!g.teams);
   $("#app").classList.toggle("norules", !g.rules);
   loadRules();
 }
@@ -698,10 +696,10 @@ let dzNav = {screen: "home", fac: null, team: -1, list: null};
 function dzUnitHtml(u, removeIdx) {
   const kw = u.keywords ? `<p><b>Keywords:</b> ${esc(u.keywords)}</p>` : "";
   const ord = u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : "";
+  const typeRow = u.type ? `<p><b>Type:</b> ${esc(u.type)}</p>` : "";
   const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
   const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${esc(w.keywords || "-")}</td></tr>`).join("");
-  const typeRow = removeIdx === undefined ? (u.type ? `<p><b>Type:</b> ${esc(u.type)}</p>` : "") : `<label class="dz-field">Type <select class="dz-input" data-settype="${removeIdx}">${["", ...DZ_TYPES].map(t => `<option value="${t}"${(u.type || "") === t ? " selected" : ""}>${t || "Not set"}</option>`).join("")}</select></label>`;
-  const rm = removeIdx === undefined ? "" :`<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
+  const rm = removeIdx === undefined ? "" : `<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
   return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${typeRow}${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
 }
 
@@ -718,6 +716,7 @@ function dzListCards(fid) {
 
 function dzHome() {
   return `<h2>Deadzone army builder</h2>
+    <div class="dz-actions"><button class="dz-btn primary" data-newlist>New list</button></div>
     <p class="dz-note">Choose a faction to build a list, or open a pre-constructed team.</p>
     <h3 class="dz-h3">Factions</h3>
     <div class="dz-grid">${DZ_FACTIONS.map(f => `<button class="dz-card dz-fac" data-fac="${esc(f.id)}"><b>${esc(f.name)}</b><span>${dzTeamsOf(f.id).length} teams, ${dzListsOf(f.id).length} lists</span></button>`).join("")}</div>
@@ -773,32 +772,31 @@ function dzListPage(l) {
   const unset = l.units.filter(u => !u.type).length;
   const src = l.source !== null && l.source !== undefined ? ` · copied from ${esc(DZ_TEAMS[l.source].name)}` : "";
   return `<button class="dz-back" data-back>‹ Back</button>
-    <label class="dz-field">List name<input class="dz-input" data-listname value="${esc(l.name)}"></label>
     <p class="dz-note">${esc(dzFacName(l.faction || null))}${src}</p>
-    <div class="dz-actions"><button class="dz-btn primary" data-jumpadd>Add units</button><button class="dz-btn" data-printlist>Print list</button></div>
-    <h3 class="dz-h3">Points limit</h3>
-    <div class="dz-actions">${DZ_LIMITS.map(v => `<button class="dz-btn small${v === lim ? " primary" : ""}" data-limit="${v}">${v}</button>`).join("")}</div>
     <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${vp} VP, ${l.units.length} units</p>
     ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
-    ${unset ? `<p class="dz-note">${unset} unit(s) have no type set, so the composition rules are not checked for them. Set each unit's type below.</p>` : ""}
-    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i)).join("") : `<p class="dz-note">No units yet. Add units from the catalogue below, or copy a pre-constructed team.</p>`}
-    <div id="dzadd">${dzCatalogueHtml(l.faction || null)}</div>
+    ${unset ? `<p class="dz-note">${unset} unit(s) have no type in the data, so composition is not checked for them.</p>` : ""}
+    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i)).join("") : `<p class="dz-note">No units yet. Use the Add tab to add units, or copy a pre-constructed team.</p>`}
     <div class="dz-actions"><button class="dz-btn danger" data-dellist="${esc(l.id)}">Delete list</button></div>`;
 }
 
 function renderTeams() {
-  tab = "list";
-  $("#bar").innerHTML = "";
-  $("#colAdd").innerHTML = "";
-  $("#colInfo").innerHTML = "";
   const n = dzNav;
+  const l = dzCurList();
+  if (!l) tab = "list";
+  $("#listName").disabled = !l;
+  $("#listName").value = l ? l.name : "";
+  $("#bar").innerHTML = l ? dzBarHtml(l) : "";
+  $("#colAdd").innerHTML = l ? `<div class="dz-wrap">${dzCatalogueHtml(l.faction || null)}</div>` : "";
+  $("#colInfo").innerHTML = l ? `<div class="dz-wrap">${dzSummaryHtml(l)}</div>` : "";
   let h;
   if (n.screen === "faction") h = dzFactionPage(n.fac);
   else if (n.screen === "team") h = dzTeamPage(n.team);
-  else if (n.screen === "list" && dzFindList(n.list)) h = dzListPage(dzFindList(n.list));
+  else if (l) h = dzListPage(l);
   else h = dzHome();
   $("#colList").innerHTML = `<div class="dz-wrap">${h}</div>`;
   document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
+  document.querySelectorAll("#tabs button[data-t]").forEach(b => b.classList.toggle("on", b.dataset.t === tab));
 }
 
 function dzCreateList(fid) {
@@ -807,9 +805,19 @@ function dzCreateList(fid) {
   return l;
 }
 
-function dzFactionPicker(cb) {
-  const body = `<div class="facgrid">${DZ_FACTIONS.map(f => `<button class="facbtn" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("")}</div>`;
-  return modal("Choose a faction", body, o => o.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { o.remove(); cb(b.dataset.f); }));
+function dzNewListDialog() {
+  const precons = DZ_TEAMS.map((t, i) => `<button class="dz-card" data-precon="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts, ${dzSum(t.units, "vp")} VP</span><span>${t.units.length} units</span></button>`).join("");
+  const facs = DZ_FACTIONS.map(f => `<button class="facbtn" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("");
+  const body = `<div class="dz-wrap"><h3 class="dz-h3">Pre-constructed teams</h3><div class="dz-grid">${precons}</div>
+    <h3 class="dz-h3">Blank list by faction</h3><div class="facgrid">${facs}</div></div>`;
+  return modal("New list", body, o => {
+    o.querySelectorAll("[data-precon]").forEach(b => b.onclick = () => {
+      const i = +b.dataset.precon, t = DZ_TEAMS[i];
+      const l = {id: uidGen(), name: `${t.name} (copy)`, faction: t.faction || null, source: i, units: JSON.parse(JSON.stringify(t.units)), updated: Date.now()};
+      dzLists.unshift(l); dzSaveLists(); o.remove(); dzGo(dzListNav(l));
+    });
+    o.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { const l = dzCreateList(b.dataset.f); o.remove(); dzGo(dzListNav(l)); });
+  });
 }
 
 function dzOpenLists() {
@@ -818,7 +826,7 @@ function dzOpenLists() {
     ${rows || `<p class="hint">No saved lists yet.</p>`}
     <p class="hint">Lists are saved in this browser automatically.</p>`;
   return modal("Deadzone Lists", body, o => {
-    o.querySelector("[data-new]").onclick = () => dzFactionPicker(fid => { o.remove(); dzGo(dzListNav(dzCreateList(fid))); });
+    o.querySelector("[data-new]").onclick = () => { o.remove(); dzNewListDialog(); };
     o.querySelectorAll("[data-open]").forEach(b => b.onclick = () => { const l = dzFindList(b.dataset.open); o.remove(); if (l) dzGo(dzListNav(l)); });
   });
 }
@@ -828,12 +836,52 @@ function dzHeaderPrint() {
   if (l) dzPrint(l); else toast("Open a list, then press Print");
 }
 
+function dzCurList() { return dzNav.screen === "list" ? dzFindList(dzNav.list) : null; }
+
+function dzBarHtml(l) {
+  const pts = dzSum(l.units, "pts"), lim = dzLimitOf(l), left = lim - pts, pct = Math.min(100, lim ? pts / lim * 100 : 0);
+  const probs = dzCheck(l.units);
+  return `<div class="field"><label for="dzLimit">Points</label><select id="dzLimit">${DZ_LIMITS.map(v => `<option value="${v}"${v === lim ? " selected" : ""}>${v}</option>`).join("")}</select></div>
+    <div class="pts"><div class="ptsline"><span>${pts} / ${lim} pts</span><span class="left">${left >= 0 ? left + " to spend" : (-left) + " over"}</span></div>
+    <div class="meter ${pts > lim ? "over" : ""}"><i style="width:${pct}%"></i></div></div>
+    <div class="status ${probs.length ? "bad" : "ok"}"><span class="dot"></span>${probs.length ? probs.length + " issue" + (probs.length > 1 ? "s" : "") : "Valid list"}</div>`;
+}
+
+function dzSummaryHtml(l) {
+  const rows = DZ_TYPES.map(t => `<tr><td>${t}</td><td>${l.units.filter(u => u.type === t).length}</td></tr>`).join("");
+  const probs = dzCheck(l.units);
+  return `<p class="dz-note">${esc(dzFacName(l.faction || null))} · ${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts · ${dzSum(l.units, "vp")} VP · ${l.units.length} units</p>
+    <table class="dz-wp"><thead><tr><th>Type</th><th>Units</th></tr></thead><tbody>${rows}</tbody></table>
+    ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : `<p class="dz-note">No composition issues.</p>`}`;
+}
+
+function dzExport(l) {
+  const a = document.createElement("a");
+  const url = URL.createObjectURL(new Blob([JSON.stringify(l, null, 1)], {type: "application/json"}));
+  a.href = url; a.download = `${l.name.replace(/[^a-z0-9]+/gi, "_")}.json`; a.click();
+  URL.revokeObjectURL(url);
+}
+
+function dzShareText(l) {
+  const lines = [`${l.name} (${dzFacName(l.faction || null)})`, `${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts, ${dzSum(l.units, "vp")} VP`];
+  l.units.forEach(u => lines.push(`- ${u.name}${u.type ? ` [${u.type}]` : ""}${u.pts ? ` [+${u.pts}]` : ""} ${u.vp}VP`));
+  return lines.join("\n");
+}
+
+function dzHeaderExport() { const l = dzCurList(); if (l) dzExport(l); else toast("Open a list, then press Export"); }
+
+function dzHeaderShare() {
+  const l = dzCurList();
+  if (!l) { toast("Open a list, then press Share"); return; }
+  navigator.clipboard.writeText(dzShareText(l)).then(() => toast("List text copied"), () => toast("Could not copy the list"));
+}
+
 function dzGo(nav) { dzNav = nav; renderTeams(); window.scrollTo(0, 0); }
 const dzHomeNav = () => ({screen: "home", fac: null, team: -1, list: null});
 const dzFacNav = fid => ({screen: "faction", fac: fid, team: -1, list: null});
 const dzListNav = l => ({screen: "list", fac: l.faction || null, team: -1, list: l.id});
 
-$("#colList").addEventListener("click", e => {
+document.querySelector("main").addEventListener("click", e => {
   const hit = k => e.target.closest(`[${k}]`);
   let x;
   if ((x = hit("data-fac"))) return dzGo(dzFacNav(x.dataset.fac));
@@ -842,7 +890,7 @@ $("#colList").addEventListener("click", e => {
     if (dzNav.screen === "faction") return dzGo(dzHomeNav());
     return dzGo(dzNav.fac ? dzFacNav(dzNav.fac) : dzHomeNav());
   }
-  if ((x = hit("data-newlist"))) return dzGo(dzListNav(dzCreateList(x.dataset.newlist)));
+  if (hit("data-newlist")) return dzNewListDialog();
   if ((x = hit("data-copyteam"))) {
     const i = +x.dataset.copyteam, t = DZ_TEAMS[i];
     const l = {id: uidGen(), name: `${t.name} (copy)`, faction: t.faction || null, source: i, units: JSON.parse(JSON.stringify(t.units)), updated: Date.now()};
@@ -856,13 +904,6 @@ $("#colList").addEventListener("click", e => {
     if (u) { l.units.push(JSON.parse(JSON.stringify(u))); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
     return;
   }
-  if (hit("data-printlist")) { const l = dzFindList(dzNav.list); if (l) dzPrint(l); return; }
-  if ((x = hit("data-limit"))) {
-    const l = dzFindList(dzNav.list);
-    if (l) { l.limit = +x.dataset.limit; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
-    return;
-  }
-  if (hit("data-jumpadd")) { const a = document.getElementById("dzadd"); if (a) a.scrollIntoView({behavior: "smooth"}); return; }
   if ((x = hit("data-rmunit"))) {
     const l = dzFindList(dzNav.list);
     if (l) { l.units.splice(+x.dataset.rmunit, 1); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
@@ -875,17 +916,10 @@ $("#colList").addEventListener("click", e => {
   }
 });
 
-$("#colList").addEventListener("change", e => {
-  if (!e.target.matches("[data-settype]")) return;
-  const l = dzFindList(dzNav.list);
-  const u = l && l.units[+e.target.dataset.settype];
-  if (u) { u.type = e.target.value || undefined; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
-});
-
-$("#colList").addEventListener("input", e => {
-  if (!e.target.matches("[data-listname]")) return;
-  const l = dzFindList(dzNav.list);
-  if (l) { l.name = e.target.value; l.updated = Date.now(); dzSaveLists(); }
+$("#bar").addEventListener("change", e => {
+  if (e.target.id !== "dzLimit") return;
+  const l = dzCurList();
+  if (l) { l.limit = +e.target.value; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
 });
 
 function newList(fid) {
@@ -1890,10 +1924,13 @@ function start() {
   factionPicker(fid => { cur = newList(fid); lists = lists.filter(l => l.companies.some(c => c.units.length)); lists.unshift(cur); save(); render(); }, "Choose your faction to start");
 }
 
-$("#listName").addEventListener("input", e => { cur.name = e.target.value; save(); });
+$("#listName").addEventListener("input", e => {
+  if (game === "dz") { const l = dzCurList(); if (l) { l.name = e.target.value; l.updated = Date.now(); dzSaveLists(); } return; }
+  cur.name = e.target.value; save();
+});
 $("#btnLists").onclick = () => game === "dz" ? dzOpenLists() : openLists();
-$("#btnExport").onclick = openExport;
-$("#btnShare").onclick = openShare;
+$("#btnExport").onclick = () => game === "dz" ? dzHeaderExport() : openExport();
+$("#btnShare").onclick = () => game === "dz" ? dzHeaderShare() : openShare();
 $("#btnPrint").onclick = () => game === "dz" ? dzHeaderPrint() : openPrintDialog();
 document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = () => { tab = b.dataset.t; render(); window.scrollTo(0, 0); });
 document.querySelector("#tabs [data-dice]").onclick = () => openDice();
