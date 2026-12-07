@@ -893,7 +893,17 @@ function dzSummaryHtml(l) {
   const probs = dzCheck(l.units);
   return `<p class="dz-note">${esc(dzFacName(l.faction || null))} · ${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts · ${dzSum(l.units, "vp")} VP · ${l.units.length} units</p>
     <table class="dz-wp"><thead><tr><th>Type</th><th>Units</th></tr></thead><tbody>${rows}</tbody></table>
-    ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : `<p class="dz-note">No composition issues.</p>`}`;
+    ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : `<p class="dz-note">No composition issues.</p>`}
+    <div class="side-sec"><h3>Keywords in this list</h3>${dzUsedGlossary(l).map(([n, t]) => `<details class="gl"><summary>${esc(n)}</summary><p>${esc(t)}</p></details>`).join("") || `<span class="hint">Add units to see the keywords you'll need.</span>`}</div>`;
+}
+function dzUsedGlossary(l) {
+  const set = new Map();
+  l.units.forEach(u => {
+    const all = u.keywords ? u.keywords.split(/,\s*/) : [];
+    (u.weapons || []).forEach(w => w.keywords && w.keywords.split(/,\s*/).forEach(x => all.push(x)));
+    all.forEach(k => { const g = glossFor(k.trim()); if (g) set.set(g[0], g); });
+  });
+  return [...set.values()].sort((a, b) => a[0].localeCompare(b[0]));
 }
 
 function dzExport(l) {
