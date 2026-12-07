@@ -752,7 +752,24 @@ function dzTeamPage(i) {
 function dzCatalogueHtml(fid) {
   const cat = (DZ.catalogue || {})[fid] || [];
   if (!cat.length) return `<p class="dz-note">No unit catalogue for this faction yet.</p>`;
-  return `<h3 class="dz-h3">Add units</h3>${cat.map((u, i) => `<details class="dz-fold dz-addunit"><summary><b>${esc(u.name)}</b><span>${u.type ? esc(u.type) + ", " : ""}${u.pts} pts, ${u.vp} VP</span></summary>${dzUnitHtml(u)}<button class="dz-btn primary small" data-addunit="${i}">Add to list</button></details>`).join("")}`;
+  const loadout = n => (n.match(/\((.*)\)/) || [0, n])[1];
+  const groups = [], byBase = {};
+  cat.forEach((u, i) => {
+    const base = u.name.split(" (")[0].trim();
+    if (!byBase[base]) { byBase[base] = []; groups.push({base, items: byBase[base]}); }
+    byBase[base].push(i);
+  });
+  const row = g => {
+    const first = cat[g.items[0]];
+    const pts = g.items.map(i => cat[i].pts), vps = g.items.map(i => cat[i].vp);
+    const range = Math.min(...pts) === Math.max(...pts) ? `${pts[0]} pts, ${vps[0]} VP` : `${Math.min(...pts)}–${Math.max(...pts)} pts`;
+    const head = `<summary><b>${esc(g.base)}</b><span>${first.type ? esc(first.type) + ", " : ""}${range}</span></summary>`;
+    if (g.items.length === 1) return `<details class="dz-fold dz-addunit">${head}${dzUnitHtml(first)}<button class="dz-btn primary small" data-addunit="${g.items[0]}">Add to list</button></details>`;
+    const opts = g.items.map(i => `<option value="${i}">${esc(loadout(cat[i].name))}: ${cat[i].pts} pts, ${cat[i].vp} VP</option>`).join("");
+    const variants = g.items.map((i, k) => `<div class="dz-variant"${k ? " hidden" : ""} data-variant="${i}">${dzUnitHtml(cat[i])}</div>`).join("");
+    return `<details class="dz-fold dz-addunit">${head}<label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}<button class="dz-btn primary small" data-addunit="${g.items[0]}">Add to list</button></details>`;
+  };
+  return `<h3 class="dz-h3">Add units</h3>${groups.map(row).join("")}`;
 }
 
 function dzCheck(units) {
@@ -927,6 +944,13 @@ document.querySelector("main").addEventListener("click", e => {
     dzLists = dzLists.filter(l => l.id !== x.dataset.dellist); dzSaveLists();
     return dzGo(dzNav.fac ? dzFacNav(dzNav.fac) : dzHomeNav());
   }
+});
+
+document.querySelector("main").addEventListener("change", e => {
+  if (!e.target.matches("[data-loadout]")) return;
+  const d = e.target.closest("details"), v = e.target.value;
+  d.querySelectorAll(".dz-variant").forEach(x => x.hidden = x.dataset.variant !== v);
+  d.querySelector("[data-addunit]").dataset.addunit = v;
 });
 
 $("#bar").addEventListener("change", e => {
