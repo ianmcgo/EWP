@@ -2555,7 +2555,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "KYRO, TERATON PEST CONTROL",
@@ -2586,7 +2587,8 @@
       "ap": "-",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "SO-HIN",
@@ -2617,7 +2619,8 @@
       "ap": "AP1",
       "keywords": "Frenzy(1)"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "OTA SORA",
@@ -2648,7 +2651,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "NASTANZA",
@@ -2673,7 +2677,8 @@
       "ap": "-",
       "keywords": "Sniper Scope"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "TEN'UR-GO",
@@ -2704,7 +2709,8 @@
       "ap": "AP2",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "XYRESSA DAWNSTRIKE, MOGUL RIDER (BETA)",
@@ -2741,7 +2747,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "WARMONGER BLAINE - LEGENDARY MERCENARY",
@@ -2772,7 +2779,8 @@
       "ap": "AP2",
       "keywords": "Frenzy(1), Toxic(3)"
      }
-    ]
+    ],
+    "type": "Living Legend"
    },
    {
     "name": "MARIONETTE PRIME",
@@ -2797,7 +2805,8 @@
       "ap": "-",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "CYPHER PRIME",
@@ -2828,7 +2837,8 @@
       "ap": "-",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "KALYSHI DEATHSTRIKE",
@@ -2859,7 +2869,8 @@
       "ap": "AP1",
       "keywords": "Frenzy(2)"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "MATSUDAN TOSHIYORI (Ion Pistol)",
@@ -2890,7 +2901,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "MATSUDAN TOSHIYORI (Ion Rifle)",
@@ -2921,7 +2933,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "BLACK TALON PRIME",
@@ -2952,7 +2965,8 @@
       "ap": "AP2",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "OVERSEER",
@@ -2989,7 +3003,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Leader"
    },
    {
     "name": "KALYSHI",
@@ -3020,7 +3035,8 @@
       "ap": "AP1",
       "keywords": "Frenzy(1)"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "MARIONETTE (Sniper Rifle)",
@@ -3045,7 +3061,8 @@
       "ap": "-",
       "keywords": "Sniper Scope"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "MARIONETTE (Grenade Launcher)",
@@ -3070,7 +3087,8 @@
       "ap": "-",
       "keywords": "Frag(3), Indirect"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "MARIONETTE (Phlogistor)",
@@ -3095,7 +3113,8 @@
       "ap": "-",
       "keywords": "It Burns!(3)"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "MARIONETTE (Noh Rifle)",
@@ -3120,7 +3139,8 @@
       "ap": "-",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "CYPHER (Fission Beamer)",
@@ -3145,7 +3165,8 @@
       "ap": "AP3",
       "keywords": "Dismantle, Heavy"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "CYPHER (Light Missile Launcher)",
@@ -3170,7 +3191,8 @@
       "ap": "AP1",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "CYPHER (Noh Rifle)",
@@ -3195,7 +3217,8 @@
       "ap": "-",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "CYPHER (Force Rifle)",
@@ -3220,7 +3243,8 @@
       "ap": "-",
       "keywords": "Explosive(Blast)"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "CYPHER WARDEN",
@@ -3251,7 +3275,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "CYPHER GUARDIAN",
@@ -3307,7 +3332,8 @@
       "ap": "-",
       "keywords": "Weight of Fire(2)"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "SUPPORT DRONE (Cloaking Device)",
@@ -3332,7 +3358,8 @@
       "ap": "-",
       "keywords": "Cloaking Device"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "SUPPORT DRONE (Communications Relay)",
@@ -3357,7 +3384,8 @@
       "ap": "-",
       "keywords": "Hacker, Non-Lethal, Psychic, Suppression, Tactician(1)"
      }
-    ]
+    ],
+    "type": "Troop"
    },
    {
     "name": "MATSUDAN SEKIWAKE",
@@ -3475,7 +3503,8 @@
       "ap": "-",
       "keywords": "Shield Generator(4)"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "WEAPONS DRONE (Fission Beamer)",
@@ -3500,7 +3529,8 @@
       "ap": "AP3",
       "keywords": "Dismantle"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "WEAPONS DRONE (Pulse Bombard)",
@@ -3525,7 +3555,8 @@
       "ap": "-",
       "keywords": "Frag(4), Indirect"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "WEAPONS DRONE (Plasma Vortex)",
@@ -3550,7 +3581,8 @@
       "ap": "-",
       "keywords": "Explosive, Frag(5)"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "BLACK TALON",
@@ -3575,7 +3607,8 @@
       "ap": "-",
       "keywords": "-"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "SKY RAZOR",
@@ -3600,7 +3633,8 @@
       "ap": "-",
       "keywords": "Weight of Fire(1)"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "MATSUDAN INASHI",
@@ -3631,7 +3665,8 @@
       "ap": "-",
       "keywords": "Knockback"
      }
-    ]
+    ],
+    "type": "Specialist"
    },
    {
     "name": "MARIONETTE PHANTOM",
@@ -3662,7 +3697,8 @@
       "ap": "-",
       "keywords": "Frenzy(1)"
      }
-    ]
+    ],
+    "type": "Support"
    },
    {
     "name": "SPECTRA BLADEMASTER",

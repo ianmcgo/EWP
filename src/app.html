@@ -86,6 +86,7 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-wp th,.dz-wp td{border-top:1px solid var(--line2);padding:4px 6px;text-align:left;vertical-align:top}
 @media (max-width:600px){.dz-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .app.nogame .listname,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t]{display:none!important}
+.app.dzmode .listname,.app.dzmode #btnExport,.app.dzmode #btnShare,.app.dzmode #bar,.app.dzmode [data-t]{display:none!important}
 .app.norules #btnRules,.app.norules [data-rules]{display:none!important}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}
 .ph{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
@@ -659,7 +660,8 @@ function renderGame() {
   $("#brand").innerHTML = `${esc(g.name)} <span>Army Builder</span>`;
   document.title = `${g.name} Army Builder`;
   $("#gameSel").value = game;
-  $("#app").classList.toggle("nogame", !g.ready || !!g.teams);
+  $("#app").classList.toggle("nogame", !g.ready && !g.teams);
+  $("#app").classList.toggle("dzmode", !!g.teams);
   $("#app").classList.toggle("norules", !g.rules);
   loadRules();
 }
@@ -743,7 +745,7 @@ function dzTeamPage(i) {
 function dzCatalogueHtml(fid) {
   const cat = (DZ.catalogue || {})[fid] || [];
   if (!cat.length) return `<p class="dz-note">No unit catalogue for this faction yet.</p>`;
-  return `<h3 class="dz-h3">Add units</h3><div class="dz-grid">${cat.map((u, i) => `<div class="dz-card dz-addcard"><b>${esc(u.name)}</b><span>${u.pts} pts, ${u.vp} VP</span><span>${esc(u.weapons.map(w => w.name).join(", "))}</span><button class="dz-btn small" data-addunit="${i}">Add</button></div>`).join("")}</div>`;
+  return `<h3 class="dz-h3">Add units</h3><div class="dz-grid">${cat.map((u, i) => `<div class="dz-card dz-addcard"><b>${esc(u.name)}</b><span>${u.type ? esc(u.type) + ", " : ""}${u.pts} pts, ${u.vp} VP</span><span>${esc(u.weapons.map(w => w.name).join(", "))}</span><button class="dz-btn small" data-addunit="${i}">Add</button></div>`).join("")}</div>`;
 }
 
 function dzCheck(units) {
@@ -799,6 +801,33 @@ function renderTeams() {
   document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
 }
 
+function dzCreateList(fid) {
+  const l = {id: uidGen(), name: `${dzFacName(fid)} list`, faction: fid, source: null, units: [], updated: Date.now()};
+  dzLists.unshift(l); dzSaveLists();
+  return l;
+}
+
+function dzFactionPicker(cb) {
+  const body = `<div class="facgrid">${DZ_FACTIONS.map(f => `<button class="facbtn" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("")}</div>`;
+  return modal("Choose a faction", body, o => o.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { o.remove(); cb(b.dataset.f); }));
+}
+
+function dzOpenLists() {
+  const rows = dzLists.map(l => `<div class="lrow"><div class="nm" data-open="${esc(l.id)}"><b>${esc(l.name)}</b><small>${esc(dzFacName(l.faction || null))} · ${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts</small></div></div>`).join("");
+  const body = `<button class="tbtn primary" data-new style="margin-bottom:12px">+ New list</button>
+    ${rows || `<p class="hint">No saved lists yet.</p>`}
+    <p class="hint">Lists are saved in this browser automatically.</p>`;
+  return modal("Deadzone Lists", body, o => {
+    o.querySelector("[data-new]").onclick = () => dzFactionPicker(fid => { o.remove(); dzGo(dzListNav(dzCreateList(fid))); });
+    o.querySelectorAll("[data-open]").forEach(b => b.onclick = () => { const l = dzFindList(b.dataset.open); o.remove(); if (l) dzGo(dzListNav(l)); });
+  });
+}
+
+function dzHeaderPrint() {
+  const l = dzNav.screen === "list" ? dzFindList(dzNav.list) : null;
+  if (l) dzPrint(l); else toast("Open a list, then press Print");
+}
+
 function dzGo(nav) { dzNav = nav; renderTeams(); window.scrollTo(0, 0); }
 const dzHomeNav = () => ({screen: "home", fac: null, team: -1, list: null});
 const dzFacNav = fid => ({screen: "faction", fac: fid, team: -1, list: null});
@@ -813,11 +842,7 @@ $("#colList").addEventListener("click", e => {
     if (dzNav.screen === "faction") return dzGo(dzHomeNav());
     return dzGo(dzNav.fac ? dzFacNav(dzNav.fac) : dzHomeNav());
   }
-  if ((x = hit("data-newlist"))) {
-    const l = {id: uidGen(), name: `${dzFacName(x.dataset.newlist)} list`, faction: x.dataset.newlist, source: null, units: [], updated: Date.now()};
-    dzLists.unshift(l); dzSaveLists();
-    return dzGo(dzListNav(l));
-  }
+  if ((x = hit("data-newlist"))) return dzGo(dzListNav(dzCreateList(x.dataset.newlist)));
   if ((x = hit("data-copyteam"))) {
     const i = +x.dataset.copyteam, t = DZ_TEAMS[i];
     const l = {id: uidGen(), name: `${t.name} (copy)`, faction: t.faction || null, source: i, units: JSON.parse(JSON.stringify(t.units)), updated: Date.now()};
@@ -1866,10 +1891,10 @@ function start() {
 }
 
 $("#listName").addEventListener("input", e => { cur.name = e.target.value; save(); });
-$("#btnLists").onclick = openLists;
+$("#btnLists").onclick = () => game === "dz" ? dzOpenLists() : openLists();
 $("#btnExport").onclick = openExport;
 $("#btnShare").onclick = openShare;
-$("#btnPrint").onclick = () => openPrintDialog();
+$("#btnPrint").onclick = () => game === "dz" ? dzHeaderPrint() : openPrintDialog();
 document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = () => { tab = b.dataset.t; render(); window.scrollTo(0, 0); });
 document.querySelector("#tabs [data-dice]").onclick = () => openDice();
 $("#btnDice").onclick = () => openDice();
