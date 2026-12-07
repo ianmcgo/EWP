@@ -2173,6 +2173,299 @@
      ]
     }
    ]
+  },
+  {
+   "id": "surge-and-destroy",
+   "name": "Surge and Destroy",
+   "units": [
+    {
+     "name": "RAKE",
+     "stats": {
+      "SP": "2/3",
+      "RA": "4+",
+      "FI": "5+",
+      "SV": "4+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged, Medic, Tactician(1)",
+     "orders": "",
+     "vp": 2,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Heavy Ray Pistol",
+       "range": "R3",
+       "ap": "-",
+       "keywords": "Weight of Fire(1)"
+      }
+     ]
+    },
+    {
+     "name": "CRONE MOTHER",
+     "stats": {
+      "SP": "1/2",
+      "RA": "5+",
+      "FI": "4+",
+      "SV": "4+",
+      "AR": "2",
+      "HP": "3",
+      "SZ": "2",
+      "BASE": "40mm"
+     },
+     "keywords": "Charged, Recon(4+), Tactician(2), Tough",
+     "orders": "Upgraded Bio-Engineering",
+     "vp": 4,
+     "pts": 200,
+     "weapons": [
+      {
+       "name": "Chem Staff",
+       "range": "R2",
+       "ap": "AP1",
+       "keywords": "It Burns!"
+      },
+      {
+       "name": "Poisonous Tail",
+       "range": "CC",
+       "ap": "AP1",
+       "keywords": "Companion, Toxic(1)"
+      }
+     ]
+    },
+    {
+     "name": "VOLT STALKER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "6+",
+      "FI": "4+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged",
+     "orders": "",
+     "vp": 1,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Ray Pistol",
+       "range": "R2",
+       "ap": "-",
+       "keywords": "-"
+      }
+     ]
+    },
+    {
+     "name": "VOLT RUNNER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "6+",
+      "FI": "5+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged",
+     "orders": "",
+     "vp": 1,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Ray Gun",
+       "range": "R4",
+       "ap": "-",
+       "keywords": "Rapid Fire, Weight of Fire(1)"
+      }
+     ]
+    },
+    {
+     "name": "CRONE SISTER",
+     "stats": {
+      "SP": "1/2",
+      "RA": "5+",
+      "FI": "4+",
+      "SV": "4+",
+      "AR": "1",
+      "HP": "3",
+      "SZ": "2",
+      "BASE": "40mm"
+     },
+     "keywords": "Charged, Tough",
+     "orders": "",
+     "vp": 3,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Poisonous Tail",
+       "range": "CC",
+       "ap": "AP1",
+       "keywords": "Companion, Toxic(1)"
+      }
+     ]
+    },
+    {
+     "name": "VOLT RUNNER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "6+",
+      "FI": "5+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged",
+     "orders": "",
+     "vp": 1,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Ray Gun",
+       "range": "R4",
+       "ap": "-",
+       "keywords": "Rapid Fire, Weight of Fire(1)"
+      }
+     ]
+    },
+    {
+     "name": "VOLT STALKER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "6+",
+      "FI": "4+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged",
+     "orders": "",
+     "vp": 1,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Ray Pistol",
+       "range": "R2",
+       "ap": "-",
+       "keywords": "-"
+      }
+     ]
+    },
+    {
+     "name": "SHOCKER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "-",
+      "FI": "4+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged",
+     "orders": "",
+     "vp": 1,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Razor Claws",
+       "range": "CC",
+       "ap": "AP1",
+       "keywords": "Frenzy(1)"
+      }
+     ]
+    },
+    {
+     "name": "FUSER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "5+",
+      "FI": "5+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged",
+     "orders": "",
+     "vp": 2,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Thermal Blaster",
+       "range": "R3",
+       "ap": "-",
+       "keywords": "Explosive, Frag(3)"
+      }
+     ]
+    },
+    {
+     "name": "TRAPPER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "5+",
+      "FI": "5+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "2",
+      "SZ": "1",
+      "BASE": "25mm"
+     },
+     "keywords": "Charged, Hacker",
+     "orders": "",
+     "vp": 2,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Mine Launcher",
+       "range": "R4",
+       "ap": "-",
+       "keywords": "Trap(Frag 3)"
+      },
+      {
+       "name": "Ray Pistol",
+       "range": "R2",
+       "ap": "-",
+       "keywords": "-"
+      }
+     ]
+    },
+    {
+     "name": "ENHANCED OVERCHARGER",
+     "stats": {
+      "SP": "2/3",
+      "RA": "-",
+      "FI": "4+",
+      "SV": "5+",
+      "AR": "1",
+      "HP": "4",
+      "SZ": "3",
+      "BASE": "40mm"
+     },
+     "keywords": "Beast, Charged, Construct, Rampage",
+     "orders": "",
+     "vp": 3,
+     "pts": 0,
+     "weapons": [
+      {
+       "name": "Enhanced Claws",
+       "range": "CC",
+       "ap": "AP2",
+       "keywords": "Frenzy(1)"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
