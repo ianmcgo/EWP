@@ -55,6 +55,14 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .gamesel{padding:6px 8px;background:var(--panel2);font-weight:600}
 .soon{max-width:560px;margin:48px auto;padding:0 16px;text-align:center;color:var(--muted)}
 .soon h2{font-family:var(--head);color:var(--text);letter-spacing:.04em;text-transform:uppercase}
+.dz-fold{margin:10px 0}
+.dz-fold>summary,.dz-addunit>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:center;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--panel);font-family:var(--head);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.dz-fold>summary::-webkit-details-marker,.dz-addunit>summary::-webkit-details-marker{display:none}
+.dz-fold>summary::after,.dz-addunit>summary::after{content:"+";font-size:20px;line-height:1;opacity:.7}
+.dz-fold[open]>summary::after,.dz-addunit[open]>summary::after{content:"\2212"}
+.dz-addunit{margin:8px 0}
+.dz-addunit>summary span{font-family:var(--body);font-weight:400;text-transform:none;letter-spacing:0;opacity:.8;font-size:14px}
+.dz-addunit .dz-unit{margin:8px 0}
 .dz-wrap{max-width:960px;margin:0 auto;padding:16px}
 .dz-wrap h2{font-family:var(--head);letter-spacing:.04em;text-transform:uppercase;margin:6px 0 4px}
 .dz-h3{font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;font-size:14px;margin:18px 0 8px;color:var(--muted)}
@@ -721,7 +729,7 @@ function dzHome() {
     <h3 class="dz-h3">Factions</h3>
     <div class="dz-grid">${DZ_FACTIONS.map(f => `<button class="dz-card dz-fac" data-fac="${esc(f.id)}"><b>${esc(f.name)}</b><span>${dzTeamsOf(f.id).length} teams, ${dzListsOf(f.id).length} lists</span></button>`).join("")}</div>
     <h3 class="dz-h3">My lists</h3>${dzListCards(null)}
-    <h3 class="dz-h3">Pre-constructed teams</h3>${dzTeamCards(DZ_TEAMS.map((t, i) => i))}`;
+    ${dzPreconFold(false)}`;
 }
 
 function dzFactionPage(fid) {
@@ -729,7 +737,7 @@ function dzFactionPage(fid) {
     <h2>${esc(dzFacName(fid))}</h2>
     <div class="dz-actions"><button class="dz-btn primary" data-newlist="${esc(fid)}">New list</button></div>
     <h3 class="dz-h3">My lists</h3>${dzListCards(fid)}
-    <h3 class="dz-h3">Pre-constructed teams</h3>${dzTeamCards(dzTeamsOf(fid))}`;
+    ${dzPreconFold(false)}`;
 }
 
 function dzTeamPage(i) {
@@ -744,7 +752,7 @@ function dzTeamPage(i) {
 function dzCatalogueHtml(fid) {
   const cat = (DZ.catalogue || {})[fid] || [];
   if (!cat.length) return `<p class="dz-note">No unit catalogue for this faction yet.</p>`;
-  return `<h3 class="dz-h3">Add units</h3><div class="dz-grid">${cat.map((u, i) => `<div class="dz-card dz-addcard"><b>${esc(u.name)}</b><span>${u.type ? esc(u.type) + ", " : ""}${u.pts} pts, ${u.vp} VP</span><span>${esc(u.weapons.map(w => w.name).join(", "))}</span><button class="dz-btn small" data-addunit="${i}">Add</button></div>`).join("")}</div>`;
+  return `<h3 class="dz-h3">Add units</h3>${cat.map((u, i) => `<details class="dz-fold dz-addunit"><summary><b>${esc(u.name)}</b><span>${u.type ? esc(u.type) + ", " : ""}${u.pts} pts, ${u.vp} VP</span></summary>${dzUnitHtml(u)}<button class="dz-btn primary small" data-addunit="${i}">Add to list</button></details>`).join("")}`;
 }
 
 function dzCheck(units) {
@@ -786,6 +794,7 @@ function renderTeams() {
   if (!l) tab = "list";
   $("#listName").disabled = !l;
   $("#listName").value = l ? l.name : "";
+  $("#tabs [data-t=\"list\"]").innerHTML = l ? `Army<small>${dzSum(l.units, "pts")} / ${dzLimitOf(l)}</small>` : "Army";
   $("#bar").innerHTML = l ? dzBarHtml(l) : "";
   $("#colAdd").innerHTML = l ? `<div class="dz-wrap">${dzCatalogueHtml(l.faction || null)}</div>` : "";
   $("#colInfo").innerHTML = l ? `<div class="dz-wrap">${dzSummaryHtml(l)}</div>` : "";
@@ -808,7 +817,7 @@ function dzCreateList(fid) {
 function dzNewListDialog() {
   const precons = DZ_TEAMS.map((t, i) => `<button class="dz-card" data-precon="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts, ${dzSum(t.units, "vp")} VP</span><span>${t.units.length} units</span></button>`).join("");
   const facs = DZ_FACTIONS.map(f => `<button class="facbtn" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("");
-  const body = `<div class="dz-wrap"><h3 class="dz-h3">Pre-constructed teams</h3><div class="dz-grid">${precons}</div>
+  const body = `<div class="dz-wrap"><details class="dz-fold" open><summary>Pre-constructed teams</summary><div class="dz-grid">${precons}</div></details>
     <h3 class="dz-h3">Blank list by faction</h3><div class="facgrid">${facs}</div></div>`;
   return modal("New list", body, o => {
     o.querySelectorAll("[data-precon]").forEach(b => b.onclick = () => {
@@ -834,6 +843,10 @@ function dzOpenLists() {
 function dzHeaderPrint() {
   const l = dzNav.screen === "list" ? dzFindList(dzNav.list) : null;
   if (l) dzPrint(l); else toast("Open a list, then press Print");
+}
+
+function dzPreconFold(open) {
+  return `<details class="dz-fold"${open ? " open" : ""}><summary>Pre-constructed teams (${DZ_TEAMS.length})</summary>${dzTeamCards(DZ_TEAMS.map((t, i) => i))}</details>`;
 }
 
 function dzCurList() { return dzNav.screen === "list" ? dzFindList(dzNav.list) : null; }
