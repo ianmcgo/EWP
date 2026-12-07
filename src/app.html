@@ -72,6 +72,11 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-btn.danger{border-color:#c0504d;color:#e08080}
 .dz-btn.small{padding:3px 8px;font-size:12px;margin-left:auto}
 .dz-btn:disabled{opacity:.4;cursor:not-allowed}
+.dz-equip{margin:6px 0;display:grid;gap:4px}
+.dz-equip>b{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.dz-eq{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+.dz-eq small{color:var(--muted)}
+.dz-eqn{width:64px}
 .dz-why{display:block;font-size:12px;color:#e08080;margin-top:4px;text-align:right}
 .dz-why:empty{display:none}
 .dz-input{width:100%;max-width:420px;padding:8px;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text);font:inherit}
@@ -697,7 +702,28 @@ const DZ_LS = "ewp_dz_lists_v1";
 let dzLists = [];
 try { dzLists = JSON.parse(store(true, DZ_LS) || "[]"); } catch (e) { dzLists = []; }
 const dzSaveLists = () => store(false, DZ_LS, JSON.stringify(dzLists));
-const dzSum = (units, k) => units.reduce((a, u) => a + (u[k] || 0), 0);
+const dzEquipCost = u => (u.opts || []).reduce((a, o) => a + ((u.chosen && u.chosen[o.n]) || 0) * o.p, 0);
+const dzUnitCost = u => (u.pts || 0) + dzEquipCost(u);
+const dzSum = (units, k) => units.reduce((a, u) => a + (k === "pts" ? dzUnitCost(u) : (u[k] || 0)), 0);
+function dzSetChosen(u, name, raw) {
+  const o = (u.opts || []).find(x => x.n === name);
+  if (!o) return 0;
+  const v = Math.max(0, Math.min(o.m || 999, parseInt(raw, 10) || 0));
+  u.chosen = u.chosen || {};
+  if (v) u.chosen[name] = v; else delete u.chosen[name];
+  return v;
+}
+function dzWithChosen(base, scope) {
+  if (!base) return null;
+  const u = JSON.parse(JSON.stringify(base));
+  if (scope) [...scope.querySelectorAll("[data-eq]")].filter(i => !i.closest("[hidden]")).forEach(i => dzSetChosen(u, i.dataset.eq, i.value));
+  return u;
+}
+function dzEquipHtml(u, idx) {
+  if (!u.opts || !u.opts.length) return "";
+  const rows = u.opts.map(o => `<label class="dz-eq"><span>${esc(o.n)} <small>+${o.p} pts${o.m ? ` · max ${o.m}` : ""}</small></span><input type="number" class="dz-input dz-eqn" min="0"${o.m ? ` max="${o.m}"` : ""} value="${(u.chosen && u.chosen[o.n]) || 0}" data-eq="${esc(o.n)}"${idx !== undefined ? ` data-eqidx="${idx}"` : ""}></label>`).join("");
+  return `<div class="dz-equip"><b>Equipment</b>${rows}</div>`;
+}
 const dzFacName = id => (DZ_FACTIONS.find(f => f.id === id) || {name: "Unassigned"}).name;
 const dzTeamsOf = fid => DZ_TEAMS.map((t, i) => i).filter(i => (DZ_TEAMS[i].faction || null) === fid);
 const dzListsOf = fid => dzLists.filter(l => fid === null || (l.faction || null) === fid);
@@ -715,7 +741,7 @@ function dzUnitHtml(u, removeIdx, variants) {
   const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
   const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${w.keywords ? dzKwChips(w.keywords) : "-"}</td></tr>`).join("");
   const rm = removeIdx === undefined ? "" : `<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
-  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${loadSel}${typeRow}${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
+  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${dzUnitCost(u) ? `<span class="dz-pts">[+${dzUnitCost(u)}]</span>` : ""}${rm}</header>${loadSel}${typeRow}${stats}${kw}${dzEquipHtml(u, removeIdx)}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
 }
 
 function dzTeamCards(idx) {
@@ -797,7 +823,8 @@ function dzPrint(l) {
   const probs = dzCheck(l.units);
   const cards = l.units.map(u => {
     const kw = u.keywords ? `<span class="kw">${esc(u.keywords)}</span>` : `<span class="kw">No keywords</span>`;
-    const ord = u.orders ? `<div class="sr"><p><b>Special Orders:</b> ${esc(u.orders)}</p></div>` : "";
+    const eqs = (u.opts || []).filter(o => u.chosen && u.chosen[o.n]).map(o => `${esc(o.n)} ×${u.chosen[o.n]}`).join(", ");
+    const ord = (eqs ? `<div class="sr"><p><b>Equipment:</b> ${eqs}</p></div>` : "") + (u.orders ? `<div class="sr"><p><b>Special Orders:</b> ${esc(u.orders)}</p></div>` : "");
     return `<div class="pu"><div class="t"><b>${esc(u.name)}</b><span>${esc(u.type || "")}</span><span class="x">${u.vp}VP</span><em>${u.pts ? u.pts + " pts" : "–"}</em></div>
       <table><tr>${DZ_STATS.map(k => `<th>${k}</th>`).join("")}</tr><tr>${DZ_STATS.map(k => `<td>${esc(u.stats[k] || "-")}</td>`).join("")}</tr></table>
       ${kw}
@@ -935,7 +962,7 @@ function dzVariantsOf(fid, u) {
 
 function dzAddBlock(l, u) {
   if (!l || !u) return "";
-  if (dzSum(l.units, "pts") + (u.pts || 0) > dzLimitOf(l)) return `Over the ${dzLimitOf(l)} point limit`;
+  if (dzSum(l.units, "pts") + dzUnitCost(u) > dzLimitOf(l)) return `Over the ${dzLimitOf(l)} point limit`;
   const before = dzCheck(l.units), after = dzCheck([...l.units, u]);
   return after.find(m => !before.includes(m)) || "";
 }
@@ -967,6 +994,7 @@ function dzUsedGlossary(l) {
   l.units.forEach(u => {
     const all = u.keywords ? u.keywords.split(/,\s*/) : [];
     (u.weapons || []).forEach(w => w.keywords && w.keywords.split(/,\s*/).forEach(x => all.push(x)));
+    (u.opts || []).forEach(o => { if (u.chosen && u.chosen[o.n] && o.k) o.k.split(/,\s*/).forEach(k => all.push(k)); });
     all.forEach(k => { const g = glossFor(k.trim()); if (g) set.set(g[0], g); });
   });
   return [...set.values()].sort((a, b) => a[0].localeCompare(b[0]));
@@ -1017,7 +1045,8 @@ document.querySelector("main").addEventListener("click", e => {
   if ((x = hit("data-list"))) { const l = dzFindList(x.dataset.list); if (l) return dzGo(dzListNav(l)); }
   if ((x = hit("data-addunit"))) {
     const l = dzFindList(dzNav.list);
-    const u = l && ((DZ.catalogue || {})[l.faction] || [])[+x.dataset.addunit];
+    const base = l && ((DZ.catalogue || {})[l.faction] || [])[+x.dataset.addunit];
+    const u = dzWithChosen(base, x.closest("details"));
     const why = dzAddBlock(l, u);
     if (why) { toast(why); return; }
     if (u) { l.units.push(JSON.parse(JSON.stringify(u))); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
@@ -1035,7 +1064,24 @@ document.querySelector("main").addEventListener("click", e => {
   }
 });
 
+function dzRefreshAdd(d) {
+  const btn = d.querySelector("[data-addunit]"), l = dzCurList();
+  const cat = (DZ.catalogue || {})[l ? l.faction : null] || [];
+  const why = dzAddBlock(l, dzWithChosen(cat[+btn.dataset.addunit], d));
+  btn.disabled = !!why; btn.title = why;
+  btn.nextElementSibling.textContent = why;
+}
+function dzSetEquip(inp) {
+  const l = dzCurList(), u = l && l.units[+inp.dataset.eqidx];
+  if (!u) return;
+  const limit = dzLimitOf(l), before = dzSum(l.units, "pts"), old = (u.chosen || {})[inp.dataset.eq] || 0;
+  dzSetChosen(u, inp.dataset.eq, inp.value);
+  if (dzSum(l.units, "pts") > limit && dzSum(l.units, "pts") > before) { dzSetChosen(u, inp.dataset.eq, old); toast(`Over the ${limit} point limit`); }
+  l.updated = Date.now(); dzSaveLists(); renderTeams();
+}
 document.querySelector("main").addEventListener("change", e => {
+  if (e.target.matches("[data-eqidx]")) { dzSetEquip(e.target); return; }
+  if (e.target.matches("[data-eq]")) { dzRefreshAdd(e.target.closest("details")); return; }
   if (e.target.matches("[data-setloadout]")) {
     const l = dzCurList(), idx = +e.target.dataset.setloadout;
     const v = l && ((DZ.catalogue || {})[l.faction] || []).find(c => c.name === e.target.value);
@@ -1045,11 +1091,8 @@ document.querySelector("main").addEventListener("change", e => {
   if (!e.target.matches("[data-loadout]")) return;
   const d = e.target.closest("details"), v = e.target.value;
   d.querySelectorAll(".dz-variant").forEach(x => x.hidden = x.dataset.variant !== v);
-  const btn = d.querySelector("[data-addunit]"), l = dzCurList(), cat = (DZ.catalogue || {})[l ? l.faction : null] || [];
-  btn.dataset.addunit = v;
-  const why = dzAddBlock(l, cat[+v]);
-  btn.disabled = !!why; btn.title = why;
-  btn.nextElementSibling.textContent = why;
+  d.querySelector("[data-addunit]").dataset.addunit = v;
+  dzRefreshAdd(d);
 });
 
 $("#bar").addEventListener("change", e => {

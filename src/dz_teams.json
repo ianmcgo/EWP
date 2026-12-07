@@ -3794,6 +3794,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -3819,6 +3863,50 @@
       "range": "R5",
       "ap": "AP1",
       "keywords": "Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -3858,6 +3946,50 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -3890,6 +4022,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -3915,6 +4091,50 @@
       "range": "R10",
       "ap": "-",
       "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -3948,6 +4168,50 @@
       "ap": "AP2",
       "keywords": "Frenzy(1), ,, Toxic(3)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -3973,6 +4237,50 @@
       "range": "R3",
       "ap": "-",
       "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4000,6 +4308,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4025,6 +4377,50 @@
       "range": "R6",
       "ap": "-",
       "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4058,6 +4454,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4090,6 +4530,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4115,6 +4599,50 @@
       "range": "R6",
       "ap": "-",
       "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4148,6 +4676,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4174,6 +4746,50 @@
       "ap": "-",
       "keywords": "Rapid Fire"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4199,6 +4815,50 @@
       "range": "CC",
       "ap": "AP2",
       "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4232,6 +4892,50 @@
       "ap": "-",
       "keywords": "Rapid Fire, ,, Weight of Fire(1)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4258,6 +4962,50 @@
       "ap": "AP2",
       "keywords": "Frenzy(1)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4283,6 +5031,50 @@
       "range": "R8",
       "ap": "-",
       "keywords": "Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4316,6 +5108,50 @@
       "ap": "-",
       "keywords": "Knockback, ,, Stun"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4341,6 +5177,50 @@
       "range": "R3",
       "ap": "-",
       "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4368,6 +5248,50 @@
       "ap": "-",
       "keywords": "Shield Generator(2)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4393,6 +5317,50 @@
       "range": "CC",
       "ap": "-",
       "keywords": "Combat Team Training, ,, Tactician(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4420,6 +5388,50 @@
       "ap": "-",
       "keywords": "Trap(Frag (3))"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4445,6 +5457,50 @@
       "range": "R3",
       "ap": "-",
       "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4472,6 +5528,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4498,6 +5598,50 @@
       "ap": "-",
       "keywords": "Dismantle, ,, Engineer"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4523,6 +5667,50 @@
       "range": "R10",
       "ap": "-",
       "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4556,6 +5744,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4581,6 +5813,50 @@
       "range": "CC",
       "ap": "AP2",
       "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4614,6 +5890,50 @@
       "ap": "-",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4639,6 +5959,50 @@
       "range": "R4",
       "ap": "-",
       "keywords": "Explosive, ,, Frag(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4666,6 +6030,50 @@
       "ap": "-",
       "keywords": "Rapid Fire"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4691,6 +6099,50 @@
       "range": "R2",
       "ap": "-",
       "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4718,6 +6170,50 @@
       "ap": "AP2",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4743,6 +6239,50 @@
       "range": "R3",
       "ap": "-",
       "keywords": "Dismantle, ,, Engineer, Hacker"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4770,6 +6310,50 @@
       "ap": "-",
       "keywords": "Medic"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4795,6 +6379,50 @@
       "range": "R6",
       "ap": "-",
       "keywords": "Dismantle, ,, Engineer, Hacker, Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4822,6 +6450,50 @@
       "ap": "-",
       "keywords": "Suppression, ,, Weight of Fire(1)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4848,6 +6520,50 @@
       "ap": "AP5",
       "keywords": "Heavy, ,, Holo-Sight"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4873,6 +6589,50 @@
       "range": "R10",
       "ap": "-",
       "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4906,6 +6666,50 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4938,6 +6742,50 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -4963,6 +6811,50 @@
       "range": "R6",
       "ap": "-",
       "keywords": "Defender Shield, ,, Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -4996,6 +6888,50 @@
       "ap": "-",
       "keywords": "Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5028,6 +6964,50 @@
       "ap": "AP1",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5053,6 +7033,50 @@
       "range": "CC",
       "ap": "AP2",
       "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5080,6 +7104,50 @@
       "ap": "-",
       "keywords": "Suppression, ,, Weight of Fire(1)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5105,6 +7173,50 @@
       "range": "CC",
       "ap": "-",
       "keywords": "Stun"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5132,6 +7244,50 @@
       "ap": "-",
       "keywords": "Rapid Fire, ,, Weight of Fire(1)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5157,6 +7313,50 @@
       "range": "R8",
       "ap": "-",
       "keywords": "Suppression, ,, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5184,6 +7384,50 @@
       "ap": "AP5",
       "keywords": "-"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5209,6 +7453,50 @@
       "range": "R10",
       "ap": "-",
       "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5236,6 +7524,44 @@
       "ap": "AP2",
       "keywords": "Firing Platform(1), ,, Knockback"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5261,6 +7587,50 @@
       "range": "R4",
       "ap": "-",
       "keywords": "Explosive, ,, Frag(4)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5288,6 +7658,50 @@
       "ap": "AP2",
       "keywords": "Dismantle, ,, Firing Platform(1)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Defender Shield",
+      "p": 6,
+      "m": 2,
+      "k": "Defender Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5314,6 +7728,44 @@
       "ap": "-",
       "keywords": "Suppression, ,, Weight of Fire(2)"
      }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
+     }
     ]
    },
    {
@@ -5339,6 +7791,44 @@
       "range": "R10",
       "ap": "AP4",
       "keywords": "Firing Platform(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5371,6 +7861,44 @@
       "range": "R3",
       "ap": "AP1",
       "keywords": "It Burns!(4)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    },
@@ -5409,6 +7937,44 @@
       "range": "CC",
       "ap": "-",
       "keywords": "Defender Shield"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "m": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "m": 0,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "m": 0,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "m": 1,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "m": 0,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "m": 1,
+      "k": "Grenade, One-Use, Stun"
      }
     ]
    }
