@@ -678,7 +678,10 @@ const DZ = {"factions":[{"id":"asterians","name":"Asterians"},{"id":"enforcers",
 const DZ_TEAMS = DZ.teams;
 const DZ_FACTIONS = DZ.factions;
 const DZ_STATS = ["SP", "RA", "FI", "SV", "AR", "HP", "SZ", "BASE"];
-const DZ_LIMIT = 200;
+const DZ_LIMIT = 150;
+const DZ_LIMITS = [100, 150, 200, 250, 300];
+const DZ_TYPES = ["Leader", "Troop", "Specialist", "Support", "Living Legend"];
+const dzLimitOf = l => (l && l.limit) || DZ_LIMIT;
 const DZ_LS = "ewp_dz_lists_v1";
 let dzLists = [];
 try { dzLists = JSON.parse(store(true, DZ_LS) || "[]"); } catch (e) { dzLists = []; }
@@ -695,19 +698,20 @@ function dzUnitHtml(u, removeIdx) {
   const ord = u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : "";
   const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
   const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${esc(w.keywords || "-")}</td></tr>`).join("");
-  const rm = removeIdx === undefined ? "" : `<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
-  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
+  const typeRow = removeIdx === undefined ? (u.type ? `<p><b>Type:</b> ${esc(u.type)}</p>` : "") : `<label class="dz-field">Type <select class="dz-input" data-settype="${removeIdx}">${["", ...DZ_TYPES].map(t => `<option value="${t}"${(u.type || "") === t ? " selected" : ""}>${t || "Not set"}</option>`).join("")}</select></label>`;
+  const rm = removeIdx === undefined ? "" :`<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
+  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${typeRow}${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
 }
 
 function dzTeamCards(idx) {
   if (!idx.length) return `<p class="dz-note">None yet.</p>`;
-  return `<div class="dz-grid">${idx.map(i => { const t = DZ_TEAMS[i]; return `<button class="dz-card" data-team="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} / ${DZ_LIMIT} pts</span><span>${t.units.length} units, ${dzSum(t.units, "vp")} VP</span></button>`; }).join("")}</div>`;
+  return `<div class="dz-grid">${idx.map(i => { const t = DZ_TEAMS[i]; return `<button class="dz-card" data-team="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts</span><span>${t.units.length} units, ${dzSum(t.units, "vp")} VP</span></button>`; }).join("")}</div>`;
 }
 
 function dzListCards(fid) {
   const ls = dzListsOf(fid);
   if (!ls.length) return `<p class="dz-note">No saved lists yet.</p>`;
-  return `<div class="dz-grid">${ls.map(l => `<button class="dz-card" data-list="${esc(l.id)}"><b>${esc(l.name)}</b><span>${esc(dzFacName(l.faction || null))}</span><span>${dzSum(l.units, "pts")} / ${DZ_LIMIT} pts</span></button>`).join("")}</div>`;
+  return `<div class="dz-grid">${ls.map(l => `<button class="dz-card" data-list="${esc(l.id)}"><b>${esc(l.name)}</b><span>${esc(dzFacName(l.faction || null))}</span><span>${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts</span></button>`).join("")}</div>`;
 }
 
 function dzHome() {
@@ -731,7 +735,7 @@ function dzTeamPage(i) {
   const t = DZ_TEAMS[i];
   return `<button class="dz-back" data-back>‹ Back</button>
     <h2>${esc(t.name)}</h2>
-    <p class="dz-note">${dzSum(t.units, "pts")} / ${DZ_LIMIT} pts, ${dzSum(t.units, "vp")} VP, ${t.units.length} units. Fixed list: cannot be edited.</p>
+    <p class="dz-note">${dzSum(t.units, "pts")} pts, ${dzSum(t.units, "vp")} VP, ${t.units.length} units. Fixed list: cannot be edited.</p>
     <div class="dz-actions"><button class="dz-btn primary" data-copyteam="${i}">Copy to a new list</button></div>
     ${t.units.map(u => dzUnitHtml(u)).join("")}`;
 }
@@ -742,15 +746,41 @@ function dzCatalogueHtml(fid) {
   return `<h3 class="dz-h3">Add units</h3><div class="dz-grid">${cat.map((u, i) => `<div class="dz-card dz-addcard"><b>${esc(u.name)}</b><span>${u.pts} pts, ${u.vp} VP</span><span>${esc(u.weapons.map(w => w.name).join(", "))}</span><button class="dz-btn small" data-addunit="${i}">Add</button></div>`).join("")}</div>`;
 }
 
+function dzCheck(units) {
+  const count = t => units.filter(u => u.type === t).length;
+  const troops = units.filter(u => u.type === "Troop" && (u.vp || 0) >= 1).length;
+  const out = [];
+  if (count("Leader") > 1) out.push(`${count("Leader")} Leaders selected. A list may have at most 1 Leader.`);
+  if (count("Living Legend") > 1) out.push(`${count("Living Legend")} Living Legends selected. A list may have at most 1.`);
+  if (count("Specialist") > troops) out.push("Selected Specialists exceed number of Troop (1VP+) units. Consider adding Troops (1VP+) or removing Specialist units.");
+  if (count("Support") > 3 * troops) out.push("Selected Support units exceed 3 times the number of Troop (1VP+) units. Consider adding Troops (1VP+) or removing Support units.");
+  return out;
+}
+
+function dzPrint(l) {
+  const w = window.open("", "_blank");
+  if (!w) { toast("Allow pop-ups to print the list"); return; }
+  const units = l.units.map(u => `<div class="u"><h3>${esc(u.name)} <small>${esc(u.type || "")} · ${u.vp}VP${u.pts ? ` · ${u.pts} pts` : ""}</small></h3><p>${DZ_STATS.map(k => `${k} ${esc(u.stats[k])}`).join(" · ")}</p>${u.keywords ? `<p><b>Keywords:</b> ${esc(u.keywords)}</p>` : ""}${u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : ""}<table><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr>${u.weapons.map(x => `<tr><td>${esc(x.name)}</td><td>${esc(x.range)}</td><td>${esc(x.ap)}</td><td>${esc(x.keywords || "-")}</td></tr>`).join("")}</table></div>`).join("");
+  w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(l.name)}</title><style>body{font:13px sans-serif;margin:24px;color:#000}h1{font-size:20px}h3{margin:12px 0 4px;font-size:15px}table{border-collapse:collapse;width:100%;margin:4px 0}td,th{border:1px solid #999;padding:2px 5px;text-align:left}.u{break-inside:avoid;border-bottom:1px solid #ccc;margin-bottom:8px}</style></head><body><h1>${esc(l.name)}</h1><p>${esc(dzFacName(l.faction || null))} · ${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts · ${dzSum(l.units, "vp")} VP · ${l.units.length} units</p>${units}<script>window.onload = () => print();<\/script></body></html>`);
+  w.document.close();
+}
+
 function dzListPage(l) {
-  const pts = dzSum(l.units, "pts"), vp = dzSum(l.units, "vp");
+  const pts = dzSum(l.units, "pts"), vp = dzSum(l.units, "vp"), lim = dzLimitOf(l);
+  const probs = dzCheck(l.units);
+  const unset = l.units.filter(u => !u.type).length;
   const src = l.source !== null && l.source !== undefined ? ` · copied from ${esc(DZ_TEAMS[l.source].name)}` : "";
   return `<button class="dz-back" data-back>‹ Back</button>
     <label class="dz-field">List name<input class="dz-input" data-listname value="${esc(l.name)}"></label>
     <p class="dz-note">${esc(dzFacName(l.faction || null))}${src}</p>
-    <p class="dz-note${pts > DZ_LIMIT ? " dz-over" : ""}"><b>${pts} / ${DZ_LIMIT} pts</b>, ${vp} VP, ${l.units.length} units</p>
+    <div class="dz-actions"><button class="dz-btn primary" data-jumpadd>Add units</button><button class="dz-btn" data-printlist>Print list</button></div>
+    <h3 class="dz-h3">Points limit</h3>
+    <div class="dz-actions">${DZ_LIMITS.map(v => `<button class="dz-btn small${v === lim ? " primary" : ""}" data-limit="${v}">${v}</button>`).join("")}</div>
+    <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${vp} VP, ${l.units.length} units</p>
+    ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
+    ${unset ? `<p class="dz-note">${unset} unit(s) have no type set, so the composition rules are not checked for them. Set each unit's type below.</p>` : ""}
     ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i)).join("") : `<p class="dz-note">No units yet. Add units from the catalogue below, or copy a pre-constructed team.</p>`}
-    ${dzCatalogueHtml(l.faction || null)}
+    <div id="dzadd">${dzCatalogueHtml(l.faction || null)}</div>
     <div class="dz-actions"><button class="dz-btn danger" data-dellist="${esc(l.id)}">Delete list</button></div>`;
 }
 
@@ -801,6 +831,13 @@ $("#colList").addEventListener("click", e => {
     if (u) { l.units.push(JSON.parse(JSON.stringify(u))); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
     return;
   }
+  if (hit("data-printlist")) { const l = dzFindList(dzNav.list); if (l) dzPrint(l); return; }
+  if ((x = hit("data-limit"))) {
+    const l = dzFindList(dzNav.list);
+    if (l) { l.limit = +x.dataset.limit; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
+    return;
+  }
+  if (hit("data-jumpadd")) { const a = document.getElementById("dzadd"); if (a) a.scrollIntoView({behavior: "smooth"}); return; }
   if ((x = hit("data-rmunit"))) {
     const l = dzFindList(dzNav.list);
     if (l) { l.units.splice(+x.dataset.rmunit, 1); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
@@ -811,6 +848,13 @@ $("#colList").addEventListener("click", e => {
     dzLists = dzLists.filter(l => l.id !== x.dataset.dellist); dzSaveLists();
     return dzGo(dzNav.fac ? dzFacNav(dzNav.fac) : dzHomeNav());
   }
+});
+
+$("#colList").addEventListener("change", e => {
+  if (!e.target.matches("[data-settype]")) return;
+  const l = dzFindList(dzNav.list);
+  const u = l && l.units[+e.target.dataset.settype];
+  if (u) { u.type = e.target.value || undefined; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
 });
 
 $("#colList").addEventListener("input", e => {
