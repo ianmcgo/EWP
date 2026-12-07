@@ -834,8 +834,8 @@ function dzCreateList(fid) {
 function dzNewListDialog() {
   const precons = DZ_TEAMS.map((t, i) => `<button class="dz-card" data-precon="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts, ${dzSum(t.units, "vp")} VP</span><span>${t.units.length} units</span></button>`).join("");
   const facs = DZ_FACTIONS.map(f => `<button class="facbtn" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("");
-  const body = `<div class="dz-wrap"><details class="dz-fold" open><summary>Pre-constructed teams</summary><div class="dz-grid">${precons}</div></details>
-    <h3 class="dz-h3">Blank list by faction</h3><div class="facgrid">${facs}</div></div>`;
+  const body = `<div class="dz-wrap"><h3 class="dz-h3">Blank list by faction</h3><div class="facgrid">${facs}</div>
+    <details class="dz-fold"><summary>Pre-constructed teams (${DZ_TEAMS.length})</summary><div class="dz-grid">${precons}</div></details></div>`;
   return modal("New list", body, o => {
     o.querySelectorAll("[data-precon]").forEach(b => b.onclick = () => {
       const i = +b.dataset.precon, t = DZ_TEAMS[i];
