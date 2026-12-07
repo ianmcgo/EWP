@@ -701,14 +701,15 @@ const dzListsOf = fid => dzLists.filter(l => fid === null || (l.faction || null)
 const dzFindList = id => dzLists.find(l => l.id === id) || null;
 let dzNav = {screen: "home", fac: null, team: -1, list: null};
 
-function dzUnitHtml(u, removeIdx) {
+function dzUnitHtml(u, removeIdx, variants) {
   const kw = u.keywords ? `<p><b>Keywords:</b> ${esc(u.keywords)}</p>` : "";
   const ord = u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : "";
   const typeRow = u.type ? `<p><b>Type:</b> ${esc(u.type)}</p>` : "";
+  const loadSel = removeIdx !== undefined && variants && variants.length > 1 ? `<label class="dz-field">Loadout <select class="dz-input" data-setloadout="${removeIdx}">${variants.map(v => `<option value="${esc(v.name)}"${v.name === u.name ? " selected" : ""}>${esc(dzLoadoutName(v.name))}: ${v.pts} pts, ${v.vp} VP</option>`).join("")}</select></label>` : "";
   const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
   const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${esc(w.keywords || "-")}</td></tr>`).join("");
   const rm = removeIdx === undefined ? "" : `<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
-  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${typeRow}${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
+  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}${rm}</header>${loadSel}${typeRow}${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
 }
 
 function dzTeamCards(idx) {
@@ -801,7 +802,7 @@ function dzListPage(l) {
     <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${vp} VP, ${l.units.length} units</p>
     ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
     ${unset ? `<p class="dz-note">${unset} unit(s) have no type in the data, so composition is not checked for them.</p>` : ""}
-    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i)).join("") : `<p class="dz-note">No units yet. Use the Add tab to add units, or copy a pre-constructed team.</p>`}
+    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i, dzVariantsOf(l.faction, u))).join("") : `<p class="dz-note">No units yet. Use the Add tab to add units, or copy a pre-constructed team.</p>`}
     <div class="dz-actions"><button class="dz-btn danger" data-dellist="${esc(l.id)}">Delete list</button></div>`;
 }
 
@@ -864,6 +865,13 @@ function dzHeaderPrint() {
 
 function dzPreconFold(open) {
   return `<details class="dz-fold"${open ? " open" : ""}><summary>Pre-constructed teams (${DZ_TEAMS.length})</summary>${dzTeamCards(DZ_TEAMS.map((t, i) => i))}</details>`;
+}
+
+function dzLoadoutName(n) { return (n.match(/\((.*)\)/) || [0, n])[1]; }
+
+function dzVariantsOf(fid, u) {
+  const base = u.name.split(" (")[0].trim();
+  return ((DZ.catalogue || {})[fid] || []).filter(c => c.name.split(" (")[0].trim() === base);
 }
 
 function dzCurList() { return dzNav.screen === "list" ? dzFindList(dzNav.list) : null; }
@@ -947,6 +955,12 @@ document.querySelector("main").addEventListener("click", e => {
 });
 
 document.querySelector("main").addEventListener("change", e => {
+  if (e.target.matches("[data-setloadout]")) {
+    const l = dzCurList(), idx = +e.target.dataset.setloadout;
+    const v = l && ((DZ.catalogue || {})[l.faction] || []).find(c => c.name === e.target.value);
+    if (v && l.units[idx]) { l.units[idx] = JSON.parse(JSON.stringify(v)); l.updated = Date.now(); dzSaveLists(); renderTeams(); }
+    return;
+  }
   if (!e.target.matches("[data-loadout]")) return;
   const d = e.target.closest("details"), v = e.target.value;
   d.querySelectorAll(".dz-variant").forEach(x => x.hidden = x.dataset.variant !== v);
