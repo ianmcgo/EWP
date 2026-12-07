@@ -55,6 +55,25 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .gamesel{padding:6px 8px;background:var(--panel2);font-weight:600}
 .soon{max-width:560px;margin:48px auto;padding:0 16px;text-align:center;color:var(--muted)}
 .soon h2{font-family:var(--head);color:var(--text);letter-spacing:.04em;text-transform:uppercase}
+.dz-teams,.dz-team{max-width:960px;margin:0 auto;padding:16px}
+.dz-teams h2,.dz-team h2{font-family:var(--head);letter-spacing:.04em;text-transform:uppercase;margin:6px 0 4px}
+.dz-note{color:var(--muted);margin:0 0 14px;font-size:14px}
+.dz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.dz-card{display:flex;flex-direction:column;gap:4px;text-align:left;padding:12px;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--text);cursor:pointer;font:inherit}
+.dz-card b{font-size:16px}
+.dz-card span{font-size:13px;color:var(--muted)}
+.dz-card:hover,.dz-card:focus-visible{border-color:var(--fac)}
+.dz-back{margin:0 0 12px;padding:6px 12px;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text);cursor:pointer;font:inherit}
+.dz-unit{border:1px solid var(--line2);border-radius:8px;padding:10px 12px;margin:0 0 12px}
+.dz-unit header{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dz-unit h4{margin:0;font-size:15px;flex:1 1 auto}
+.dz-vp,.dz-pts{font-family:var(--head);font-weight:700}
+.dz-stats{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:8px 0;text-align:center;font-size:13px}
+.dz-stats b{display:block;font-size:11px;color:var(--muted)}
+.dz-unit p{margin:4px 0;font-size:13px}
+.dz-wp{width:100%;border-collapse:collapse;font-size:13px}
+.dz-wp th,.dz-wp td{border-top:1px solid var(--line2);padding:4px 6px;text-align:left;vertical-align:top}
+@media (max-width:600px){.dz-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .app.nogame .listname,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t]{display:none!important}
 .app.norules #btnRules,.app.norules [data-rules]{display:none!important}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}
@@ -620,7 +639,7 @@ function store(get, key, val) {
 const GAMES = {
   ew: {name: "Epic Warpath", ready: true, rules: true},
   ff: {name: "Firefight", ready: false, rules: false},
-  dz: {name: "Deadzone", ready: false, rules: true}
+  dz: {name: "Deadzone", ready: false, rules: true, teams: true}
 };
 let game = GAMES[store(true, "ewp.game")] ? store(true, "ewp.game") : "ew";
 
@@ -629,7 +648,7 @@ function renderGame() {
   $("#brand").innerHTML = `${esc(g.name)} <span>Army Builder</span>`;
   document.title = `${g.name} Army Builder`;
   $("#gameSel").value = game;
-  $("#app").classList.toggle("nogame", !g.ready);
+  $("#app").classList.toggle("nogame", !g.ready || !!g.teams);
   $("#app").classList.toggle("norules", !g.rules);
   loadRules();
 }
@@ -643,6 +662,42 @@ function renderSoon() {
   $("#colInfo").innerHTML = "";
   document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
 }
+
+const DZ_TEAMS = __DZTEAMS__.teams;
+const DZ_STATS = ["SP", "RA", "FI", "SV", "AR", "HP", "SZ", "BASE"];
+let dzTeam = -1;
+const dzSum = (t, k) => t.units.reduce((a, u) => a + u[k], 0);
+
+function dzUnitHtml(u) {
+  const kw = u.keywords ? `<p><b>Keywords:</b> ${esc(u.keywords)}</p>` : "";
+  const ord = u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : "";
+  const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
+  const wp = u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${esc(w.keywords || "-")}</td></tr>`).join("");
+  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${u.pts ? `<span class="dz-pts">[+${u.pts}]</span>` : ""}</header>${stats}${kw}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
+}
+
+function renderTeams() {
+  tab = "list";
+  const g = GAMES[game];
+  $("#bar").innerHTML = "";
+  $("#colAdd").innerHTML = "";
+  $("#colInfo").innerHTML = "";
+  let h;
+  if (dzTeam < 0) {
+    h = `<div class="dz-teams"><h2>${esc(g.name)}: pre-constructed teams</h2><p class="dz-note">Printed 200-point lists. These teams are fixed and cannot be edited.</p><div class="dz-grid">${DZ_TEAMS.map((t, i) => `<button class="dz-card" data-team="${i}"><b>${esc(t.name)}</b><span>${dzSum(t, "pts")} / 200 pts</span><span>${t.units.length} units, ${dzSum(t, "vp")} VP</span></button>`).join("")}</div></div>`;
+  } else {
+    const t = DZ_TEAMS[dzTeam];
+    h = `<div class="dz-team"><button class="dz-back" data-team-back>‹ All teams</button><h2>${esc(t.name)}</h2><p class="dz-note">${dzSum(t, "pts")} / 200 pts, ${dzSum(t, "vp")} VP, ${t.units.length} units. Fixed list: cannot be edited.</p>${t.units.map(dzUnitHtml).join("")}</div>`;
+  }
+  $("#colList").innerHTML = h;
+  document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
+}
+
+$("#colList").addEventListener("click", e => {
+  const card = e.target.closest("[data-team]");
+  if (card) { dzTeam = +card.dataset.team; renderTeams(); window.scrollTo(0, 0); return; }
+  if (e.target.closest("[data-team-back]")) { dzTeam = -1; renderTeams(); window.scrollTo(0, 0); }
+});
 
 function newList(fid) {
   return {id: uidGen(), name: (FAC[fid] ? FAC[fid].n : "New") + " Army", faction: fid, limit: 2000,
@@ -805,6 +860,7 @@ function setFacColor() {
 
 function render() {
   renderGame();
+  if (GAMES[game].teams) { renderTeams(); return; }
   if (!GAMES[game].ready) { renderSoon(); return; }
   setFacColor();
   $("#listName").value = cur.name;

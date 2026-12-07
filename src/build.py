@@ -30,6 +30,8 @@ for ch in dz_rules['c']:
             sec['h'] = '<figure class="dzmap"><img src="' + uri + '" alt="Battlefield map for ' + sec['t'].replace('"', '') + '"></figure>' + sec['h']
             del sec['img']
 html = html.replace('__DZRULES__', json.dumps(dz_rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+dz_teams = json.load(open(os.path.join(base_dir, 'dz_teams.json'), encoding='utf-8'))
+html = html.replace('__DZTEAMS__', json.dumps(dz_teams, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 out = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
 open(out, 'w').write(html)
 print(out, len(html), 'bytes')
