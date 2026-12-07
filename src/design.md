@@ -11,3 +11,11 @@
 - GAMES.dz has teams: true. render() then calls renderTeams(), which shows the team selector and a read-only team sheet, with the Epic Warpath builder chrome hidden through the nogame class.
 - Team points and VP are computed from the unit data and match the printed totals.
 - Custom Deadzone list building needs the full Deadzone unit catalogue, which is not in the app yet.
+
+## Deadzone faction and list framework
+
+- src/dz_teams.json holds factions (id, name) and the pre-constructed teams. A team can carry a "faction" id; teams without one appear only on Home and under Pre-constructed teams.
+- Navigation is dzNav {screen: home | faction | team | list}. Faction buttons open a faction page with New list, its saved lists and its teams.
+- Lists are stored in localStorage under ewp_dz_lists_v1 as {id, name, faction, source, units, updated}. source is the team index a list was copied from, or null.
+- A new list starts empty. Unit data for Deadzone is not in the app, so units come only from copying a pre-constructed team. Adding units needs the Deadzone catalogue.
+- Points are summed from unit pts against a 200-point limit, and the list turns red when over.

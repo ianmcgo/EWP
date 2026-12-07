@@ -1,4 +1,58 @@
 {
+ "factions": [
+  {
+   "id": "asterians",
+   "name": "Asterians"
+  },
+  {
+   "id": "enforcers",
+   "name": "Enforcers"
+  },
+  {
+   "id": "forge-fathers",
+   "name": "Forge Fathers"
+  },
+  {
+   "id": "gcps",
+   "name": "GCPS"
+  },
+  {
+   "id": "marauders",
+   "name": "Marauders"
+  },
+  {
+   "id": "matsudan",
+   "name": "Matsudan"
+  },
+  {
+   "id": "mazon-labs",
+   "name": "Mazon Labs"
+  },
+  {
+   "id": "nameless",
+   "name": "Nameless"
+  },
+  {
+   "id": "nightstalkers",
+   "name": "Nightstalkers"
+  },
+  {
+   "id": "rebs",
+   "name": "Rebs"
+  },
+  {
+   "id": "the-plague",
+   "name": "The Plague"
+  },
+  {
+   "id": "veer-myn",
+   "name": "Veer-Myn"
+  },
+  {
+   "id": "vector-p",
+   "name": "Vector-P"
+  }
+ ],
  "teams": [
   {
    "id": "eiras",
