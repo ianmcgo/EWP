@@ -21328,6 +21328,1544 @@
      }
     ]
    }
+  ],
+  "nightstalkers": [
+   {
+    "name": "The Dream Hunter (Void Talons)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Elusive(1), Evade, Stealthy, Teleport",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Void Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Augmented, Life Drain"
+     }
+    ]
+   },
+   {
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Banshee (Psychic Screech)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(2), Flight, Recon(4+), Tactician(1), Resonant Chorus",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Psychic Screech",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Suppression"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Horror (Shadow Bolts)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1), Recon(5+), Tactician(1), Focussed Essence",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Shadow Bolts",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Prey, Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Shade (Cosmic Fire + Razor Talons)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(2), Jump Pack, Recon(5+), Scout, Stealthy, Tactician(2), Shadows in the Night",
+    "orders": "",
+    "vp": 3,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Cosmic Fire",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     },
+     {
+      "name": "Razor Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Butcher Fleshripper (Twin Void Blasters + Brutal Blades)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "50mm"
+    },
+    "keywords": "Recon(6+), Tactician(1), Tough, Blood Feast",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Twin Void Blasters",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Augmented, Explosive, Frag(3)"
+     },
+     {
+      "name": "Brutal Blades",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Void Touched Mutant (Mutated Limbs)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged, Rampage, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Mutated Limbs",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Void Touched Mutant (Cosmic Fire + Mutated Limbs)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged, Rampage, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Cosmic Fire",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     },
+     {
+      "name": "Mutated Limbs",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Scarecrow (Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1)",
+    "orders": "",
+    "vp": 0,
+    "pts": 7,
+    "weapons": [
+     {
+      "name": "Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Augmented"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Scarecrow (Dread Scythe)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1)",
+    "orders": "",
+    "vp": 0,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Dread Scythe",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Augmented, Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Spectre (Shadow Bolts)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 7,
+    "weapons": [
+     {
+      "name": "Shadow Bolts",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Spectre (Astral Beam)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Astral Beam",
+      "range": "R6",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Spectre (Shadow Barrage)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Shadow Barrage",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Suppression"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Spectre (Void Blaster)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Void Blaster",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Explosive, Frag(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Reaper (Wicked Talons)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Evade, Headstrong, Stealthy",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Wicked Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Companion"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Reaper (Tormentor Talons)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "-",
+     "HP": "1",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Evade, Headstrong, Stealthy",
+    "orders": "",
+    "vp": 1,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Tormentor Talons",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Companion, Frenzy(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Butcher (Dread Blades)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Tough",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Dread Blades",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1), Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Butcher (Dread Hammer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Tough",
+    "orders": "",
+    "vp": 2,
+    "pts": 23,
+    "weapons": [
+     {
+      "name": "Dread Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Smash(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ravager (Void Blaster + Dread Blades)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Tough",
+    "orders": "",
+    "vp": 2,
+    "pts": 21,
+    "weapons": [
+     {
+      "name": "Void Blaster",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Explosive, Frag(3)"
+     },
+     {
+      "name": "Dread Blades",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ravager (Void Cannon + Dread Blades)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Void Cannon",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(4), Indirect"
+     },
+     {
+      "name": "Dread Blades",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Needle-Fangs (Razor Talons)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Beast, Cloaking Device",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Razor Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Shadow Hound (Razor Talons)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Beast, Stealthy",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Razor Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Companion, Toxic(1)"
+     }
+    ]
+   },
+   {
+    "name": "Luctus Void Ray (Caustic Burst + Stinger Tail)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Elusive(1), Evade, Flight",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Caustic Burst",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3), Toxic(1)"
+     },
+     {
+      "name": "Stinger Tail",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Dismantle"
+     }
+    ]
+   },
+   {
+    "name": "Fiends (Wicked Talons + Ravvenous Maw)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Solid, Stealthy",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Wicked Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Companion, Frenzy(1)"
+     },
+     {
+      "name": "Ravvenous Maw",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Companion, Toxic(1)"
+     }
+    ]
+   },
+   {
+    "name": "Mind Screech (Psychic Maelstrom + Astral Lance)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Energy Shield(3), Hacker",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Psychic Maelstrom",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Suppression"
+     },
+     {
+      "name": "Astral Lance",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "Psychic"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Mind Screech (Psychic Maelstrom + Life Syphon + Exhausting Tentacles)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Energy Shield(3), Hacker",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Psychic Maelstrom",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Suppression"
+     },
+     {
+      "name": "Life Syphon",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Life Drain, Psychic"
+     },
+     {
+      "name": "Exhausting Tentacles",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Life Drain"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Dread Ravager (Null Cannon)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Elusive(1), Solid, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Null Cannon",
+      "range": "R6",
+      "ap": "AP3",
+      "keywords": "Dismantle, Heavy"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Dread Ravager (Heavy Void Cannon)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Elusive(1), Solid, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Heavy Void Cannon",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(4), Indirect, Toxic(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Cavern Dweller (Razor Claws)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Elusive(1), Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 35,
+    "weapons": [
+     {
+      "name": "Razor Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Dismantle, Knockback, Smash(1)"
+     }
+    ]
+   }
   ]
  }
 }
