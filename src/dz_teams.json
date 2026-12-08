@@ -16051,6 +16051,1942 @@
      }
     ]
    }
+  ],
+  "matsudan": [
+   {
+    "name": "Pyraxis of the Burning Tide (Noh Pistol + Smoke Grenade)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Communications Relay, Energy Shield(3), Headstrong, Honourable, Tactician(2)",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Noh Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Smoke Grenade",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Grenade, One-Use, Smoke"
+     }
+    ]
+   },
+   {
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Ota Sora (Ion Cannon + Body Slam)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tactician(1), Tenacious",
+    "orders": "",
+    "vp": 3,
+    "pts": 31,
+    "weapons": [
+     {
+      "name": "Ion Cannon",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "Firing Platform(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Marionette Prime (Noh Rifle + Katana)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable, Recon(6+), Tactician(1), Synchronised",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Augmented"
+     },
+     {
+      "name": "Katana",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Augmented"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Toshiyori (Ion Pistol + Body Slam)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious, Honourable Sacrifice",
+    "orders": "",
+    "vp": 2,
+    "pts": 25,
+    "weapons": [
+     {
+      "name": "Ion Pistol",
+      "range": "R4",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Toshiyori (Ion Rifle + Body Slam)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Recon(4+), Resilient(1), Solid, Tactician(1), Tenacious, Honourable Sacrifice",
+    "orders": "",
+    "vp": 2,
+    "pts": 29,
+    "weapons": [
+     {
+      "name": "Ion Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Ronin (Energy Bow + Light Blade + Body Slam)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/2",
+     "RA": "5+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Recon(5+), Scout, Solid, Tactician(1), The Ways of the Wanderer",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Energy Bow",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Light Blade",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Gyoji (Gunbai + Body Slam)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Combat Team Training, Defender Shield, Honourable, Life Support, Recon(5+), Solid, Tactician(2), Tenacious, Honour Above All",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Gunbai",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(2)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Isha Medical Drone (Ion Discharge + Electro Shock)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Construct, Engineer, Hacker, Medic",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Ion Discharge",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Electro Shock",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Stun"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsuyamori Bloodhound (Teeth and Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Evade, Rampage, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Teeth and Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Duellist (Noh Rifle + Wakizashi)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable, Under Control",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Augmented"
+     },
+     {
+      "name": "Wakizashi",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Augmented"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Duellist (Noh Rifle + Katana)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable, Under Control",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Augmented"
+     },
+     {
+      "name": "Katana",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Augmented"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Marionette (Noh Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Noh Rifle",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Augmented"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Marionette (Phlogistor)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Phlogistor",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Augmented, It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Marionette (Grenade Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable",
+    "orders": "",
+    "vp": 2,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Augmented, Frag(3), Indirect"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Marionette (Sniper Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Honourable",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Augmented, Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Support Drone (Twin Noh Rifles)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Twin Noh Rifles",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Weight of Fire(2)"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Support Drone (Cloaking Device)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 0,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Cloaking Device",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Cloaking Device"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Support Drone (Comms Array)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Comms Array",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Communications Relay, Hacker, Non-Lethal, Psychic, Suppression, Tactician(1)"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan (Ion Rifle + Body Slam)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Ion Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan (Shock Maul + Body Slam)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Shock Maul",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Hacker, Smash(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan (Ion Barrage + Body Slam)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Ion Barrage",
+      "range": "R8",
+      "ap": "AP1",
+      "keywords": "Suppression"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan (One-Hander and Tedate + Body Slam)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "One-Hander and Tedate",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Defender Shield, Under Control"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan (Ion Cannon + Body Slam)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Ion Cannon",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "Firing Platform(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Weapons Drone (Shield Generator)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Shield Generator",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Shield Generator(4)"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Weapons Drone (Fission Beamer)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Fission Beamer",
+      "range": "R10",
+      "ap": "AP3",
+      "keywords": "Dismantle"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Weapons Drone (Pulse Bombard)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 3,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Pulse Bombard",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Frag(4), Indirect"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Weapons Drone (Plasma Vortex)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "6+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 3,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Plasma Vortex",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Explosive, Frag(5)"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Gravbike (Twin Ion Rifles + Ram)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Flight, Honourable, Resilient(1), Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 21,
+    "weapons": [
+     {
+      "name": "Twin Ion Rifles",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     },
+     {
+      "name": "Ram",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback, Smash(1)"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Gravbike (Ion Repeater + Ram)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Flight, Honourable, Resilient(1), Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Ion Repeater",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Weight of Fire(2)"
+     },
+     {
+      "name": "Ram",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback, Smash(1)"
+     }
+    ]
+   },
+   {
+    "name": "Haniwa Phantom (Twin Noh Rifles + Spirit Fists)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Evade, Headstrong, Honourable",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Twin Noh Rifles",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Augmented, Weight of Fire(1)"
+     },
+     {
+      "name": "Spirit Fists",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Augmented, Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Inashi (Dual Light Blades + Body Slam)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Dual Light Blades",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Inashi (Light Blade and Tedate + Body Slam)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Honourable, Solid, Tenacious",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Light Blade and Tedate",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Defender Shield, Under Control"
+     },
+     {
+      "name": "Body Slam",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Matsudan Assault Gravbike (Ion Lance)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike, Energy Shield(2), Flight, Honourable, Resilient(1), Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 29,
+    "weapons": [
+     {
+      "name": "Ion Lance",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Kaijudan (Atomic Breath + Stomp)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "2",
+     "HP": "5",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Construct, Rampage, Walker",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Atomic Breath",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Augmented, It Burns!(3), Toxic(1)"
+     },
+     {
+      "name": "Stomp",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Smash(2)"
+     }
+    ]
+   },
+   {
+    "name": "Ōsanshōuo Predator (Razor Talons + Tail Sweep)",
+    "type": "Support",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Rampage, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Razor Talons",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Tail Sweep",
+      "range": "R1",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   },
+   {
+    "name": "Daidarabotchi Mech (Chain Linked Kusarigama + Heavy Fission Beamer + Kusarigama)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Construct, Fire Control, Honourable, Smokescreen, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Chain Linked Kusarigama",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Heavy Fission Beamer",
+      "range": "R10",
+      "ap": "AP5",
+      "keywords": "-"
+     },
+     {
+      "name": "Kusarigama",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Tenacious"
+     }
+    ]
+   },
+   {
+    "name": "Daidarabotchi Mech (Shield Launcher + Grenade Launcher + Ion Barrage + Shirudo Shield)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Construct, Fire Control, Honourable, Smokescreen, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 42,
+    "weapons": [
+     {
+      "name": "Shield Launcher",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Grenade, Shield Generator(1)"
+     },
+     {
+      "name": "Grenade Launcher",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Frag(3), Grenade"
+     },
+     {
+      "name": "Ion Barrage",
+      "range": "R8",
+      "ap": "AP1",
+      "keywords": "Augmented, Suppression"
+     },
+     {
+      "name": "Shirudo Shield",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Defender Shield, Knockback"
+     }
+    ]
+   }
   ]
  }
 }
