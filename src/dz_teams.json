@@ -9826,6 +9826,3633 @@
      }
     ]
    }
+  ],
+  "gcps": [
+   {
+    "name": "Major Loren Chard (Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Combat Team Training, Comm-link, Resilient(1), Tactician(2)",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Therese Washington (Accutek Id-kfb Peacemaker + Energy Gauntlet + Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Fire Control, Jump Pack, Tactician(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Accutek Id-kfb Peacemaker",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Lt Commander Roca (Sniper Rifle)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Jump Pack, Scout, Tactician(2)",
+    "orders": "",
+    "vp": 3,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Sniper Rifle",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine Sergeant (Energy Gauntlet + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(6+), Resilient(1), Tactician(1), Drill Sergeant",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine Sergeant (Laser Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(6+), Resilient(1), Tactician(1), Drill Sergeant",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine Lieutenant (Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Comm-link, Recon(5+), Resilient(1), Tactician(1), Stand Together",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger Lieutenant (Energy Gauntlet + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack, Recon(4+), Resilient(1), Tactician(1), Overwatch",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger Lieutenant (Accutek Id-kfb Peacemaker + Energy Gauntlet + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack, Recon(4+), Resilient(1), Tactician(1), Overwatch",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Accutek Id-kfb Peacemaker",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Riot Trooper Sergeant (Riot Shotgun + Riot Mace)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Defender Shield, Headstrong, Horde, Recon(5+), Resilient(1), Tactician(1), Close Ranks",
+    "orders": "",
+    "vp": 2,
+    "pts": 21,
+    "weapons": [
+     {
+      "name": "Riot Shotgun",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Riot Mace",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Major (Sword + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(5+), Tactician(2), Drone Strike",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Sword",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Major (Energy Gauntlet + Pistol)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(5+), Tactician(2), Drone Strike",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Recruit (Laser Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "6+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 0,
+    "pts": 6,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Close Quarters Marine (Pistol + Energy Gauntlet)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Close Quarters Marine (Pistol + Sword)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Sword",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Marine Monocycle (Laser Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/5",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ]
+   },
+   {
+    "name": "Close Quarters Veteran (Pistol + Energy Gauntlet)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Energy Gauntlet",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Close Quarters Veteran (Pistol + Sword)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Sword",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Tac Drone (Command Tac Drone)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Command Tac Drone",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Communications Relay, Hacker, Tactician(1)"
+     }
+    ]
+   },
+   {
+    "name": "Tac Drone (Heavy Laser Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Heavy Laser Rifle",
+      "range": "R6",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Tac Drone (Auto Cannon)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Auto Cannon",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Tac Drone (Missile Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Construct",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Missile Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Explosive, Frag(3)"
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Laser Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Laser Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Flamethrower)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Flamethrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Pistol, Troop)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 0,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Medic"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Pistol, Specialist)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Engineer, Hacker"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Thermal Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Thermal Rifle",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Grenade Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 2,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(3), Indirect"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Marine (Accutek Lw-awp)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 2,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Accutek Lw-awp",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Veteran (Flamethrower)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Flamethrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Veteran (Laser Carbine)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Laser Carbine",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Veteran (Thermal Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Thermal Rifle",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Veteran (Grenade Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(3), Indirect"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Corporation Veteran (Accutek Lw-awp)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Resilient(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Accutek Lw-awp",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger (Laser Carbine)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Laser Carbine",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger (Flamethrower)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Flamethrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger (Laser Carbine + Thermal Mines)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Laser Carbine",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Thermal Mines",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger (Thermal Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Thermal Rifle",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ranger (Accutek Lw-awp)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Accutek Lw-awp",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Medi-bot (Electric Shock)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Construct, Defender Shield, Medic",
+    "orders": "",
+    "vp": 0,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Electric Shock",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Stun"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Riot Trooper (Riot Shotgun + Riot Mace)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Defender Shield, Horde",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Riot Shotgun",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Riot Mace",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Ogre Terminator (Mini-gun + Shank Bayonet)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "5",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 3,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Mini-gun",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(2)"
+     },
+     {
+      "name": "Shank Bayonet",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Heavy Weapons Team (Auto Cannon)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Auto Cannon",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Heavy, Suppression, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Heavy Weapons Team (Laser Cannon)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Laser Cannon",
+      "range": "R8",
+      "ap": "AP3",
+      "keywords": "Firing Platform(1), Heavy"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Heavy Weapons Team (Missile Launcher)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Missile Launcher",
+      "range": "R8",
+      "ap": "AP1",
+      "keywords": "Explosive, Frag(3), Heavy"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Heavy Weapons Team (Mortar)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 3,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Mortar",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Frag(4), Indirect"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Adrenaline Shot",
+      "p": 5,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Comm-link",
+      "p": 4,
+      "k": "Comm-link"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     },
+     {
+      "n": "Trip Mine (One-Use) (Grenade, Trap(Frag (3)), One-Use)",
+      "p": 4,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Strider (Heavy Burst Laser)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Heavy Burst Laser",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(2)"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Polaris Cannon)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Polaris Cannon",
+      "range": "R10",
+      "ap": "AP4",
+      "keywords": "Firing Platform(1)"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Chainsaw + Assault Flamer)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 39,
+    "weapons": [
+     {
+      "name": "Chainsaw",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Assault Flamer",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Strider (Grav-ram Spear + Grav-ram Spear + Agressor Shield)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 5,
+    "pts": 46,
+    "weapons": [
+     {
+      "name": "Grav-ram Spear",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Smash(1)"
+     },
+     {
+      "name": "Grav-ram Spear",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "Explosive, Frag(3)"
+     },
+     {
+      "name": "Agressor Shield",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Defender Shield"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   }
   ]
  }
 }
