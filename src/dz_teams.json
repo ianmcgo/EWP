@@ -20117,6 +20117,1217 @@
      }
     ]
    }
+  ],
+  "nameless": [
+   {
+    "name": "Oberon (Needler + Toxic Shards)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Elusive(1), Energy Shield(2), Scout, Stealthy",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Needler",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Toxic(1), Weight of Fire(1)"
+     },
+     {
+      "name": "Toxic Shards",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Toxic(2)"
+     }
+    ]
+   },
+   {
+    "name": "The Terror (Ravenous Maw)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Evade, Resilient(1), Scout, Stealthy",
+    "orders": "",
+    "vp": 3,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Ravenous Maw",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "The Fear (Shoulder-mounted Phaser + Enhanced Tentacles)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(3), Engineer, Hacker, Tactician(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Shoulder-mounted Phaser",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Dismantle, Weight of Fire(1)"
+     },
+     {
+      "name": "Enhanced Tentacles",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Dismantle, Frenzy(2)"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Calamiton 'Blight' (Corrosive Blast + Corrosive Maw)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Recon(3+), Resilient(1), Tactician(1), Caustic Spittle",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Corrosive Blast",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "Dismantle, It Burns!(3)"
+     },
+     {
+      "name": "Corrosive Maw",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Toxic(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Feromite 'Knight, Clawfist' Prime (Massive Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Defender Shield, Drop Suit, Recon(4+), Tactician(1), Tenacious, Hunker Down",
+    "orders": "",
+    "vp": 2,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Massive Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Gooyangii 'Rifleman' Sharpshooter (Crystal Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "3+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "34mm"
+    },
+    "keywords": "Energy Shield(3), Recon(5+), Tactician(2), Shield Surge",
+    "orders": "",
+    "vp": 3,
+    "pts": 33,
+    "weapons": [
+     {
+      "name": "Crystal Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Orthoc 'Spawn' (Ripping Tentacles + Lashing Tentacles)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Horde, Recon(6+), Resilient(1), Tactician(1), Tenacious, From the Depths",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Ripping Tentacles",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1), Smash(1)"
+     },
+     {
+      "name": "Lashing Tentacles",
+      "range": "R1",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Psychotroid 'Screamer' (Brain Freeze + Mind Control + Hyperkinesis)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Recon(5+), Resilient(2), Tactician(2), Force Push",
+    "orders": "",
+    "vp": 3,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Brain Freeze",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Stun"
+     },
+     {
+      "name": "Mind Control",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Suppression"
+     },
+     {
+      "name": "Hyperkinesis",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Invigorate, Psychic"
+     }
+    ]
+   },
+   {
+    "name": "Cuttlepod 'Scuttler' (Pincers)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Agile, Beast, Evade, Horde",
+    "orders": "",
+    "vp": 1,
+    "pts": 7,
+    "weapons": [
+     {
+      "name": "Pincers",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Corminite 'Inker' (Teeth)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "6+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Horde, Ink Sac",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Teeth",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Toxic(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Undulan 'Gunslinger' (Crystal Blasters)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Crystal Blasters",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Undulan 'Gunslinger' (Twin Crystal Pistols)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Twin Crystal Pistols",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Prey, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Undulan 'Gunslinger' (Toxic Spray)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Toxic Spray",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3), Toxic(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Stymitopod 'Assassin, Creeper' (Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1), Jump Pack, Stealthy",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Stymitopod 'Assassin, Creeper' (Needler + Toxic Shards)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1), Jump Pack, Stealthy",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Needler",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Toxic(1), Weight of Fire(1)"
+     },
+     {
+      "name": "Toxic Shards",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Toxic(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Gooyangii 'Rifleman' (Crystal Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Crystal Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Gooyangii 'Rifleman' (Light Crystal Cannon)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Energy Shield(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 23,
+    "weapons": [
+     {
+      "name": "Light Crystal Cannon",
+      "range": "R6",
+      "ap": "AP2",
+      "keywords": "Prey"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Culictocite 'Needle Drone' (Psychic Burst + Psychic Drain)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Flight, Hacker, Medic",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Psychic Burst",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Blast, Explosive, Psychic"
+     },
+     {
+      "name": "Psychic Drain",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Life Drain, Psychic"
+     }
+    ],
+    "opts": [
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Energy Shield (2)",
+      "p": 4,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Energy Shield (3)",
+      "p": 8,
+      "k": "Energy Shield"
+     },
+     {
+      "n": "Stimulants",
+      "p": 3,
+      "k": ""
+     }
+    ]
+   },
+   {
+    "name": "Exocite 'Squid' (Crystal Blasters)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/4",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Evade, Flight",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Crystal Blasters",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(2)"
+     }
+    ]
+   },
+   {
+    "name": "Caratid 'Shrimp' (Razor Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Razor Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(2)"
+     }
+    ]
+   },
+   {
+    "name": "Feromite 'Knight, Clawfist' (Massive Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Defender Shield, Drop Suit, Rampage, Tenacious",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Massive Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Magnumite 'Ogre' (Massive Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Defender Shield, Resilient(1), Tenacious",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Massive Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Bathomite 'Firestorm' (Massive Claws)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "2",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Solid, Tenacious",
+    "orders": "",
+    "vp": 3,
+    "pts": 29,
+    "weapons": [
+     {
+      "name": "Massive Claws",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Psionic Disruptor",
+      "p": 3,
+      "r": "R4",
+      "ap": "-",
+      "k": "Psychic, Suppression"
+     },
+     {
+      "n": "Crystal Launcher",
+      "p": 7,
+      "r": "R5",
+      "ap": "-",
+      "k": "Frag(4), Indirect, Prey"
+     },
+     {
+      "n": "Crystal Cannon",
+      "p": 11,
+      "r": "R8",
+      "ap": "AP4",
+      "k": "Firing Platform(1), Prey"
+     }
+    ]
+   },
+   {
+    "name": "Phrakatid 'Crabbie' (Massive Razor Claws)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Walker",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Massive Razor Claws",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "Frenzy(1), Smash(1)"
+     }
+    ]
+   },
+   {
+    "name": "Toxomite 'Blaster' (Crystal Cannons)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Crystal Cannons",
+      "range": "R8",
+      "ap": "AP4",
+      "keywords": "Firing Platform(1), Prey, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Dranthropatid 'Goliath' (Crushing Maw + Lashing Tentacles)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "8",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Solid, Tenacious, Tough",
+    "orders": "",
+    "vp": 4,
+    "pts": 42,
+    "weapons": [
+     {
+      "name": "Crushing Maw",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Smash(1)"
+     },
+     {
+      "name": "Lashing Tentacles",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ]
+   }
   ]
  }
 }
