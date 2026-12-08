@@ -36,7 +36,7 @@ n_dz = 0
 for fid, units in dz_teams.get('catalogue', {}).items():
     for u in units:
         url = dz_imgs.get(fid, {}).get(u['name'].split(' (')[0])
-        if url and url.startswith(('https://www.manticgames.com/', 'https://vault.manticgames.com/', 'https://assets.myminifactory.com/')):
+        if url and url.startswith('https://'):
             u['img'] = url
             n_dz += 1
 print('deadzone images attached:', n_dz)
