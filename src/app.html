@@ -743,7 +743,7 @@ function dzUnitHtml(u, removeIdx, variants) {
   const stats = `<div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k])}</span></div>`).join("")}</div>`;
   const wp = dzWeapons(u).map(w => `<tr><td>${esc(w.name)}</td><td>${esc(w.range)}</td><td>${esc(w.ap)}</td><td>${w.keywords ? dzKwChips(w.keywords) : "-"}</td></tr>`).join("");
   const rm = removeIdx === undefined ? "" : `<button class="dz-btn small" data-rmunit="${removeIdx}">Remove</button>`;
-  return `<article class="dz-unit"><header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${dzUnitCost(u) ? `<span class="dz-pts">[+${dzUnitCost(u)}]</span>` : ""}${rm}</header>${loadSel}${typeRow}${stats}${kw}${dzEquipHtml(u, removeIdx)}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
+  return `<article class="dz-unit">${u.img ? `<div class="uimg"><img src="${esc(u.img)}" alt="${esc(u.name)} miniatures" loading="lazy" onerror="this.parentNode.remove()"></div>` : ""}<header><h4>${esc(u.name)}</h4><span class="dz-vp">${u.vp}VP</span>${dzUnitCost(u) ? `<span class="dz-pts">[+${dzUnitCost(u)}]</span>` : ""}${rm}</header>${loadSel}${typeRow}${stats}${kw}${dzEquipHtml(u, removeIdx)}${ord}<table class="dz-wp"><thead><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${wp}</tbody></table></article>`;
 }
 
 function dzTeamCards(idx) {

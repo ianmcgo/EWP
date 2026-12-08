@@ -1,0 +1,82 @@
+{
+  "_note": "Deadzone unit pictures. Source: Mantic store faction pages (manticgames.com/deadzone/<faction>/), matched by image filename. Only clear one-to-one matches are listed; units not listed show no picture.",
+  "enforcers": {
+    "Assault Enforcer": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE302-Assault-Enforcers-with-Phase-Claws-500x500.webp",
+    "Assault Peacekeeper": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE303-Enforcer-Peacekeepers-with-Phaseclaws-500x500.webp",
+    "Enforcer Drone": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE304-Enforcer-Drones-500x500.webp",
+    "Enforcer Jet Bike": "https://www.manticgames.com/wp-content/uploads/2019/05/Jetbikes-500x500.jpeg",
+    "Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-500x500.jpeg",
+    "Pathfinder": "https://www.manticgames.com/wp-content/uploads/2019/05/Pathfinders-500x500.jpeg",
+    "Mk IV Novashock Peacekeeper": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE305-Novashock-Peacekeepers-500x500.webp",
+    "Enforcer Captain": "https://www.manticgames.com/wp-content/uploads/2019/05/Enforcer-Captain-in-Peacekeeper-Armour-500x500.jpeg",
+    "Peacekeeper Captain": "https://www.manticgames.com/wp-content/uploads/2022/03/WP-Enforcer-Peacekeeper-Captain-with-claws-isolated-CLIPPED-500x500.jpg",
+    "Sergeant Howlett": "https://www.manticgames.com/wp-content/uploads/2019/05/Sergeant-Howlett-500x500.jpeg",
+    "Damantor Sniper Platform": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE402-Enforcer-Damantor-Sniper-Platform-500x500.webp"
+  },
+  "gcps": {
+    "Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-500x500.jpeg",
+    "Therese Washington": "https://www.manticgames.com/wp-content/uploads/2021/09/WP-GCPS-Therese-Washington-front-isolated-CLIPPED-500x500.png",
+    "Tac Drone": "https://www.manticgames.com/wp-content/uploads/2022/05/TAC-Drones-500x500.jpg",
+    "Riot Trooper": "https://www.manticgames.com/wp-content/uploads/2022/05/GCPS-Riot-Troopers-500x501.jpg",
+    "Marine Monocycle": "https://www.manticgames.com/wp-content/uploads/2022/05/GCPS-Mono-Cycles-500x500.jpg",
+    "Ranger": "https://www.manticgames.com/wp-content/uploads/2019/04/wp-gcps-ranger-sniper-squad-e1533829930692-500x256.jpg"
+  },
+  "marauders": {
+    "Boomer": "https://www.manticgames.com/wp-content/uploads/2019/05/Boomer-500x500.jpeg",
+    "Marauder Warlord": "https://www.manticgames.com/wp-content/uploads/2022/05/Marauder-Mercenary-Warlord-Front-500x500.jpg",
+    "Ripper Warlord": "https://www.manticgames.com/wp-content/uploads/2022/03/WP-Marauder-Ripper-Warlord-isolated-CLIPPED-500x500.jpg",
+    "Commando Captain": "https://www.manticgames.com/wp-content/uploads/2023/10/WP-Marauder-Commando-Captain-2022-isolated-CLIPPED-500x500.webp",
+    "Mawbeast": "https://www.manticgames.com/wp-content/uploads/2023/10/mawbeasts-500x500.webp",
+    "Goblin Weapon Team": "https://www.manticgames.com/wp-content/uploads/2022/03/FF-marauder-goblin-weapons-teams-500x500.jpg"
+  },
+  "matsudan": {
+    "Toshiyori": "https://www.manticgames.com/wp-content/uploads/2021/09/DZ-Matsudan-Toshiyori-isolated-500x500.png",
+    "Matsudan Inashi": "https://www.manticgames.com/wp-content/uploads/2020/07/DZ-Matsudan-Inashi-isolated_WEB-1-500x500.png",
+    "Gyoji": "https://www.manticgames.com/wp-content/uploads/2024/07/Matsudan-Gyoji-front-isolated_CLIPPED-500x661.webp",
+    "Ronin": "https://www.manticgames.com/wp-content/uploads/2024/07/Matsudan-Ronin-isolated_CLIPPED-500x476.webp",
+    "Ota Sora": "https://www.manticgames.com/wp-content/uploads/2023/01/DZ-Matsudan-hero-Ota-Sora-2022-isolated_WEB-500x500.png"
+  },
+  "asterians": {
+    "Ota Sora": "https://www.manticgames.com/wp-content/uploads/2023/01/DZ-Matsudan-hero-Ota-Sora-2022-isolated_WEB-500x500.png",
+    "Matsudan Inashi": "https://www.manticgames.com/wp-content/uploads/2020/07/DZ-Matsudan-Inashi-isolated_WEB-1-500x500.png",
+    "Matsudan Toshiyori": "https://www.manticgames.com/wp-content/uploads/2021/09/DZ-Matsudan-Toshiyori-isolated-500x500.png"
+  },
+  "mazon-labs": {
+    "Tac Drone": "https://www.manticgames.com/wp-content/uploads/2022/05/TAC-Drones-500x500.jpg",
+    "Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-500x500.jpeg",
+    "Aberration Specimen": "https://www.manticgames.com/wp-content/uploads/2019/05/Aberration-500x500.jpeg"
+  },
+  "nameless": {
+    "Oberon": "https://www.manticgames.com/wp-content/uploads/2019/05/Project-Oberon-500x500.jpeg",
+    "Bathomite 'Firestorm'": "https://www.manticgames.com/wp-content/uploads/2019/05/Nameless-Bathomite-500x500.jpeg"
+  },
+  "nightstalkers": {
+    "Banshee": "https://www.manticgames.com/wp-content/uploads/2019/04/banshee-1-500x500.jpeg",
+    "Butcher Fleshripper": "https://www.manticgames.com/wp-content/uploads/2023/09/MGKWV203-Butcher-Fleshripper_WEB-500x577.png",
+    "Reaper": "https://www.manticgames.com/wp-content/uploads/2024/08/reapers10-500x500.webp",
+    "Dread Ravager": "https://www.manticgames.com/wp-content/uploads/2024/05/dreadravager-cannon-500x500.webp",
+    "Cavern Dweller": "https://www.manticgames.com/wp-content/uploads/2021/04/Cavern-Dweller-isolated_WEB-500x500.png",
+    "Luctus Void Ray": "https://www.manticgames.com/wp-content/uploads/2024/05/NS-Luctus-trio-500x500.webp",
+    "Void Touched Mutant": "https://www.manticgames.com/wp-content/uploads/2024/08/voidtouched10-500x500.webp",
+    "Needle-Fangs": "https://www.manticgames.com/wp-content/uploads/2019/04/KoW_Nightstalker-Needlefangs-colour-shot_WEB-500x500.jpg",
+    "Fiends": "https://www.manticgames.com/wp-content/uploads/2019/04/KoW_Nightstalker-Fiends-colour-shot_WEB-500x500.jpg"
+  },
+  "rebs": {
+    "Rebel Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-with-Burst-Laser-500x500.jpeg",
+    "Tigrax Outrider": "https://www.manticgames.com/wp-content/uploads/2021/10/OverDrive-Tigrax-isolated-500x500.jpg"
+  },
+  "veer-myn": {
+    "Brood Mother": "https://www.manticgames.com/wp-content/uploads/2019/05/Brood-Mother-500x500.jpeg",
+    "Brood Guard": "https://www.manticgames.com/wp-content/uploads/2022/05/Veer-myn-brood-guard-500x500.jpg",
+    "Pack Leader": "https://www.manticgames.com/wp-content/uploads/2021/09/Veermyn-Pack-Leader-Right-500x500.webp",
+    "Tunnel Runner": "https://www.manticgames.com/wp-content/uploads/2019/05/Tunnel-Runner-Formation-500x500.jpeg",
+    "Rumbler Weapons Platform": "https://www.manticgames.com/wp-content/uploads/2019/05/Veermyn-Rumbler-500x500.jpeg",
+    "Night Terror With Spitter": "https://www.manticgames.com/wp-content/uploads/2019/04/dz-Night-Terror-with-chemthrower-e1464106423540-500x251.jpg",
+    "Progenitor": "https://www.manticgames.com/wp-content/uploads/2019/04/WP-veer-myn-progenitors-e1470223506886-500x399.jpg",
+    "Rat Swarm": "https://www.manticgames.com/wp-content/uploads/2022/05/Veer-myn-rat-swarms-x2-500x500.jpg"
+  },
+  "the-plague": {
+    "Murderbirds": "https://www.manticgames.com/wp-content/uploads/2022/08/murderbirds-isolated-500x500.webp",
+    "Aberration": "https://www.manticgames.com/wp-content/uploads/2019/05/Aberration-500x500.jpeg"
+  }
+}

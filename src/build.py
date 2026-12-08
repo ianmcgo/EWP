@@ -31,6 +31,15 @@ for ch in dz_rules['c']:
             del sec['img']
 html = html.replace('__DZRULES__', json.dumps(dz_rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 dz_teams = json.load(open(os.path.join(base_dir, 'dz_teams.json'), encoding='utf-8'))
+dz_imgs = json.load(open(os.path.join(base_dir, 'dz_images.json'), encoding='utf-8'))
+n_dz = 0
+for fid, units in dz_teams.get('catalogue', {}).items():
+    for u in units:
+        url = dz_imgs.get(fid, {}).get(u['name'].split(' (')[0])
+        if url and url.startswith(('https://www.manticgames.com/', 'https://vault.manticgames.com/', 'https://assets.myminifactory.com/')):
+            u['img'] = url
+            n_dz += 1
+print('deadzone images attached:', n_dz)
 html = html.replace('__DZTEAMS__', json.dumps(dz_teams, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 out = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
 open(out, 'w').write(html)
