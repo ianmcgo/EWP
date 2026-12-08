@@ -27033,6 +27033,2336 @@
      }
     ]
    }
+  ],
+  "veer-myn": [
+   {
+    "name": "The Piper - Rat Swarm (Teeth And Claws)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Beast",
+    "orders": "",
+    "vp": 1,
+    "pts": 0,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Hacker Halftail (Ray Pistol + Det Bombs + Det Packs)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "3+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Engineer, Hacker, Scout, Stealthy, Tactician(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Ray Pistol",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Det Bombs",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Dismantle, Explosive, Frag(2)"
+     },
+     {
+      "name": "Det Packs",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Dismantle"
+     }
+    ]
+   },
+   {
+    "name": "Thorn (Heavy Ray Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged, Medic, Tactician(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Heavy Ray Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "The Piper (Shock Baton)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Agile, Tough, Swarm Lord",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Shock Baton",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Knockback, Under Control"
+     }
+    ]
+   },
+   {
+    "name": "Tangle (Hysteria + Visions Of Death + Visions Of Glory)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/1",
+     "RA": "4+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Communications Relay, Tactician(2), Vehicle",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Hysteria",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Suppression"
+     },
+     {
+      "name": "Visions Of Death",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Psychic, Stun"
+     },
+     {
+      "name": "Visions Of Glory",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Invigorate, Psychic"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Master Creeper (Ray Pistol + Det Bombs + Det Packs)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(3+), Scout, Stealthy, Tactician(1), Bomb Expert",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Ray Pistol",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Det Bombs",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Dismantle, Explosive, Frag(2)"
+     },
+     {
+      "name": "Det Packs",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Dismantle"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Progenitor (Smoke Grenade Launcher)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Recon(4+), Tactician(1), Surge",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Smoke Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Indirect, Smoke"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Progenitor (Toxic Grenade Launcher)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Recon(4+), Tactician(1), Surge",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Toxic Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Indirect, Toxic Smoke(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Progenitor (Spitter Rifle)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Recon(4+), Tactician(1), Surge",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Spitter Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Sniper Scope"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Progenitor (Chemical Grenade Launcher)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker, Recon(4+), Tactician(1), Surge",
+    "orders": "",
+    "vp": 3,
+    "pts": 29,
+    "weapons": [
+     {
+      "name": "Chemical Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(3), Indirect, Toxic"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Brood Mother (Chem Staff + Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Recon(5+), Tactician(2), Tough, Inspiring Presence",
+    "orders": "",
+    "vp": 3,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Chem Staff",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "It Burns!(3)"
+     },
+     {
+      "name": "Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Pack Leader (Razor Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Recon(5+), Tactician(1), Feral Rush",
+    "orders": "",
+    "vp": 2,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Razor Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Thrall (Teeth And Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "6+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 0,
+    "pts": 6,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Crawler (Ray Gun)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Ray Gun",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stalker (Ray Pistol)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Ray Pistol",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Creeper (Ray Pistol + Det Bombs + Det Packs)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Engineer, Hacker, Scout, Stealthy",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Ray Pistol",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Det Bombs",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Dismantle, Explosive, Frag(2)"
+     },
+     {
+      "name": "Det Packs",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Dismantle"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Volt Runner (Ray Gun)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Ray Gun",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Volt Stalker (Ray Pistol)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Ray Pistol",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Rat Swarm (Teeth And Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "6+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Beast",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Nightmare (Heavy Chem Thrower)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Frenzy(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 19,
+    "weapons": [
+     {
+      "name": "Heavy Chem Thrower",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Nightmare (Twin Combat Drills)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Frenzy(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Twin Combat Drills",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Nightmare (Chem Thrower + Combat Drill)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Frenzy(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 21,
+    "weapons": [
+     {
+      "name": "Chem Thrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     },
+     {
+      "name": "Combat Drill",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Nightmare (Heavy Combat Drill)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Frenzy(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Heavy Combat Drill",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Malignus (Chem Thrower)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Chem Thrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Malignus (Ray Gun)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Ray Gun",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Malignus (Heavy Ray Gun)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Heavy Ray Gun",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Malignus (Chem Spitter)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Chem Spitter",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Prey"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Malignus Clawshot (Long Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Defender Shield",
+    "orders": "",
+    "vp": 2,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Long Rifle",
+      "range": "R8",
+      "ap": "AP1",
+      "keywords": "Heavy, Holo-Sight"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Malignus Clawshot (Heavy Rifle)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "6+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Defender Shield",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Heavy Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Firing Platform(1), Heavy"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Trapper (Mine Launcher + Ray Pistol)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged, Hacker",
+    "orders": "",
+    "vp": 2,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Mine Launcher",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Trap(Frag (3))"
+     },
+     {
+      "name": "Ray Pistol",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Fuser (Thermal Blaster)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Thermal Blaster",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Explosive, Frag(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Shocker (Razor Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Charged",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Razor Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Brood Guard (Chem Thrower + Halberd)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "2",
+     "HP": "2",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 2,
+    "pts": 19,
+    "weapons": [
+     {
+      "name": "Chem Thrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     },
+     {
+      "name": "Halberd",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Stun Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Stun"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     },
+     {
+      "n": "Trip Mine",
+      "p": 4,
+      "k": "Grenade, Trap(Frag (3)), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Night Terror With Spitter (Heavy Chem Spitter)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Rampage, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Heavy Chem Spitter",
+      "range": "R5",
+      "ap": "AP3",
+      "keywords": "Prey"
+     }
+    ]
+   },
+   {
+    "name": "Night Terror With Scythes (Scythes)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Rampage, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Scythes",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Overcharger (Razor Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Charged, Construct, Rampage",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Razor Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Overcharger Shockgun Platform (Beta) (Razor Claws + Shockgun + Shockgun)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Charged, Walker",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Razor Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Shockgun",
+      "range": "R4",
+      "ap": "AP1",
+      "keywords": "Firing Platform(1), Rapid Fire"
+     },
+     {
+      "name": "Shockgun",
+      "range": "R4",
+      "ap": "AP1",
+      "keywords": "Augmented, Firing Platform(1), Heavy, Suppression"
+     }
+    ]
+   },
+   {
+    "name": "Rumbler Weapons Platform (Super Heavy Chem Thrower)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Resilient(1), Vehicle",
+    "orders": "",
+    "vp": 3,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Super Heavy Chem Thrower",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "It Burns!(3)"
+     }
+    ]
+   },
+   {
+    "name": "Rumbler Weapons Platform (Super Heavy Ray Gun)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "-",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "Resilient(1), Vehicle",
+    "orders": "",
+    "vp": 3,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Super Heavy Ray Gun",
+      "range": "R8",
+      "ap": "AP2",
+      "keywords": "Firing Platform(1), Suppression, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Tunnel Runner (Twin Chem Spitters + Scythes)",
+    "type": "Support",
+    "stats": {
+     "SP": "2/4",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "2",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Vehicle",
+    "orders": "",
+    "vp": 3,
+    "pts": 33,
+    "weapons": [
+     {
+      "name": "Twin Chem Spitters",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Prey, Rapid Fire, Weight of Fire(2)"
+     },
+     {
+      "name": "Scythes",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   }
   ]
  }
 }
