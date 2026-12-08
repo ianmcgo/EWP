@@ -11,7 +11,8 @@
     "Enforcer Captain": "https://www.manticgames.com/wp-content/uploads/2019/05/Enforcer-Captain-in-Peacekeeper-Armour-500x500.jpeg",
     "Peacekeeper Captain": "https://www.manticgames.com/wp-content/uploads/2022/03/WP-Enforcer-Peacekeeper-Captain-with-claws-isolated-CLIPPED-500x500.jpg",
     "Sergeant Howlett": "https://www.manticgames.com/wp-content/uploads/2019/05/Sergeant-Howlett-500x500.jpeg",
-    "Damantor Sniper Platform": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE402-Enforcer-Damantor-Sniper-Platform-500x500.webp"
+    "Damantor Sniper Platform": "https://www.manticgames.com/wp-content/uploads/2023/10/MGFFE402-Enforcer-Damantor-Sniper-Platform-500x500.webp",
+    "Peacekeeper": "https://www.manticgames.com/wp-content/uploads/2019/04/wp-enforcer-peacekeepers-e1533562566990-500x369.jpg"
   },
   "gcps": {
     "Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-500x500.jpeg",
@@ -19,7 +20,9 @@
     "Tac Drone": "https://www.manticgames.com/wp-content/uploads/2022/05/TAC-Drones-500x500.jpg",
     "Riot Trooper": "https://www.manticgames.com/wp-content/uploads/2022/05/GCPS-Riot-Troopers-500x501.jpg",
     "Marine Monocycle": "https://www.manticgames.com/wp-content/uploads/2022/05/GCPS-Mono-Cycles-500x500.jpg",
-    "Ranger": "https://www.manticgames.com/wp-content/uploads/2019/04/wp-gcps-ranger-sniper-squad-e1533829930692-500x256.jpg"
+    "Ranger": "https://www.manticgames.com/wp-content/uploads/2019/04/wp-gcps-ranger-sniper-squad-e1533829930692-500x256.jpg",
+    "Corporation Marine": "https://www.manticgames.com/wp-content/uploads/2019/05/GCPS-Troopers-500x500.jpeg",
+    "Heavy Weapons Team": "https://www.manticgames.com/wp-content/uploads/2019/05/GCPS-Anti-Infantry-Weapons-Teams-500x500.jpeg"
   },
   "marauders": {
     "Boomer": "https://www.manticgames.com/wp-content/uploads/2019/05/Boomer-500x500.jpeg",
@@ -27,28 +30,54 @@
     "Ripper Warlord": "https://www.manticgames.com/wp-content/uploads/2022/03/WP-Marauder-Ripper-Warlord-isolated-CLIPPED-500x500.jpg",
     "Commando Captain": "https://www.manticgames.com/wp-content/uploads/2023/10/WP-Marauder-Commando-Captain-2022-isolated-CLIPPED-500x500.webp",
     "Mawbeast": "https://www.manticgames.com/wp-content/uploads/2023/10/mawbeasts-500x500.webp",
-    "Goblin Weapon Team": "https://www.manticgames.com/wp-content/uploads/2022/03/FF-marauder-goblin-weapons-teams-500x500.jpg"
+    "Goblin Weapon Team": "https://www.manticgames.com/wp-content/uploads/2022/03/FF-marauder-goblin-weapons-teams-500x500.jpg",
+    "Commando": "https://assets.myminifactory.com/object-images/69dceed36bdfd5.17577062/images/720X720-FF-Marauder-Part-1-Store.png",
+    "Commando Skyscraper": "https://www.manticgames.com/wp-content/uploads/2022/03/FF-marauder-skyscrapers-500x500.jpg",
+    "Ripper Mauler": "https://www.manticgames.com/wp-content/uploads/2022/05/ff-ripper-rainmakers-maulers-landscape-500x493.webp",
+    "Ripper Rainmaker": "https://www.manticgames.com/wp-content/uploads/2022/05/ff-ripper-rainmakers-maulers-landscape-500x493.webp"
   },
   "matsudan": {
     "Toshiyori": "https://www.manticgames.com/wp-content/uploads/2021/09/DZ-Matsudan-Toshiyori-isolated-500x500.png",
     "Matsudan Inashi": "https://www.manticgames.com/wp-content/uploads/2020/07/DZ-Matsudan-Inashi-isolated_WEB-1-500x500.png",
     "Gyoji": "https://www.manticgames.com/wp-content/uploads/2024/07/Matsudan-Gyoji-front-isolated_CLIPPED-500x661.webp",
     "Ronin": "https://www.manticgames.com/wp-content/uploads/2024/07/Matsudan-Ronin-isolated_CLIPPED-500x476.webp",
-    "Ota Sora": "https://www.manticgames.com/wp-content/uploads/2023/01/DZ-Matsudan-hero-Ota-Sora-2022-isolated_WEB-500x500.png"
+    "Ota Sora": "https://www.manticgames.com/wp-content/uploads/2023/01/DZ-Matsudan-hero-Ota-Sora-2022-isolated_WEB-500x500.png",
+    "Matsudan Gravbike": "https://www.manticgames.com/wp-content/uploads/2024/08/matsu-grav2-500x500.webp",
+    "Haniwa Marionette": "https://www.manticgames.com/wp-content/uploads/2024/08/haniwax10-500x500.webp",
+    "Matsudan Assault Gravbike": "https://assets.myminifactory.com/object-images/6b0d502eee1c39.76019165/images/720X720-FF-matsudan-grav-assault.png"
   },
   "asterians": {
     "Ota Sora": "https://www.manticgames.com/wp-content/uploads/2023/01/DZ-Matsudan-hero-Ota-Sora-2022-isolated_WEB-500x500.png",
     "Matsudan Inashi": "https://www.manticgames.com/wp-content/uploads/2020/07/DZ-Matsudan-Inashi-isolated_WEB-1-500x500.png",
-    "Matsudan Toshiyori": "https://www.manticgames.com/wp-content/uploads/2021/09/DZ-Matsudan-Toshiyori-isolated-500x500.png"
+    "Matsudan Toshiyori": "https://www.manticgames.com/wp-content/uploads/2021/09/DZ-Matsudan-Toshiyori-isolated-500x500.png",
+    "Black Talon": "https://www.manticgames.com/wp-content/uploads/2024/06/black-talons-500x500.webp",
+    "Cypher": "https://www.manticgames.com/wp-content/uploads/2024/06/cypher-full-500x500.webp",
+    "Cypher Prime": "https://www.manticgames.com/wp-content/uploads/2024/06/cypher-prime-500x500.webp",
+    "Kalyshi": "https://www.manticgames.com/wp-content/uploads/2019/05/Asterian-Kalyshi-500x500.jpeg",
+    "Kalyshi Deathstrike": "https://assets.myminifactory.com/object-images/6ae36e47cd8d31.10716369/images/720X720-kalyshi-deathstrike.png",
+    "Marionette": "https://www.manticgames.com/wp-content/uploads/2019/05/Marionettes-500x500.jpeg",
+    "Overseer": "https://assets.myminifactory.com/object-images/6ab50d41910900.63576461/images/720X720-Asterian-Overseer.png",
+    "Sky Razor": "https://www.manticgames.com/wp-content/uploads/2024/06/Skyrazors-500x500.webp",
+    "Support Drone": "https://www.manticgames.com/wp-content/uploads/2023/07/Asterian-Narsa-Support-Drone-isolated-web-copy-500x500.webp",
+    "Weapons Drone": "https://www.manticgames.com/wp-content/uploads/2024/06/Mantic-Direct-Weapon-Drones-Resin-e1718898428738-500x299.webp",
+    "Spectra": "https://www.manticgames.com/wp-content/uploads/2020/07/WP-Asterian-Spectra-cypher-type-isolated_WEB-1-500x500.png",
+    "Marionette Phantom": "https://assets.myminifactory.com/object-images/6b0d58096f0880.17306009/images/720X720-FF-asterian-phantom.png"
   },
   "mazon-labs": {
     "Tac Drone": "https://www.manticgames.com/wp-content/uploads/2022/05/TAC-Drones-500x500.jpg",
     "Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-500x500.jpeg",
-    "Aberration Specimen": "https://www.manticgames.com/wp-content/uploads/2019/05/Aberration-500x500.jpeg"
+    "Aberration Specimen": "https://www.manticgames.com/wp-content/uploads/2019/05/Aberration-500x500.jpeg",
+    "Plague Victim": "https://www.manticgames.com/wp-content/uploads/2019/03/WP-plague-zombies-500x500.png"
   },
   "nameless": {
     "Oberon": "https://www.manticgames.com/wp-content/uploads/2019/05/Project-Oberon-500x500.jpeg",
-    "Bathomite 'Firestorm'": "https://www.manticgames.com/wp-content/uploads/2019/05/Nameless-Bathomite-500x500.jpeg"
+    "Bathomite 'Firestorm'": "https://www.manticgames.com/wp-content/uploads/2019/05/Nameless-Bathomite-500x500.jpeg",
+    "Magnumite 'Ogre'": "https://www.manticgames.com/wp-content/uploads/2026/10/firefight-nameless-magnumites-isolated-500x500.webp",
+    "Feromite 'Knight, Clawfist'": "https://www.manticgames.com/wp-content/uploads/2026/10/firefight-nameless-feromites-isolateds-500x500.webp",
+    "Feromite 'Knight, Clawfist' Prime": "https://www.manticgames.com/wp-content/uploads/2026/10/firefight-nameless-feromites-isolateds-500x500.webp",
+    "Exocite 'Squid'": "https://www.manticgames.com/wp-content/uploads/2026/10/firefight-nameless-exocites-isolateds-500x500.webp",
+    "Stymitopod 'Assassin, Creeper'": "https://www.manticgames.com/wp-content/uploads/2026/10/firefight-nameless-assassins-isolateds-500x500.webp",
+    "Toxomite 'Blaster'": "https://www.manticgames.com/wp-content/uploads/2026/10/firefight-phrakatid-toxomite-isolated-500x500.webp"
   },
   "nightstalkers": {
     "Banshee": "https://www.manticgames.com/wp-content/uploads/2019/04/banshee-1-500x500.jpeg",
@@ -59,7 +88,11 @@
     "Luctus Void Ray": "https://www.manticgames.com/wp-content/uploads/2024/05/NS-Luctus-trio-500x500.webp",
     "Void Touched Mutant": "https://www.manticgames.com/wp-content/uploads/2024/08/voidtouched10-500x500.webp",
     "Needle-Fangs": "https://www.manticgames.com/wp-content/uploads/2019/04/KoW_Nightstalker-Needlefangs-colour-shot_WEB-500x500.jpg",
-    "Fiends": "https://www.manticgames.com/wp-content/uploads/2019/04/KoW_Nightstalker-Fiends-colour-shot_WEB-500x500.jpg"
+    "Fiends": "https://www.manticgames.com/wp-content/uploads/2019/04/KoW_Nightstalker-Fiends-colour-shot_WEB-500x500.jpg",
+    "Shade": "https://www.manticgames.com/wp-content/uploads/2019/04/shade-1-500x500.jpeg",
+    "Shadow Hound": "https://www.manticgames.com/wp-content/uploads/2023/04/KoW-Nightstalker-Shadowhound-troop-left-isolated-WEB-500x500.webp",
+    "Spectre": "https://www.manticgames.com/wp-content/uploads/2024/05/firefight-nightstalker-spectres-500x500.webp",
+    "The Dream Hunter": "https://www.manticgames.com/wp-content/uploads/2020/09/KoW-Diorama-Nightstalkers-Dream-Hunter-isolated_WEB-500x500.png"
   },
   "rebs": {
     "Rebel Strider": "https://www.manticgames.com/wp-content/uploads/2019/05/Strider-with-Burst-Laser-500x500.jpeg",
@@ -73,10 +106,30 @@
     "Rumbler Weapons Platform": "https://www.manticgames.com/wp-content/uploads/2019/05/Veermyn-Rumbler-500x500.jpeg",
     "Night Terror With Spitter": "https://www.manticgames.com/wp-content/uploads/2019/04/dz-Night-Terror-with-chemthrower-e1464106423540-500x251.jpg",
     "Progenitor": "https://www.manticgames.com/wp-content/uploads/2019/04/WP-veer-myn-progenitors-e1470223506886-500x399.jpg",
-    "Rat Swarm": "https://www.manticgames.com/wp-content/uploads/2022/05/Veer-myn-rat-swarms-x2-500x500.jpg"
+    "Rat Swarm": "https://www.manticgames.com/wp-content/uploads/2022/05/Veer-myn-rat-swarms-x2-500x500.jpg",
+    "Tangle": "https://www.manticgames.com/wp-content/uploads/2023/07/Veermyn-Tangle-Tunneller-isolated-web-copy-500x500.webp",
+    "Nightmare": "https://www.manticgames.com/wp-content/uploads/2019/05/Nightmares-500x500.jpeg"
   },
   "the-plague": {
     "Murderbirds": "https://www.manticgames.com/wp-content/uploads/2022/08/murderbirds-isolated-500x500.webp",
-    "Aberration": "https://www.manticgames.com/wp-content/uploads/2019/05/Aberration-500x500.jpeg"
+    "Aberration": "https://www.manticgames.com/wp-content/uploads/2019/05/Aberration-500x500.jpeg",
+    "Plague Swarm": "https://www.manticgames.com/wp-content/uploads/2022/05/Plague-Swarms-x2-500x500.jpg",
+    "Stage 3z 'zombie'": "https://www.manticgames.com/wp-content/uploads/2019/03/WP-plague-zombies-500x500.png",
+    "Stage 2a 'sentient'": "https://assets.myminifactory.com/object-images/6ae36f6abf6232.47216717/images/720X720-plague-sentient-2a.png",
+    "Stage 1a 'plaguelord'": "https://assets.myminifactory.com/object-images/6ae36f17812267.72751939/images/720X720-plague-Lord.png"
+  },
+  "forge-fathers": {
+    "Forge Guard": "https://www.manticgames.com/wp-content/uploads/2019/05/Forge-Guard-500x500.jpeg",
+    "Forge Guard Huscarl": "https://www.manticgames.com/wp-content/uploads/2019/04/Forge-Father-Huscarl-500x500.jpg",
+    "Steel Warrior": "https://www.manticgames.com/wp-content/uploads/2019/05/Steel-Warriors-500x500.jpeg",
+    "Brokkr": "https://www.manticgames.com/wp-content/uploads/2019/05/Brokkrs-500x500.jpeg",
+    "Forge Lord": "https://www.manticgames.com/wp-content/uploads/2023/01/wp-forge-father-forge-lord-500x500.png",
+    "Iron Ancestor": "https://www.manticgames.com/wp-content/uploads/2019/05/Iron-Ancestor-500x500.jpeg",
+    "Militia": "https://www.manticgames.com/wp-content/uploads/2019/05/Militia-500x500.jpeg",
+    "Master Artificer": "https://www.manticgames.com/wp-content/uploads/2021/10/Master-Artificer-500x599.jpg",
+    "Artificer": "https://www.manticgames.com/wp-content/uploads/2022/05/FF-Artificers-500x503.jpg",
+    "Hammerfist Drop Trooper": "https://www.manticgames.com/wp-content/uploads/2023/01/Forge-Fathers-Hammerfist-Drop-Troops-colour-shot-2022_WEB-500x500.jpg",
+    "Thorgarim": "https://www.manticgames.com/wp-content/uploads/2023/01/thorgarim-500x500.webp",
+    "Brokkr Valkyr": "https://www.manticgames.com/wp-content/uploads/2023/01/valkyrs-isolated-500x500.webp"
   }
 }
