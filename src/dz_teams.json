@@ -7888,6 +7888,1944 @@
      }
     ]
    }
+  ],
+  "forge-fathers": [
+   {
+    "name": "Padd (Teeth)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Faithful Companion",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Teeth",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1), Tenacious"
+     }
+    ]
+   },
+   {
+    "name": "Ogan Helkkare (Burst Pistol + Claw + Force Field)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Energy Shield(2), Engineer, Hacker, Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Burst Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     },
+     {
+      "name": "Claw",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Companion, Smash(1)"
+     },
+     {
+      "name": "Force Field",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Grenade(Shield Generator 1)"
+     }
+    ]
+   },
+   {
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Freya, Brokkr Valkyr (Beta) (Ramming + Twin Magma Rifles + Killswitch Pistol)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Bike, Engineer, Evade, Life Support, Resilient(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Ramming",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback, Smash(1)"
+     },
+     {
+      "name": "Twin Magma Rifles",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     },
+     {
+      "name": "Killswitch Pistol",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Augmented, Dismantle"
+     }
+    ]
+   },
+   {
+    "name": "The Helfather (Xerxes Cannon + Hailstorm Pistol)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Headstrong, Life Support",
+    "orders": "",
+    "vp": 3,
+    "pts": 32,
+    "weapons": [
+     {
+      "name": "Xerxes Cannon",
+      "range": "R6",
+      "ap": "AP3",
+      "keywords": "Heavy, It Burns!"
+     },
+     {
+      "name": "Hailstorm Pistol",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Bjarn Starnafall (Inferno Drill)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Drop Suit, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 34,
+    "weapons": [
+     {
+      "name": "Inferno Drill",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Ingulf Krestursson (Dragon's Maw + Forge Hammer)",
+    "type": "Living Legend",
+    "stats": {},
+    "keywords": "Combat Team Training, Life Support, Solid, Tactician(3)",
+    "orders": "",
+    "vp": 3,
+    "pts": 42,
+    "weapons": [
+     {
+      "name": "Dragon's Maw",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     },
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior Huscarl (Dual Burst Pistols)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Headstrong, Recon(4+), Tactician(1), Too Stubborn to Die",
+    "orders": "",
+    "vp": 2,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Dual Burst Pistols",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior Huscarl (Forge Hammer + Hailstorm Pistol)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Headstrong, Recon(4+), Tactician(1), Too Stubborn to Die",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Hailstorm Pistol",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior Huscarl (Mk2 Hailstorm Rifle)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Headstrong, Recon(4+), Tactician(1), Too Stubborn to Die",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Mk2 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Chief Brokkr (Forge Hammer + Burst Pistol)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Frenzy(1), Headstrong, Recon(3+), Tactician(1), Tough, Strike it Lucky",
+    "orders": "",
+    "vp": 2,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle"
+     },
+     {
+      "name": "Burst Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Dismantle, Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Master Artificer (Dual Hailstorm Pistols + Artificer Buzzsaw)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Agile, Companion, Energy Shield(2), Headstrong, Recon(5+), Tactician(1), Tenacious, Gun-Toting",
+    "orders": "",
+    "vp": 2,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Dual Hailstorm Pistols",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Dismantle, Rapid Fire, Weight of Fire(2)"
+     },
+     {
+      "name": "Artificer Buzzsaw",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle, Frenzy(2)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Thorgarim Huscarl (Hailstorm Pistol + Heavy Forge Hammer)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Headstrong, Recon(4+), Tactician(1), Thunder Strike",
+    "orders": "",
+    "vp": 2,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Hailstorm Pistol",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Heavy Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Knockback, Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Forge Guard Huscarl (Mk2 Hailstorm Rifle + Forge Hammer)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Life Support, Recon(5+), Solid, Tactician(2), Starforged Armour",
+    "orders": "",
+    "vp": 3,
+    "pts": 39,
+    "weapons": [
+     {
+      "name": "Mk2 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     },
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Forge Lord (Mk2 Hailstorm Rifle + Forge Hammer)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Life Support, Recon(5+), Solid, Tactician(3), Defender of the Star Realm",
+    "orders": "",
+    "vp": 3,
+    "pts": 44,
+    "weapons": [
+     {
+      "name": "Mk2 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     },
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Command Iron Ancestor (Beta) (I.A. Heavy Heat Hammer and Shield + Dragon's Breath Launcher)",
+    "type": "Leader",
+    "stats": {},
+    "keywords": "Drop Suit, Recon(6+), Tactician(1), Walker, Farangian Guard",
+    "orders": "",
+    "vp": 5,
+    "pts": 60,
+    "weapons": [
+     {
+      "name": "I.A. Heavy Heat Hammer and Shield",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Knockback, Smash(1)"
+     },
+     {
+      "name": "Dragon's Breath Launcher",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ]
+   },
+   {
+    "name": "Bomb Bot (Bomb Bot)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "BOOM!(5), Construct, Vehicle",
+    "orders": "",
+    "vp": 0,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Bomb Bot",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Militia (Mk1 Hailstorm Rifle)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "",
+    "orders": "",
+    "vp": 1,
+    "pts": 11,
+    "weapons": [
+     {
+      "name": "Mk1 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Thorgarim (Heavy Forge Hammer)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Heavy Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Knockback, Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior Engineer (Engineering Tools)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Engineer, Headstrong",
+    "orders": "",
+    "vp": 1,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Engineering Tools",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Dismantle"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior Engineer (Backpack with Claws)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Engineer, Headstrong",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Backpack with Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Companion, Dismantle, Tenacious"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior Engineer (Welder + Welder)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Engineer, Headstrong",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Welder",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle, Smash(1)"
+     },
+     {
+      "name": "Welder",
+      "range": "R1",
+      "ap": "AP1",
+      "keywords": "Dismantle, Firing Platform(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Brokkr (Burst Pistol + Forge Hammer)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Frenzy(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Burst Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Dismantle, Rapid Fire"
+     },
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Brokkr (Forge Hammer)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Frenzy(1), Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle, Engineer"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Brokkr (Magma Rifle)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Frenzy(1), Hacker",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Magma Rifle",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "Dismantle, It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Artificer (Forge Hammer + Burst Pistol)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Hacker, Headstrong",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle"
+     },
+     {
+      "name": "Burst Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Dismantle, Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Artificer (Heavy Heat Hammer)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Hacker, Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Heavy Heat Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Dismantle, Knockback, Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Artificer (Magma Rifle)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Hacker, Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Magma Rifle",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "Dismantle, It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior (Dragon's Breath)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Dragon's Breath",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior (Mk2 Hailstorm Rifle)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 17,
+    "weapons": [
+     {
+      "name": "Mk2 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior (Magma Cannon)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 19,
+    "weapons": [
+     {
+      "name": "Magma Cannon",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior (Hailstorm Autocannon)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 2,
+    "pts": 19,
+    "weapons": [
+     {
+      "name": "Hailstorm Autocannon",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Steel Warrior (Missile Launcher)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Headstrong",
+    "orders": "",
+    "vp": 3,
+    "pts": 23,
+    "weapons": [
+     {
+      "name": "Missile Launcher",
+      "range": "R10",
+      "ap": "AP5",
+      "keywords": "Heavy, Holo-Sight"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Forge Guard (Forge Hammer + Mk2 Hailstorm Rifle)",
+    "type": "Troop",
+    "stats": {},
+    "keywords": "Life Support, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 24,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Mk2 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Forge Guard (Forge Hammer + Hailstorm Autocannon)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Life Support, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Hailstorm Autocannon",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Forge Guard (Forge Hammer + Magma Cannon)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Life Support, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Magma Cannon",
+      "range": "R5",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Forge Guard (Forge Hammer + Missile Launcher + Mk2 Hailstorm Rifle)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Life Support, Solid",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Missile Launcher",
+      "range": "R10",
+      "ap": "AP5",
+      "keywords": "Fire Control, One-Use"
+     },
+     {
+      "name": "Mk2 Hailstorm Rifle",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Heavy Inferno Drill (Mining Laser)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Construct, Firing Platform(1), Vehicle",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Mining Laser",
+      "range": "R8",
+      "ap": "AP3",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Excavator Robot (Mining Tools)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Construct, Tenacious, Vehicle",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Mining Tools",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Smash(1)"
+     }
+    ]
+   },
+   {
+    "name": "Brokkr Valkyr (Ramming + Burst Pistol + Twin Hailstorm Rifles)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Bike, Evade, Resilient(1)",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Ramming",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback, Smash(1)"
+     },
+     {
+      "name": "Burst Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "Dismantle, Rapid Fire"
+     },
+     {
+      "name": "Twin Hailstorm Rifles",
+      "range": "R6",
+      "ap": "AP1",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     }
+    ]
+   },
+   {
+    "name": "Hammerfist Drop Trooper (Forge Hammer + Inferno Drill)",
+    "type": "Specialist",
+    "stats": {},
+    "keywords": "Drop Suit, Solid",
+    "orders": "",
+    "vp": 2,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Forge Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     },
+     {
+      "name": "Inferno Drill",
+      "range": "R4",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Medi Pack",
+      "p": 4,
+      "k": "One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Thermal Mine",
+      "p": 4,
+      "k": "Dismantle, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Juggernaut (Power Drill + Dragon's Maw)",
+    "type": "Support",
+    "stats": {},
+    "keywords": "Life Support, Tough, Walker",
+    "orders": "",
+    "vp": 3,
+    "pts": 35,
+    "weapons": [
+     {
+      "name": "Power Drill",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Dragon's Maw",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     }
+    ]
+   },
+   {
+    "name": "Juggernaut (Power Hammer + Mining Laser)",
+    "type": "Support",
+    "stats": {},
+    "keywords": "Life Support, Tough, Walker",
+    "orders": "",
+    "vp": 3,
+    "pts": 35,
+    "weapons": [
+     {
+      "name": "Power Hammer",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Smash(1)"
+     },
+     {
+      "name": "Mining Laser",
+      "range": "R8",
+      "ap": "AP3",
+      "keywords": "Firing Platform(1)"
+     }
+    ]
+   },
+   {
+    "name": "Iron Ancestor (Twin Hailstorm Autocannons + I.A. Heavy Heat Hammer)",
+    "type": "Support",
+    "stats": {},
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 5,
+    "pts": 43,
+    "weapons": [
+     {
+      "name": "Twin Hailstorm Autocannons",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     },
+     {
+      "name": "I.A. Heavy Heat Hammer",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Knockback, Smash(1)"
+     }
+    ]
+   },
+   {
+    "name": "Iron Ancestor (Twin Heavy Heat Hammers)",
+    "type": "Support",
+    "stats": {},
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 5,
+    "pts": 43,
+    "weapons": [
+     {
+      "name": "Twin Heavy Heat Hammers",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Knockback, Smash(2)"
+     }
+    ]
+   },
+   {
+    "name": "Iron Ancestor (Twin Magma Cannon + I.A. Power Claw + Flamer)",
+    "type": "Support",
+    "stats": {},
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 5,
+    "pts": 50,
+    "weapons": [
+     {
+      "name": "Twin Magma Cannon",
+      "range": "R4",
+      "ap": "AP3",
+      "keywords": "Weight of Fire(1)"
+     },
+     {
+      "name": "I.A. Power Claw",
+      "range": "CC",
+      "ap": "AP3",
+      "keywords": "-"
+     },
+     {
+      "name": "Flamer",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ]
+   },
+   {
+    "name": "Iron Ancestor (Twin Hailstorm Autocannons + Twin Hailstorm Autocannons)",
+    "type": "Support",
+    "stats": {},
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 5,
+    "pts": 52,
+    "weapons": [
+     {
+      "name": "Twin Hailstorm Autocannons",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     },
+     {
+      "name": "Twin Hailstorm Autocannons",
+      "range": "R8",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     }
+    ]
+   }
   ]
  }
 }
