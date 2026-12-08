@@ -25631,6 +25631,1408 @@
      }
     ]
    }
+  ],
+  "the-plague": [
+   {
+    "name": "Doctor Gayle Simmonds (Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "3+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Medic, Tactician(1), Tough",
+    "orders": "",
+    "vp": 2,
+    "pts": 18,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Subject 901 (Teeth And Claws)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Frenzy(2), Tactician(1)",
+    "orders": "",
+    "vp": 3,
+    "pts": 26,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Kyro, Teraton Pest Control (Carbine + Pistol)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "25mm"
+    },
+    "keywords": "Fire Control, Hacker, Tactician(1), Teleport, Quick Reposition",
+    "orders": "",
+    "vp": 2,
+    "pts": 27,
+    "weapons": [
+     {
+      "name": "Carbine",
+      "range": "R4",
+      "ap": "-",
+      "keywords": "Rapid Fire, Weight of Fire(1)"
+     },
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Warmonger Blaine - Legendary Mercenary (Gauss Shock Gun + Raskan Executioner Sword)",
+    "type": "Living Legend",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Headstrong, Tactician(2), Tough, His Own Agenda",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Gauss Shock Gun",
+      "range": "R5",
+      "ap": "AP1",
+      "keywords": "Knockback, Weight of Fire(1)"
+     },
+     {
+      "name": "Raskan Executioner Sword",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1), Toxic(3)"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a General (Pistol + Combat Knife)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Recon(4+), Tactician(1), Infection",
+    "orders": "",
+    "vp": 2,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Combat Knife",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 2a Kraaw (Beta) (Acid Spit + Venom Talons)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/3",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "50mm"
+    },
+    "keywords": "Aerial Deployment, Jump Pack, Recon(3+), Tactician(1), Venomous Pack",
+    "orders": "",
+    "vp": 2,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Acid Spit",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Toxic(1)"
+     },
+     {
+      "name": "Venom Talons",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1), Toxic(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 2a 'sentient' (Teeth And Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Recon(6+), Tactician(1), Thirst for Blood",
+    "orders": "",
+    "vp": 3,
+    "pts": 30,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1), Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 1a 'plaguelord' (Teeth And Claws)",
+    "type": "Leader",
+    "stats": {
+     "SP": "1/1",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "2",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Recon(5+), Tactician(2), Tough, Mutation",
+    "orders": "",
+    "vp": 4,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3z 'zombie' (Teeth And Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "7+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast, Horde",
+    "orders": "",
+    "vp": 0,
+    "pts": 6,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3d 'hellhound' (Teeth And Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "-",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Beast",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ]
+   },
+   {
+    "name": "Stage 2a 'leaper' (Teeth And Claws)",
+    "type": "Troop",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Rampage",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Rifle)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 8,
+    "weapons": [
+     {
+      "name": "Rifle",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Rapid Fire"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Pistol + Metal Bar)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 9,
+    "weapons": [
+     {
+      "name": "Pistol",
+      "range": "R3",
+      "ap": "-",
+      "keywords": "-"
+     },
+     {
+      "name": "Metal Bar",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Knockback"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Flamethrower)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 10,
+    "weapons": [
+     {
+      "name": "Flamethrower",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Vicious Two-Hander)",
+    "type": "Troop",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Vicious Two-Hander",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Smash(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Hmg)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 12,
+    "weapons": [
+     {
+      "name": "Hmg",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(1)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Pox Bomb + Tools)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 13,
+    "weapons": [
+     {
+      "name": "Pox Bomb",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Frag(2), Toxic Smoke(1), Grenade, One-Use"
+     },
+     {
+      "name": "Tools",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Engineer"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a 'ghoul' (Grenade Launcher)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Hacker",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Grenade Launcher",
+      "range": "R5",
+      "ap": "-",
+      "keywords": "Frag(3), Heavy, Indirect"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3A Monocycle 'Blitzer' (Combat Chains + Pox Bomb)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/5",
+     "RA": "6+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "40mm"
+    },
+    "keywords": "Bike",
+    "orders": "",
+    "vp": 1,
+    "pts": 14,
+    "weapons": [
+     {
+      "name": "Combat Chains",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Pox Bomb",
+      "range": "R2",
+      "ap": "-",
+      "keywords": "Frag(2), Toxic Smoke(1), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Murderbirds (Beak And Talons)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/3",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Beast, Evade, Flight",
+    "orders": "",
+    "vp": 1,
+    "pts": 15,
+    "weapons": [
+     {
+      "name": "Beak And Talons",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "-"
+     }
+    ]
+   },
+   {
+    "name": "Stage 2b 'Burster' (Pusburst)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "4+",
+     "AR": "-",
+     "HP": "3",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "BOOM!(4)",
+    "orders": "",
+    "vp": 2,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Pusburst",
+      "range": "R2",
+      "ap": "AP1",
+      "keywords": "It Burns!(3)"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3A 'Crusher' (Energy Flail)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "2/3",
+     "RA": "6+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "2",
+     "SZ": "1",
+     "BASE": "25mm"
+    },
+    "keywords": "Defender Shield",
+    "orders": "",
+    "vp": 1,
+    "pts": 16,
+    "weapons": [
+     {
+      "name": "Energy Flail",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Plague Swarm (Acidic Bite)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "2",
+     "BASE": "40mm"
+    },
+    "keywords": "Agile, Beast",
+    "orders": "",
+    "vp": 2,
+    "pts": 20,
+    "weapons": [
+     {
+      "name": "Acidic Bite",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Dismantle"
+     }
+    ]
+   },
+   {
+    "name": "Stage 3a Weapons Team (Mortar)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "5+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "60mm"
+    },
+    "keywords": "",
+    "orders": "",
+    "vp": 3,
+    "pts": 22,
+    "weapons": [
+     {
+      "name": "Mortar",
+      "range": "R6",
+      "ap": "-",
+      "keywords": "Frag(4), Heavy, Indirect"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Plague Teraton (Claws)",
+    "type": "Specialist",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "3",
+     "BASE": "40mm"
+    },
+    "keywords": "Teleport, Tough",
+    "orders": "",
+    "vp": 3,
+    "pts": 28,
+    "weapons": [
+     {
+      "name": "Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "-"
+     }
+    ],
+    "opts": [
+     {
+      "n": "AP Ammo",
+      "p": 6,
+      "k": "One-Use"
+     },
+     {
+      "n": "Ammo",
+      "p": 2,
+      "k": "One-Use"
+     },
+     {
+      "n": "Combat Blades",
+      "p": 2,
+      "k": "Frenzy(1), One-Use"
+     },
+     {
+      "n": "Frag Grenade",
+      "p": 5,
+      "k": "Frag(3), Grenade, One-Use"
+     },
+     {
+      "n": "Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Toxic Smoke Grenade",
+      "p": 6,
+      "k": "Grenade, Toxic Smoke(3), One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Plague Strider (Heavy Burst Laser)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 36,
+    "weapons": [
+     {
+      "name": "Heavy Burst Laser",
+      "range": "R10",
+      "ap": "-",
+      "keywords": "Suppression, Weight of Fire(2)"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Plague Strider (Polaris Cannon)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 38,
+    "weapons": [
+     {
+      "name": "Polaris Cannon",
+      "range": "R10",
+      "ap": "AP4",
+      "keywords": "Firing Platform(1)"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Plague Strider (Chainsaw + Assault Flamer)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "5+",
+     "FI": "4+",
+     "SV": "5+",
+     "AR": "3",
+     "HP": "5",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Fire Control, Walker",
+    "orders": "",
+    "vp": 4,
+    "pts": 41,
+    "weapons": [
+     {
+      "name": "Chainsaw",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(1)"
+     },
+     {
+      "name": "Assault Flamer",
+      "range": "R3",
+      "ap": "AP1",
+      "keywords": "It Burns!(4)"
+     }
+    ],
+    "upg": [
+     {
+      "n": "Smoke Launchers",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Grenade, One-Use, Smoke"
+     },
+     {
+      "n": "Shoulder Rockets",
+      "p": 6,
+      "r": "R4",
+      "ap": "-",
+      "k": "Frag(3), Grenade, One-Use"
+     }
+    ]
+   },
+   {
+    "name": "Aberration (Teeth And Claws)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "-",
+     "FI": "3+",
+     "SV": "4+",
+     "AR": "1",
+     "HP": "4",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Frenzy(1), Rampage, Tough",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Teeth And Claws",
+      "range": "CC",
+      "ap": "AP1",
+      "keywords": "Knockback, Smash(1)"
+     }
+    ]
+   },
+   {
+    "name": "Corruption (Club + Vicious Claws + Wicked Blade)",
+    "type": "Support",
+    "stats": {
+     "SP": "1/2",
+     "RA": "4+",
+     "FI": "3+",
+     "SV": "5+",
+     "AR": "-",
+     "HP": "7",
+     "SZ": "4",
+     "BASE": "60mm"
+    },
+    "keywords": "Beast, Tactician(1), Tough",
+    "orders": "",
+    "vp": 4,
+    "pts": 40,
+    "weapons": [
+     {
+      "name": "Club",
+      "range": "R1",
+      "ap": "AP1",
+      "keywords": "Knockback"
+     },
+     {
+      "name": "Vicious Claws",
+      "range": "CC",
+      "ap": "-",
+      "keywords": "Frenzy(1), Smash(1)"
+     },
+     {
+      "name": "Wicked Blade",
+      "range": "CC",
+      "ap": "AP2",
+      "keywords": "Frenzy(3)"
+     }
+    ]
+   }
   ]
  }
 }
