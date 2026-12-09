@@ -42,5 +42,8 @@ for fid, units in dz_teams.get('catalogue', {}).items():
 print('deadzone images attached:', n_dz)
 html = html.replace('__DZTEAMS__', json.dumps(dz_teams, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 out = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
-open(out, 'w').write(html)
+open(out, 'w', encoding='utf-8').write(html.replace('__WIKI__', 'false'))
 print(out, len(html), 'bytes')
+wiki_out = os.path.join(os.path.dirname(os.path.abspath(out)), 'wiki.html')
+open(wiki_out, 'w', encoding='utf-8').write(html.replace('__WIKI__', 'true'))
+print(wiki_out, 'bytes written')
