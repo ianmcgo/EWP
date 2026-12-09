@@ -42,8 +42,18 @@ for fid, units in dz_teams.get('catalogue', {}).items():
 print('deadzone images attached:', n_dz)
 html = html.replace('__DZTEAMS__', json.dumps(dz_teams, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 out = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
-open(out, 'w', encoding='utf-8').write(html.replace('__WIKI__', 'false'))
+open(out, 'w', encoding='utf-8').write(html)
 print(out, len(html), 'bytes')
+
+# One combined wiki page, built from the articles and the army data.
+wiki = open(os.path.join(base_dir, 'wiki.tpl.html'), encoding='utf-8').read()
+articles = json.load(open(os.path.join(base_dir, 'wiki_articles.json'), encoding='utf-8'))
+def js(v):
+    return json.dumps(v, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+wiki = wiki.replace('__DATA__', js(data))
+wiki = wiki.replace('__DZTEAMS__', js({'factions': dz_teams['factions'], 'catalogue': dz_teams['catalogue']}))
+wiki = wiki.replace('__DZGLOSS__', js(dz_rules['g']))
+wiki = wiki.replace('__WIKI_ARTICLES__', js(articles))
 wiki_out = os.path.join(os.path.dirname(os.path.abspath(out)), 'wiki.html')
-open(wiki_out, 'w', encoding='utf-8').write(html.replace('__WIKI__', 'true'))
-print(wiki_out, 'bytes written')
+open(wiki_out, 'w', encoding='utf-8').write(wiki)
+print(wiki_out, len(wiki), 'bytes')

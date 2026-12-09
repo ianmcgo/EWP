@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warpath Wiki</title>
+<meta name="description" content="One wiki for the Warpath universe: lore, factions and rules for Epic Warpath, Deadzone and the other Mantic games.">
+<style>
+:root{
+  --bg:#0f1216;--panel:#171b21;--panel2:#1d222a;--line:#2a313b;--line2:#353e4a;
+  --text:#e8e4da;--muted:#9aa3ad;--accent:#e0a63a;--link:#f0c26a;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--head:"Barlow Condensed","Barlow",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f6f4ef;--panel:#ffffff;--panel2:#f0ede6;--line:#d8d3c7;--line2:#c5bfb1;
+    --text:#1d2127;--muted:#5b6370;--accent:#9a6a12;--link:#7a4f00;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f6f4ef;--panel:#ffffff;--panel2:#f0ede6;--line:#d8d3c7;--line2:#c5bfb1;
+  --text:#1d2127;--muted:#5b6370;--accent:#9a6a12;--link:#7a4f00;
+}
+:root[data-theme="dark"]{
+  --bg:#0f1216;--panel:#171b21;--panel2:#1d222a;--line:#2a313b;--line2:#353e4a;
+  --text:#e8e4da;--muted:#9aa3ad;--accent:#e0a63a;--link:#f0c26a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.5}
+a{color:var(--link)}
+header.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+header.top .brand{font-family:var(--head);font-weight:700;font-size:1.25rem;letter-spacing:.02em;margin-right:auto}
+header.top a.back{text-decoration:none;color:var(--muted);font-size:.95rem}
+header.top a.back:hover{color:var(--text)}
+#q{flex:1 1 180px;max-width:320px;min-width:0;padding:7px 10px;border-radius:6px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);font:inherit}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;max-width:1200px;margin:0 auto;padding:16px;align-items:start}
+nav.index{position:sticky;top:70px;max-height:calc(100vh - 90px);overflow:auto;padding-right:4px}
+nav.index h5{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-size:.8rem;margin:16px 0 6px}
+nav.index h5:first-child{margin-top:0}
+nav.index a{display:block;padding:4px 8px;border-radius:5px;color:var(--text);text-decoration:none;font-size:.95rem}
+nav.index a:hover{background:var(--panel2)}
+nav.index a.on{background:var(--panel2);color:var(--accent);font-weight:600}
+nav.index a[hidden]{display:none}
+main{min-width:0}
+article h1{font-family:var(--head);font-size:2.2rem;margin:0 0 4px;line-height:1.1}
+article .kind{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-size:.8rem;margin-bottom:12px}
+article h2{font-family:var(--head);font-size:1.5rem;margin:28px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+article h3{font-family:var(--head);font-size:1.15rem;margin:18px 0 6px}
+article h4{font-family:var(--head);font-size:1rem;margin:14px 0 4px}
+article p{margin:0 0 12px;max-width:78ch}
+.lead{font-size:1.05rem;color:var(--text)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:10px 0}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--line2);background:var(--panel2)}
+.card b{display:block;font-family:var(--head);font-size:1.05rem}
+.card small{color:var(--muted)}
+.rule{border-top:1px solid var(--line);padding:8px 0}
+.rule b{display:inline-block;margin-right:6px}
+.tablewrap{overflow-x:auto;margin:8px 0 16px;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel2);font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;font-size:.82rem;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.num{white-space:nowrap}
+.muted{color:var(--muted)}
+.credit{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;max-width:78ch}
+.btn{display:inline-block;margin:4px 6px 4px 0;padding:7px 12px;border-radius:6px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);text-decoration:none}
+.btn:hover{border-color:var(--accent)}
+.empty{color:var(--muted);font-style:italic}
+#menuBtn{display:none}
+@media (max-width:820px){
+  .layout{grid-template-columns:minmax(0,1fr);padding:12px 16px}
+  nav.index{position:static;max-height:none;display:none;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+  nav.index.open{display:block}
+  #menuBtn{display:inline-block}
+  article h1{font-size:1.8rem}
+  #q{max-width:none;flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="index.html">← Army builder</a>
+  <span class="brand">Warpath Wiki</span>
+  <button class="btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="index">Index</button>
+  <input id="q" type="search" placeholder="Search articles" aria-label="Search articles">
+</header>
+<div class="layout">
+  <nav class="index" id="index" aria-label="Wiki index"></nav>
+  <main><article id="article"></article></main>
+</div>
+<script>
+const DATA = __DATA__;
+const DZ = __DZTEAMS__;
+const DZ_GLOSS = __DZGLOSS__;
+const ARTICLES = __WIKI_ARTICLES__;
+const CREDIT = "Lore adapted from the Warpath Universe Wiki (Fandom), available under CC BY-SA. Mantic Games and the names of its games and factions belong to Mantic Games. This is an unofficial fan reference and not an official Mantic publication.";
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const clean = t => String(t ?? "").replace(/\s*\[Errata v1\.2\]$/, "");
+const FAC = Object.fromEntries(DATA.factions.map(f => [f.id, f]));
+const DZ_NAME = Object.fromEntries((DZ.factions || []).map(f => [f.id, f.name]));
+const slugOf = t => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+function inline(s) {
+  return esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[\s(])_(.+?)_(?=[\s).,;:!?]|$)/g, "$1<i>$2</i>");
+}
+function prose(text) {
+  return String(text || "").split(/\n\n+/).map(p => {
+    if (p.startsWith("### ")) return `<h4>${inline(p.slice(4))}</h4>`;
+    if (p.startsWith("## ")) return `<h3>${inline(p.slice(3))}</h3>`;
+    return `<p>${inline(p)}</p>`;
+  }).join("");
+}
+function ruleList(items) {
+  return items.map(([n, t]) => `<div class="rule"><b>${esc(n)}</b><span>${esc(clean(t))}</span></div>`).join("");
+}
+function ewUnitsTable(f) {
+  if (!f.units.length) return `<p class="empty">No units.</p>`;
+  return `<div class="tablewrap"><table><thead><tr><th>Unit</th><th>Type</th><th>Pts</th><th>VP</th></tr></thead><tbody>${
+    f.units.map(u => `<tr><td>${esc(u.name)}</td><td>${esc(u.type || "")}</td><td class="num">${esc(u.pts ?? "")}</td><td class="num">${esc(u.vp ?? "")}</td></tr>`).join("")
+  }</tbody></table></div>`;
+}
+function dzUnitsTable(fid) {
+  const units = (DZ.catalogue || {})[fid] || [];
+  const seen = new Map();
+  for (const u of units) {
+    const base = u.name.split(" (")[0];
+    if (!seen.has(base)) seen.set(base, {name: base, vp: u.vp, count: 0});
+    seen.get(base).count++;
+  }
+  if (!seen.size) return `<p class="empty">No units.</p>`;
+  return `<div class="tablewrap"><table><thead><tr><th>Unit</th><th>VP</th><th>Loadouts</th></tr></thead><tbody>${
+    [...seen.values()].map(u => `<tr><td>${esc(u.name)}</td><td class="num">${esc(u.vp ?? "")}</td><td class="num">${u.count}</td></tr>`).join("")
+  }</tbody></table></div>`;
+}
+function factionSections(a) {
+  let h = "";
+  if (a.ew && FAC[a.ew]) {
+    const f = FAC[a.ew];
+    h += `<h2>Epic Warpath</h2>`;
+    if (f.nerve) h += `<p class="muted">Nerve ${esc(f.nerve)}</p>`;
+    if (f.rules && f.rules.length) h += `<h3>Faction rules</h3>${ruleList(f.rules)}`;
+    h += `<h3>Units</h3>${ewUnitsTable(f)}`;
+  }
+  if (a.dz && (DZ.catalogue || {})[a.dz]) {
+    h += `<h2>Deadzone</h2><h3>Units</h3>${dzUnitsTable(a.dz)}`;
+  }
+  return h;
+}
+function glossarySection(title, items) {
+  if (!items || !items.length) return "";
+  return `<h2>${esc(title)}</h2>${ruleList(items.map(([n, t]) => [n, clean(t)]))}`;
+}
+function gameSections(a) {
+  if (a.title === "Epic Warpath") {
+    const cards = DATA.factions.map(f => {
+      const art = ARTICLES.find(x => x.ew === f.id);
+      return `<a class="card" href="${art ? "#" + art.slug : "index.html"}"><b>${esc(f.n)}</b><small>${f.units.length} units</small></a>`;
+    }).join("");
+    return `<h2>Factions</h2><div class="grid">${cards}</div>`
+      + `<h2>Army builder</h2><p><a class="btn" href="index.html">Build an Epic Warpath army</a></p>`
+      + glossarySection("Glossary", DATA.glossary)
+      + (DATA.stratagems.length ? `<h2>Stratagems</h2>${DATA.stratagems.map(s => `<div class="rule"><b>${esc(s.n)}</b><small class="muted">${esc(s.p)} pts${s.max ? " · max " + esc(s.max) : ""}</small><div>${esc(s.d)}</div></div>`).join("")}` : "");
+  }
+  if (a.title === "Deadzone") {
+    return `<h2>Factions</h2><div class="grid">${(DZ.factions || []).map(f => `<span class="card"><b>${esc(f.name)}</b><small>${((DZ.catalogue || {})[f.id] || []).length} loadouts</small></span>`).join("")}</div>`
+      + `<h2>Army builder</h2><p><a class="btn" href="index.html">Build a Deadzone army</a></p>`
+      + glossarySection("Glossary", DZ_GLOSS);
+  }
+  return "";
+}
+
+const NAV = [
+  {label: "Games", items: ["Warpath", "Epic Warpath", "Deadzone", "Firefight", "Star Saga", "DreadBall"]},
+  {label: "Factions", items: ARTICLES.filter(a => a.kind === "faction").map(a => a.title)},
+  {label: "Lore", items: ARTICLES.filter(a => a.kind === "lore").map(a => a.title)},
+];
+const BY_SLUG = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
+const TITLE_SLUG = Object.fromEntries(ARTICLES.map(a => [a.title, a.slug]));
+
+function navHtml(cur) {
+  const groups = NAV.map(g => `<h5>${esc(g.label)}</h5>` + g.items.map(t => {
+    const s = TITLE_SLUG[t] || slugOf(t);
+    return `<a href="#${s}" class="${s === cur ? "on" : ""}" data-t="${esc(t.toLowerCase())}">${esc(t)}</a>`;
+  }).join("")).join("");
+  return groups;
+}
+function homeHtml() {
+  const ew = DATA.factions.reduce((n, f) => n + f.units.length, 0);
+  const dzn = Object.values(DZ.catalogue || {}).reduce((n, c) => n + c.length, 0);
+  return `<h1>Warpath Wiki</h1><p class="kind">One wiki for the Warpath universe</p>
+    <p class="lead">Lore, factions and rules for the Warpath games in one place. Each faction article combines its background with the units it has in Epic Warpath and Deadzone.</p>
+    <h2>Games</h2><div class="grid">
+      <a class="card" href="#epic-warpath"><b>Epic Warpath</b><small>${DATA.factions.length} factions · ${ew} units</small></a>
+      <a class="card" href="#deadzone"><b>Deadzone</b><small>${(DZ.factions || []).length} factions · ${dzn} unit entries</small></a>
+      <a class="card" href="#firefight"><b>Firefight</b><small>Rules only, units not in the builder</small></a>
+      <a class="card" href="#star-saga"><b>Star Saga</b><small>Board-game adventure</small></a>
+      <a class="card" href="#dreadball"><b>DreadBall</b><small>Sport of the Warpath universe</small></a>
+      <a class="card" href="#warpath"><b>Warpath</b><small>The setting and its history</small></a>
+    </div>
+    <h2>Factions</h2><div class="grid">${ARTICLES.filter(a => a.kind === "faction").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b><small>${a.ew || a.dz ? "Army data available" : "Lore only"}</small></a>`).join("")}</div>
+    <h2>Lore</h2><div class="grid">${ARTICLES.filter(a => a.kind === "lore").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b></a>`).join("")}</div>
+    <p class="credit">${esc(CREDIT)}</p>`;
+}
+function articleHtml(a) {
+  const kind = a.kind === "faction" ? "Faction" : a.kind === "lore" ? "Lore" : "Game";
+  const body = a.text && a.text.trim() ? prose(a.text) : `<p class="empty">No lore text yet.</p>`;
+  const extra = a.kind === "faction" ? factionSections(a) : gameSections(a);
+  return `<h1>${esc(a.title)}</h1><div class="kind">${kind}</div>${body}${extra}<p class="credit">${esc(CREDIT)}</p>`;
+}
+function gameOnlyArticle(title) {
+  return {title, slug: slugOf(title), kind: "game", text: "", ew: null, dz: null};
+}
+function render() {
+  const raw = decodeURIComponent(location.hash.replace(/^#/, ""));
+  let a = BY_SLUG[raw];
+  if (!a && ["epic-warpath", "deadzone", "firefight", "star-saga", "dreadball", "warpath"].includes(raw)) {
+    const map = {"epic-warpath": "Epic Warpath", "deadzone": "Deadzone", "firefight": "Firefight", "star-saga": "Star Saga", "dreadball": "DreadBall", "warpath": "Warpath"};
+    a = BY_SLUG[slugOf(map[raw])] || gameOnlyArticle(map[raw]);
+  }
+  if (!raw) { $("#article").innerHTML = homeHtml(); $("#index").innerHTML = navHtml(""); document.title = "Warpath Wiki"; window.scrollTo(0, 0); return; }
+  if (!a) { $("#article").innerHTML = `<h1>Not found</h1><p>There is no wiki article called “${esc(raw)}”.</p><p><a href="#">Back to the wiki home</a></p>`; $("#index").innerHTML = navHtml(""); return; }
+  $("#article").innerHTML = articleHtml(a);
+  $("#index").innerHTML = navHtml(a.slug);
+  document.title = `${a.title} · Warpath Wiki`;
+  $("#index").classList.remove("open");
+  $("#menuBtn").setAttribute("aria-expanded", "false");
+  window.scrollTo(0, 0);
+}
+$("#menuBtn").onclick = () => {
+  const open = $("#index").classList.toggle("open");
+  $("#menuBtn").setAttribute("aria-expanded", String(open));
+};
+$("#q").addEventListener("input", e => {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll("#index a").forEach(x => { x.hidden = !!q && !x.dataset.t.includes(q); });
+});
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>
