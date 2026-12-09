@@ -584,30 +584,39 @@ footer a{color:var(--muted)}
   .pr h2,.pr h3{break-after:avoid;page-break-after:avoid}
   .pr-foot{text-align:center;color:#888;font-size:8px;margin-top:8px}
 }
-.wiki{max-width:1100px;margin:0 auto;padding:16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start}
+a.tbtn{text-decoration:none;display:inline-flex;align-items:center;color:inherit}
+.wiki{min-height:100vh}
 .wiki[hidden]{display:none}
-.wiki nav{position:sticky;top:70px;display:flex;flex-direction:column;gap:2px}
-.wiki nav button{text-align:left;background:transparent;border:0;color:var(--muted);padding:6px 8px;border-radius:4px;font:inherit;cursor:pointer}
-.wiki nav button.on{color:var(--fac);background:var(--panel)}
-.wiki nav h5{margin:12px 8px 4px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-.wiki nav .wback{margin-top:14px;border:1px solid var(--line)}
-.wiki h2{font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px}
-.wiki h3{font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;margin:22px 0 8px;font-size:18px}
-.wiki p{line-height:1.5}
-.wiki .wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.wiki .wcard{display:block;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;color:var(--text);font:inherit;cursor:pointer}
-.wiki .wcard small{display:block;color:var(--muted);margin-top:4px}
-.wiki .wrow{padding:8px 0;border-top:1px solid var(--line)}
-.wiki .wrow b{display:block}
-.wiki .wrow small{color:var(--muted)}
-.wiki .wunits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.wiki .wunits .card{margin:0}
-.wiki .wbody{min-width:0}
-@media (max-width:900px){.wiki{grid-template-columns:1fr}.wiki nav{position:static;flex-direction:row;flex-wrap:wrap}.wiki nav h5{display:none}.wiki nav .wback{margin-top:0}}
-.app.wikiOn .bar,.app.wikiOn main,.app.wikiOn .tabs{display:none!important}
+.wtop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 16px;background:#0b0e12;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.wtop .wbrand{font-family:var(--head);text-transform:uppercase;letter-spacing:.05em}
+.wtop .wback{color:var(--muted);text-decoration:none;font-weight:600;border:1px solid var(--line2);border-radius:8px;padding:6px 10px}
+.wtabs{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.wtabs a{color:var(--muted);text-decoration:none;padding:6px 10px;border:1px solid var(--line);border-radius:6px;font-weight:600}
+.wtabs a.on{color:var(--fac);border-color:var(--fac)}
+.wlayout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;max-width:1200px;margin:0 auto;padding:16px;align-items:start}
+.wlayout.one{grid-template-columns:minmax(0,1fr)}
+.wbody{min-width:0}
+.wnav{position:sticky;top:64px;display:flex;flex-direction:column;gap:2px}
+.wnav a{color:var(--muted);text-decoration:none;padding:6px 8px;border-radius:4px}
+.wnav a.on{color:var(--fac);background:var(--panel)}
+.wnav h5{margin:12px 8px 4px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.wbody h2{font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px}
+.wbody h3{font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;margin:22px 0 8px;font-size:18px}
+.wbody p{line-height:1.5}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.wcard{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;color:var(--text)}
+.wcard:hover{border-color:var(--fac)}
+.wcard small{display:block;color:var(--muted);margin-top:4px}
+.wrow{padding:8px 0;border-top:1px solid var(--line)}
+.wrow b{display:block}
+.wrow small{color:var(--muted)}
+.wunits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.wunits .card{margin:0}
+@media (max-width:900px){.wlayout{grid-template-columns:1fr}.wnav{position:static;flex-direction:row;flex-wrap:wrap}.wnav h5{display:none}.wtabs{margin-left:0;width:100%}}
 </style>
 </head>
 <body>
+<section class="wiki" id="wiki" hidden></section>
 <div class="app" id="app">
   <header class="top">
     <div class="brand" id="brand">Epic Warpath <span>Army Builder</span></div>
@@ -616,9 +625,9 @@ footer a{color:var(--muted)}
       <option value="ff">Firefight</option>
       <option value="dz">Deadzone</option>
     </select>
+    <a class="tbtn" href="wiki.html">📚 Wiki</a>
     <input class="listname" id="listName" aria-label="List name">
     <button class="tbtn" id="btnRules">📖 Rules</button>
-    <button class="tbtn" id="btnWiki">📚 Wiki</button>
     <button class="tbtn" id="btnDice">🎲 Dice</button>
     <button class="tbtn" id="btnLists"><span class="my">My </span>Lists</button>
     <button class="tbtn" id="btnExport">Export</button>
@@ -631,7 +640,6 @@ footer a{color:var(--muted)}
     <section class="col" data-tab="add" id="colAdd"></section>
     <section class="col" data-tab="info" id="colInfo"></section>
   </main>
-  <section class="wiki" id="wiki" hidden></section>
   <footer>
     Created by Ian McGonigal · <a href="https://ianmcgo.github.io/website/" target="_blank" rel="noopener">Website</a> · <a href="https://www.patreon.com/cw/ianmcg" target="_blank" rel="noopener">Patreon</a><br>
     <a href="https://www.manticgames.com/wp-content/uploads/2025/07/MGEWM101-Epic-Warpath-Rulebook-EN.pdf" target="_blank" rel="noopener">Rulebook PDF</a> · <a href="https://www.manticgames.com/epic-warpath/getting-started/latest-faq-errata/" target="_blank" rel="noopener">FAQ &amp; Errata</a> · <a href="https://companion.manticgames.com/epic-warpath-rules/" target="_blank" rel="noopener">Free online rules</a><br>
@@ -2140,72 +2148,105 @@ $("#btnPrint").onclick = () => game === "dz" ? dzHeaderPrint() : openPrintDialog
 document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = () => { tab = b.dataset.t; render(); window.scrollTo(0, 0); });
 document.querySelector("#tabs [data-dice]").onclick = () => openDice();
 $("#btnDice").onclick = () => openDice();
-$("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", game); if (wikiOn) closeWiki(); render(); window.scrollTo(0, 0); };
+$("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", game); render(); window.scrollTo(0, 0); };
 $("#closeDice").onclick = () => $("#drawer").classList.remove("open");
 
 
-let wikiOn = false;
-let wikiPage = "home";
+const WIKI_PAGE = false;
+const WIKI_GAMES = [{id: "ew", name: "Epic Warpath"}, {id: "dz", name: "Deadzone"}, {id: "ff", name: "Firefight"}];
 const wikiStrip = t => String(t ?? "").replace(/\s*\[Errata v1\.2\]$/, "");
+function wikiRoute() {
+  const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
+  return {g: parts[0] || "", p: parts[1] || ""};
+}
+function wikiList(items, cls) {
+  return items.map(([n, t]) => `<div class="wrow"><b>${esc(n)}</b><div>${esc(wikiStrip(t))}</div></div>`).join("");
+}
 function wikiFactionHtml(f) {
   const groups = [];
   f.units.forEach(u => { const k = typeLabel(u); let g = groups.find(x => x.k === k); if (!g) groups.push(g = {k, units: []}); g.units.push(u); });
-  const rules = f.rules.map(([n, t]) => `<div class="wrow"><b>${esc(n)}</b><div>${esc(wikiStrip(t))}</div></div>`).join("");
   const orders = f.orders.map(([n, c, w, e]) => `<div class="wrow"><b>${esc(n)} <small>${esc(c)}</small></b><small>${esc(w)}</small><div>${esc(e)}</div></div>`).join("");
   return `<h2>${esc(f.n)}</h2>
     <p>Nerve: <b>${esc(f.nerve)}</b> · ${f.units.length} units</p>
-    ${f.rules.length ? `<h3>Faction rules</h3>${rules}` : ""}
+    ${f.rules.length ? `<h3>Faction rules</h3>${wikiList(f.rules)}` : ""}
     ${f.orders.length ? `<h3>Strategic Orders</h3>${orders}` : ""}
     ${groups.map(g => `<h3>${esc(g.k)}</h3><div class="wunits">${g.units.map(u => unitCard(u)).join("")}</div>`).join("")}`;
 }
-function wikiHomeHtml() {
-  const cards = DATA.factions.map(f => `<button class="wcard" data-wp="f:${esc(f.id)}"><b>${esc(f.n)}</b><small>Nerve ${esc(f.nerve)} · ${f.units.length} units</small></button>`).join("");
-  return `<h2>Epic Warpath Wiki</h2>
-    <p>Faction overviews, unit cards with keywords and weapons, Strategic Orders and reference pages. Pick a faction to read it, or use the Glossary and Stratagems pages.</p>
-    <h3>Factions</h3><div class="wgrid">${cards}</div>
-    <h3>Reference</h3><div class="wgrid"><button class="wcard" data-wp="glossary"><b>Glossary</b><small>${DATA.glossary.length} keywords and terms</small></button><button class="wcard" data-wp="strat"><b>Stratagems</b><small>${DATA.stratagems.length} battlefield stratagems</small></button></div>`;
+function wikiDzUnitHtml(u) {
+  const weapons = (u.weapons || []).length ? `<table class="wp"><tr><th>Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr>${u.weapons.map(w => `<tr><td>${esc(w.name)}</td><td class="c">${esc(w.range || "-")}</td><td class="c">${esc(w.ap || "-")}</td><td>${esc(w.keywords || "-")}</td></tr>`).join("")}</table>` : "";
+  const opts = (u.opts || []).length ? `<p><b>Equipment:</b> ${u.opts.map(o => `${esc(o.n)} (+${o.p})`).join(", ")}</p>` : "";
+  const upg = (u.upg || []).length ? `<p><b>Upgrades:</b> ${u.upg.map(o => `${esc(o.n)} (+${o.p})`).join(", ")}</p>` : "";
+  return `<article class="card"><div class="chd"><b>${esc(u.name)}</b>${u.type ? `<span>${esc(u.type)}</span>` : ""}<span style="margin-left:auto">${u.vp}VP · ${u.pts} pts</span></div>
+    <div style="padding:0 10px"><div class="dz-stats">${DZ_STATS.map(k => `<div><b>${k}</b><span>${esc(u.stats[k] || "-")}</span></div>`).join("")}</div>
+    ${u.keywords ? `<p><b>Keywords:</b> ${dzKwChips(u.keywords)}</p>` : ""}
+    ${u.orders ? `<p><b>Special Orders:</b> ${esc(u.orders)}</p>` : ""}
+    ${weapons}${opts}${upg}</div></article>`;
 }
-function wikiGlossHtml() {
-  return `<h2>Glossary</h2>${DATA.glossary.map(([n, t]) => `<div class="wrow"><b>${esc(n)}</b><div>${esc(wikiStrip(t))}</div></div>`).join("")}`;
+function wikiDzFactionHtml(fid) {
+  const name = dzFacName(fid);
+  const cat = (DZ.catalogue || {})[fid] || [];
+  if (!cat.length) return `<h2>${esc(name)}</h2><p>No unit catalogue for this faction yet.</p>`;
+  const groups = [], by = {};
+  cat.forEach(u => { const base = u.name.split(" (")[0].trim(); if (!by[base]) { by[base] = []; groups.push({base, items: by[base]}); } by[base].push(u); });
+  return `<h2>${esc(name)}</h2><p>${groups.length} units${cat.length > groups.length ? `, ${cat.length} loadouts` : ""}.</p>
+    <div class="wunits">${groups.map(g => g.items.map(wikiDzUnitHtml).join("")).join("")}</div>`;
 }
-function wikiStratHtml() {
-  return `<h2>Stratagems</h2>${DATA.stratagems.map(s => `<div class="wrow"><b>${esc(s.n)} <small>${s.p} pts${s.max ? " · max " + s.max : ""}</small></b><div>${esc(s.d)}</div></div>`).join("")}`;
+function wikiEwHome() {
+  const units = DATA.factions.reduce((a, f) => a + f.units.length, 0);
+  return `<h2>Epic Warpath</h2><p>${DATA.factions.length} factions and ${units} units, with the Strategic Orders, faction rules and stratagems.</p>
+    <h3>Factions</h3><div class="wgrid">${DATA.factions.map(f => `<a class="wcard" href="#ew/${esc(f.id)}"><b>${esc(f.n)}</b><small>Nerve ${esc(f.nerve)} · ${f.units.length} units</small></a>`).join("")}</div>
+    <h3>Reference</h3><div class="wgrid"><a class="wcard" href="#ew/glossary"><b>Glossary</b><small>${DATA.glossary.length} keywords and terms</small></a><a class="wcard" href="#ew/strat"><b>Stratagems</b><small>${DATA.stratagems.length} battlefield stratagems</small></a></div>`;
 }
-function wikiNav() {
-  const btn = (p, label) => `<button data-wp="${p}" class="${wikiPage === p ? "on" : ""}">${esc(label)}</button>`;
-  return `<nav>${btn("home", "Home")}<h5>Factions</h5>${DATA.factions.map(f => btn("f:" + f.id, f.n)).join("")}<h5>Reference</h5>${btn("glossary", "Glossary")}${btn("strat", "Stratagems")}<button class="wback" id="wikiBack">← Back to builder</button></nav>`;
+function wikiDzHome() {
+  const units = Object.values(DZ.catalogue || {}).reduce((a, c) => a + c.length, 0);
+  return `<h2>Deadzone</h2><p>${DZ_FACTIONS.length} factions and ${units} unit entries, with the Deadzone glossary.</p>
+    <h3>Factions</h3><div class="wgrid">${DZ_FACTIONS.map(f => `<a class="wcard" href="#dz/${esc(f.id)}"><b>${esc(f.name)}</b><small>${((DZ.catalogue || {})[f.id] || []).length} loadouts</small></a>`).join("")}</div>
+    <h3>Reference</h3><div class="wgrid"><a class="wcard" href="#dz/glossary"><b>Glossary</b><small>${(RULESETS.dz.rules.g || []).length} keywords and terms</small></a></div>`;
 }
-function renderWiki() {
-  const w = $("#wiki");
-  w.hidden = false;
-  let body;
-  if (game !== "ew") body = `<h2>Wiki</h2><p>The wiki is available for Epic Warpath for now. Choose Epic Warpath in the game selector to open it.</p>`;
-  else if (wikiPage.startsWith("f:") && FAC[wikiPage.slice(2)]) body = wikiFactionHtml(FAC[wikiPage.slice(2)]);
-  else if (wikiPage === "glossary") body = wikiGlossHtml();
-  else if (wikiPage === "strat") body = wikiStratHtml();
-  else body = wikiHomeHtml();
-  w.innerHTML = (game === "ew" ? wikiNav() : "") + `<article class="wbody">${body}</article>`;
+function wikiSideHtml(g, p) {
+  const a = (href, label, on) => `<a href="${href}" class="${on ? "on" : ""}">${esc(label)}</a>`;
+  if (g === "ew") return `<nav class="wnav">${a("#ew", "Overview", !p)}<h5>Factions</h5>${DATA.factions.map(f => a("#ew/" + f.id, f.n, p === f.id)).join("")}<h5>Reference</h5>${a("#ew/glossary", "Glossary", p === "glossary")}${a("#ew/strat", "Stratagems", p === "strat")}</nav>`;
+  if (g === "dz") return `<nav class="wnav">${a("#dz", "Overview", !p)}<h5>Factions</h5>${DZ_FACTIONS.map(f => a("#dz/" + f.id, f.name, p === f.id)).join("")}<h5>Reference</h5>${a("#dz/glossary", "Glossary", p === "glossary")}</nav>`;
+  return "";
 }
-function openWiki(p) {
-  if (p) wikiPage = p;
-  wikiOn = true;
-  $("#app").classList.add("wikiOn");
-  $("#btnWiki").classList.add("on");
-  renderWiki();
+function wikiPageHtml(g, p) {
+  if (g === "ew") {
+    if (!p) return wikiEwHome();
+    if (p === "glossary") return `<h2>Glossary</h2>${wikiList(DATA.glossary)}`;
+    if (p === "strat") return `<h2>Stratagems</h2>${DATA.stratagems.map(s => `<div class="wrow"><b>${esc(s.n)} <small>${s.p} pts${s.max ? " · max " + s.max : ""}</small></b><div>${esc(s.d)}</div></div>`).join("")}`;
+    if (FAC[p]) return wikiFactionHtml(FAC[p]);
+    return `<h2>Not found</h2><p>There is no Epic Warpath page called “${esc(p)}”.</p>`;
+  }
+  if (g === "dz") {
+    if (!p) return wikiDzHome();
+    if (p === "glossary") return `<h2>Deadzone glossary</h2>${wikiList(RULESETS.dz.rules.g || [])}`;
+    if (DZ_FACTIONS.some(f => f.id === p)) return wikiDzFactionHtml(p);
+    return `<h2>Not found</h2><p>There is no Deadzone page called “${esc(p)}”.</p>`;
+  }
+  if (g === "ff") return `<h2>Firefight</h2><p>Firefight unit data and rules are not in the app yet.</p>`;
+  return "";
+}
+function renderWikiPage() {
+  const r = wikiRoute();
+  const g = WIKI_GAMES.some(x => x.id === r.g) ? r.g : "";
+  game = g === "dz" ? "dz" : "ew";
+  const gameName = g ? WIKI_GAMES.find(x => x.id === g).name : "";
+  document.title = g ? `${gameName} · Army Builder Wiki` : "Army Builder Wiki";
+  const tabs = WIKI_GAMES.map(x => `<a href="#${x.id}" class="${x.id === g ? "on" : ""}">${esc(x.name)}</a>`).join("");
+  $("#wiki").innerHTML = `<header class="wtop"><a class="wback" href="index.html">← Army builder</a><b class="wbrand">Wiki</b><nav class="wtabs"><a href="#" class="${g ? "" : "on"}">All games</a>${tabs}</nav></header>
+    <div class="wlayout${g ? "" : " one"}">${g ? wikiSideHtml(g, r.p) : ""}<article class="wbody">${g ? wikiPageHtml(g, r.p) : wikiHomeHtml()}</article></div>`;
   window.scrollTo(0, 0);
 }
-function closeWiki() {
-  wikiOn = false;
-  $("#app").classList.remove("wikiOn");
-  $("#btnWiki").classList.remove("on");
-  $("#wiki").hidden = true;
+function wikiHomeHtml() {
+  const ewUnits = DATA.factions.reduce((a, f) => a + f.units.length, 0);
+  const dzUnits = Object.values(DZ.catalogue || {}).reduce((a, c) => a + c.length, 0);
+  return `<h2>Army Builder Wiki</h2><p>Reference pages for every game in the army builder. Pick a game to browse its factions, units and rules.</p>
+    <div class="wgrid">
+      <a class="wcard" href="#ew"><b>Epic Warpath</b><small>${DATA.factions.length} factions · ${ewUnits} units · glossary and stratagems</small></a>
+      <a class="wcard" href="#dz"><b>Deadzone</b><small>${DZ_FACTIONS.length} factions · ${dzUnits} unit entries · glossary</small></a>
+      <a class="wcard" href="#ff"><b>Firefight</b><small>Not in the app yet</small></a>
+    </div>`;
 }
-$("#btnWiki").onclick = () => wikiOn ? closeWiki() : openWiki();
-$("#wiki").addEventListener("click", e => {
-  if (e.target.closest("#wikiBack")) { closeWiki(); window.scrollTo(0, 0); return; }
-  const b = e.target.closest("[data-wp]");
-  if (b) { wikiPage = b.dataset.wp; renderWiki(); window.scrollTo(0, 0); }
-});
 
 const DEFAULT_FACES = {Black: [0, 0, 1, 1, 1, 2], Orange: [0, 1, 1, 1, 2, 2], Green: [1, 1, 2, 2, 2, 3]};
 let dice = {n: 6, need: 5, explode: false, last: null, cmd: {Black: 3, Orange: 0, Green: 0}, rolled: [], rerolls: 0, rrOverride: null, spent: 0, tgt: null, faces: JSON.parse(JSON.stringify(DEFAULT_FACES))};
@@ -3353,7 +3394,8 @@ document.querySelector("#tabs [data-rules]").onclick = () => openRules();
 window.addEventListener("keydown", e => { if (R3.el && R3.el.classList.contains("open") && (e.key === "r" || e.key === "R") && R3.el.querySelector(".r3-bar.on")) { e.preventDefault(); R3.el.querySelector(".r3-again").click(); return; } if (R3.el && R3.el.classList.contains("open") && (e.key === "Enter" || e.key === "Escape") && R3.el.querySelector(".r3-bar.on")) { e.preventDefault(); closeRoll3D(); return; } if (R3.el && R3.el.classList.contains("open") && e.key === " ") { R3.skip = true; e.preventDefault(); return; } if (e.key === "Escape" && $("#reader").classList.contains("open")) { closeRules(); return; } if (e.key === "Escape") { hidePop(); document.querySelectorAll(".overlay").forEach(o => o.remove()); } });
 
 load();
-if (cur) render(); else { cur = newList("asterians"); render(); start(); }
+if (WIKI_PAGE) { $("#app").style.display = "none"; $("#wiki").hidden = false; window.addEventListener("hashchange", renderWikiPage); renderWikiPage(); }
+else if (cur) render(); else { cur = newList("asterians"); render(); start(); }
 </script>
 </body>
 </html>
