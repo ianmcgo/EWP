@@ -118,6 +118,7 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-wp th,.dz-wp td{border-top:1px solid var(--line2);padding:4px 6px;text-align:left;vertical-align:top}
 @media (max-width:600px){.dz-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .app.nogame .listname,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t]{display:none!important}
+.app.dz-nolist #bar,.app.dz-nolist #tabs [data-t="add"],.app.dz-nolist #tabs [data-t="info"]{display:none!important}
 .app.norules #btnRules,.app.norules [data-rules]{display:none!important}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}
 .ph{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
@@ -699,6 +700,7 @@ function renderGame() {
   $("#gameSel").value = game;
   $("#app").classList.toggle("nogame", !g.ready && !g.teams);
   $("#app").classList.toggle("norules", !g.rules);
+  $("#app").classList.remove("dz-nolist");
   loadRules();
 }
 
@@ -726,6 +728,7 @@ const DZ_TYPES = ["Leader", "Troop", "Specialist", "Support", "Living Legend"];
 const DZ_TYPE_LABEL = {"Leader": "Leaders", "Troop": "Troops", "Specialist": "Specialists", "Support": "Support", "Living Legend": "Living Legends"};
 const DZ_TYPE_VAR = {"Leader": "--hq", "Troop": "--troop", "Specialist": "--spec", "Support": "--sup", "Living Legend": "--super"};
 const dzOpenAdd = new Set();
+const dzLoadSel = {};
 const dzLimitOf = l => (l && l.limit) || DZ_LIMIT;
 const DZ_LS = "ewp_dz_lists_v1";
 let dzLists = [];
@@ -822,19 +825,20 @@ function dzCatalogueHtml(fid) {
     byBase[base].push(i);
   });
   const row = g => {
-    const first = cat[g.items[0]];
+    const selI = g.items.includes(dzLoadSel[g.base]) ? dzLoadSel[g.base] : g.items[0];
+    const first = cat[selI];
     const pts = g.items.map(i => cat[i].pts), vps = g.items.map(i => cat[i].vp);
     const range = Math.min(...pts) === Math.max(...pts) ? `${pts[0]} pts, ${vps[0]} VP` : `${Math.min(...pts)}–${Math.max(...pts)} pts`;
     const why = dzAddBlock(dzCurList(), first);
     const pp = Math.min(...pts) === Math.max(...pts) ? `${pts[0]}` : `${Math.min(...pts)}+`;
-    const thumb = first.img ? `<img class="thumb" src="${esc(first.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : `<span class="thumb none"></span>`;
+    const thumb = first.img ? `<img class="thumb" src="${esc(first.img)}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;thumb none&quot;></span>'">` : `<span class="thumb none"></span>`;
     const sub = `${first.type ? esc(first.type) + " · " : ""}${range}${g.items.length > 1 ? ` · ${g.items.length} loadouts` : ""}`;
-    const head = `<summary class="prow${why ? " off" : ""}">${thumb}<div class="nm"><b>${esc(g.base)}</b><span class="sub">${sub}</span><span class="why">${esc(why)}</span></div><span class="p">${pp}</span><button class="add" data-addunit="${g.items[0]}"${why ? ` disabled title="${esc(why)}"` : ` title="Add to list"`} aria-label="Add ${esc(g.base)}">+</button></summary>`;
+    const head = `<summary class="prow${why ? " off" : ""}">${thumb}<div class="nm"><b>${esc(g.base)}</b><span class="sub">${sub}</span><span class="why">${esc(why)}</span></div><span class="p">${pp}</span><button class="add" data-addunit="${selI}"${why ? ` disabled title="${esc(why)}"` : ` title="Add to list"`} aria-label="Add ${esc(g.base)}">+</button></summary>`;
     const open = dzOpenAdd.has(g.base) ? " open" : "";
-    if (g.items.length === 1) return `<details class="dz-addunit" data-base="${esc(g.base)}"${open}>${head}<div class="dz-addbody">${dzUnitHtml(first)}${dzAddBtn(dzCurList(), cat, g.items[0])}</div></details>`;
-    const opts = g.items.map(i => `<option value="${i}">${esc(loadout(cat[i].name))}: ${cat[i].pts} pts, ${cat[i].vp} VP</option>`).join("");
-    const variants = g.items.map((i, k) => `<div class="dz-variant"${k ? " hidden" : ""} data-variant="${i}">${dzUnitHtml(cat[i])}</div>`).join("");
-    return `<details class="dz-addunit" data-base="${esc(g.base)}"${open}>${head}<div class="dz-addbody"><label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}${dzAddBtn(dzCurList(), cat, g.items[0])}</div></details>`;
+    if (g.items.length === 1) return `<details class="dz-addunit" data-base="${esc(g.base)}"${open}>${head}<div class="dz-addbody">${dzUnitHtml(first)}${dzAddBtn(dzCurList(), cat, selI)}</div></details>`;
+    const opts = g.items.map(i => `<option value="${i}"${i === selI ? " selected" : ""}>${esc(loadout(cat[i].name))}: ${cat[i].pts} pts, ${cat[i].vp} VP</option>`).join("");
+    const variants = g.items.map((i, k) => `<div class="dz-variant"${i !== selI ? " hidden" : ""} data-variant="${i}">${dzUnitHtml(cat[i])}</div>`).join("");
+    return `<details class="dz-addunit" data-base="${esc(g.base)}"${open}>${head}<div class="dz-addbody"><label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}${dzAddBtn(dzCurList(), cat, selI)}</div></details>`;
   };
   const typeOf = g => cat[g.items[0]].type || "";
   const order = [...DZ_TYPES, ""];
@@ -868,7 +872,7 @@ function dzPrint(l) {
     return `<div class="pu"><div class="t"><b>${esc(u.name)}</b><span>${esc(u.type || "")}</span><span class="x">${u.vp}VP</span><em>${u.pts ? u.pts + " pts" : "–"}</em></div>
       <table><tr>${DZ_STATS.map(k => `<th>${k}</th>`).join("")}</tr><tr>${DZ_STATS.map(k => `<td>${esc(u.stats[k] || "-")}</td>`).join("")}</tr></table>
       ${kw}
-      ${(u.weapons || []).length ? `<table><tr><th style="text-align:left">Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr>${dzWeapons(u).map(x => `<tr><td class="w">${esc(x.name)}</td><td>${esc(x.range || "-")}</td><td>${esc(x.ap || "-")}</td><td>${esc(x.keywords || "-")}</td></tr>`).join("")}</table>` : ""}
+      ${(u.weapons || []).length ? `<table><tr><th style="text-align:left">Weapon</th><th>Range</th><th>AP</th><th>Keywords</th></tr>${dzWeapons(u).map(x => `<tr><td class="w">${esc(x.name)}</td><td>${esc(x.range || "-")}</td><td>${esc(x.ap || "-")}</td><td>${esc((x.keywords || "").split(/,\s*/).filter(Boolean).join(", ") || "-")}</td></tr>`).join("")}</table>` : ""}
       ${ord}</div>`;
   }).join("");
   const kws = dzUsedGlossary(l).map(([n, t]) => `<div><b>${esc(n)}:</b> ${esc(t)}</div>`).join("");
@@ -936,6 +940,7 @@ function renderTeams() {
   const n = dzNav;
   const l = dzCurList();
   document.documentElement.style.setProperty("--fac", dzFacColor(l ? l.faction : n.fac));
+  $("#app").classList.toggle("dz-nolist", !l);
   if (!l) tab = "list";
   $("#listName").disabled = !l;
   $("#listName").value = l ? l.name : "";
@@ -1143,6 +1148,7 @@ document.querySelector("main").addEventListener("change", e => {
   const d = e.target.closest("details"), v = e.target.value;
   d.querySelectorAll(".dz-variant").forEach(x => x.hidden = x.dataset.variant !== v);
   d.querySelectorAll("[data-addunit]").forEach(b => b.dataset.addunit = v);
+  dzLoadSel[d.dataset.base] = +v;
   dzRefreshAdd(d);
 });
 

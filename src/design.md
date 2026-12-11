@@ -51,7 +51,6 @@
 - The list page has no Back button. Faction and team pages keep theirs. Other lists are reached through My Lists.
 - Bottom tabs for both games read Units (with points), Add Units, Summary, Dice, Rules. The empty list shows an "Add units" button on phones (data-goadd) that opens the Add Units tab, like Epic Warpath's empty company.
 - Deadzone Summary keeps its own content (type counts, composition issues, keywords); Epic Warpath's stat tiles, stratagems and Command Dice have no Deadzone equivalent.
-- Phase 3 (not built yet): polish and print check.
 
 ## Deadzone Add Units cards (v1.4, phase 2)
 
@@ -61,3 +60,10 @@
 - Opening the card shows the loadout select, the full profile and the Add to list button, as before. dzRefreshAdd updates both buttons, the row's greyed state and its .why text when the loadout or equipment changes.
 - dzOpenAdd keeps which cards are open (by base name, captured with a toggle listener on main) so they stay open after adding a unit.
 - The sticky Add Units heading now has a panel background so rows don't show through it (Epic Warpath too).
+
+## Deadzone list polish (v1.5, phase 3)
+
+- renderTeams sets the class dz-nolist on #app when no list is open (Home, faction and team pages). It hides the empty #bar and the Add Units and Summary tabs, since there is nothing to add to. renderGame removes it so Epic Warpath is not affected.
+- dzLoadSel remembers the loadout picked in each Add Units card (by base name). The card keeps that loadout, its + button adds it and the row shows its points after the list re-renders.
+- A thumbnail that fails to load is swapped for the hatched empty box instead of leaving a gap.
+- The printout drops empty weapon keywords (some catalogue entries have ", ," in their keyword text). Print check v1.5: a 5-unit Enforcers list prints on one Letter page with no pictures.
