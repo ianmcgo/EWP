@@ -192,3 +192,16 @@ The header has a game selector (Epic Warpath, Firefight, Deadzone). The choice i
 ## Rules per game
 
 Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entry holds the rules data (`__RULES__` for Epic Warpath from `src/rules.json`, `__DZRULES__` for Deadzone from `src/deadzone_rules.json`, both injected by `src/build.py`), the intro line shown under the title, whether the Epic Warpath PDF and FAQ links appear (`ext`), and whether the Rules Reference sheet appears (`ref`). `loadRules()` rebuilds the reader's chapter list when the game changes. The Rules button is hidden for games with `rules: false` in `GAMES`. Deadzone's Rules button works before its army data exists, so the Deadzone reader is usable while the list builder is still a placeholder.
+
+## Wiki
+
+- `wiki.html` is one combined wiki for the Warpath universe, linked from the 📚 Wiki button next to the game selector. It does not link to outside sites.
+- `src/build.py` builds it from `src/wiki.tpl.html`, injecting `__DATA__` (Epic Warpath data with images), `__DZTEAMS__` (Deadzone factions and catalogue only), `__DZGLOSS__` (the `g` list from `src/deadzone_rules.json`) and `__WIKI_ARTICLES__` (`src/wiki_articles.json`).
+- Each article in `src/wiki_articles.json` has `title`, `slug`, `kind` (game, faction or lore), `ew` (Epic Warpath faction id or null), `dz` (Deadzone faction id or null) and `text`. Text is paragraphs split by blank lines; `## ` and `### ` start headings, `**x**` is bold and `_x_` is italic.
+- Routing is the URL hash: `wiki.html#asterians`. An empty hash shows the home page.
+- Faction articles show the lore, then the Epic Warpath nerve, faction rules and unit table (from `ew`), then the Deadzone unit table (from `dz`, one row per base unit with its loadout count).
+- The Epic Warpath article adds faction cards, the glossary and stratagems. The Deadzone article adds faction cards and the Deadzone glossary.
+- Lore comes from the Warpath Universe Wiki on Fandom (CC BY-SA), credited in plain text at the foot of each page. Faction pages are the scraped text with gallery, link and comment boilerplate removed. Warpath, Deadzone, Firefight, Star Saga, Council of Seven, Containment Protocol and The Nameless are condensed rewrites of their Fandom pages.
+- Fandom has no Veer-Myn page (404), so that article shows army data only. Epic Warpath and Firefight have no Fandom body text.
+- The shell cannot reach fandom.com; pages were fetched with Firecrawl. To refresh an article, scrape the page, clean it the same way and replace its `text`.
+- The old in-app wiki view (`__WIKI__` flag inside `app.html`) was removed.
