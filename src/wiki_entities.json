@@ -1651,7 +1651,7 @@
   "aliases": [
    "Gavriel Mandrak"
   ],
-  "text": "Gavriel Mandrake was the CEO of Romasko Holdings. His ambitions, together with an insignificant planet named TCx87653c, are where the Mandrake Rebellion began for the Marauders. The source text spells the name \"Mandrak e\", which is almost certainly a typo for Mandrake.",
+  "text": "Gavriel Mandrake was the CEO of Romasko Holdings. His ambitions, together with an insignificant planet named TCx87653c, are where the Mandrake Rebellion began for the Marauders. The source text spells the name \"Mandrak e\", which is almost certainly a typo for Mandrake.\n\nWarpath sourcebook: As CEO of Romasko Holdings he used secret alien funding to buy Orc contracts and named his new sector after himself, without knowing he was the Council's pawn.",
   "ew": null,
   "dz": null
  },
@@ -1710,7 +1710,7 @@
   "aliases": [
    "Mannerheim"
   ],
-  "text": "General Elias Mannerheim heads Enforcer High Command, to which the commander of every Enforcer battalion reports directly.",
+  "text": "General Elias Mannerheim heads Enforcer High Command, to which the commander of every Enforcer battalion reports directly.\n\nWarpath sourcebook: Formerly commander of the Sagittarius Second, where he destroyed a Forge Father Ward ship. He also commands the Orion Spur battalion and wants more Enforcers and more independence.",
   "ew": null,
   "dz": null
  },
@@ -1834,7 +1834,7 @@
   "aliases": [
    "Severin Roth"
   ],
-  "text": "Severin Roth is one of the known members of the Council of Seven.",
+  "text": "Severin Roth is one of the known members of the Council of Seven.\n\nWarpath sourcebook: His diary is one of the few records of Adriana: history may judge us as monsters, he wrote, but there was no other choice.",
   "ew": null,
   "dz": null
  },
@@ -1845,7 +1845,7 @@
   "aliases": [
    "Eskander Hurte"
   ],
-  "text": "Eskander Hurte is a known member of the Council of Seven, linked to the Tolvit-Hathway corporation.",
+  "text": "Eskander Hurte is a known member of the Council of Seven, linked to the Tolvit-Hathway corporation.\n\nWarpath sourcebook: Renegade Ichiban Troopers of Experiment 32.3 massacred his household. There are hints that he was secretly funding work near the Death Arc.",
   "ew": null,
   "dz": null
  },
@@ -1867,7 +1867,7 @@
   "aliases": [
    "Wrath"
   ],
-  "text": "Wrath is a rogue Judwan assassin. In 986 AE, while under Enforcer control, he killed a member of the Council of Seven, and he has since escaped. He also appears as a mercenary model in Deadzone.",
+  "text": "Wrath is a rogue Judwan assassin. In 986 AE, while under Enforcer control, he killed a member of the Council of Seven, and he has since escaped. He also appears as a mercenary model in Deadzone.\n\nWarpath sourcebook: He was taken from Pelgar as a child and conditioned. At his first demonstration he killed his targets and then everyone in sight, including a Councillor, and escaped the Black Site.",
   "ew": null,
   "dz": null
  },
@@ -1890,7 +1890,7 @@
   "aliases": [
    "Stik Krestursson"
   ],
-  "text": "Stik Krestursson is a Forge Lord who argued for a far less violent way to end the War of the Short Front, rather than wiping humanity out and wasting the resources that would be destroyed along with them.",
+  "text": "Stik Krestursson is a Forge Lord who argued for a far less violent way to end the War of the Short Front, rather than wiping humanity out and wasting the resources that would be destroyed along with them.\n\nWarpath sourcebook: At the Kret on Kurkuk he argued against using the Forge Stars as weapons and for treating humans as allies, and the Forge Fathers later signed peace on Stjarnseer. He said that in an infinite universe peace is the rarest commodity.",
   "ew": null,
   "dz": null
  },
@@ -1956,7 +1956,7 @@
   "aliases": [
    "Jesus Ortiz"
   ],
-  "text": "Jesus Ortiz invented DreadBall in 896 AE and heads the DreadBall Governing Body.",
+  "text": "Jesus Ortiz invented DreadBall in 896 AE and heads the DreadBall Governing Body.\n\nWarpath sourcebook: Head of the DGB for nearly fifty years thanks to regenics. He invented DreadBall in 896 AE, owns parts of a dozen teams, and critics tend to disappear.",
   "ew": null,
   "dz": null
  },
@@ -2087,9 +2087,10 @@
   "slug": "pollux-betrayal",
   "kind": "event",
   "aliases": [
-   "Pollux Betrayal"
+   "Pollux Betrayal",
+   "Pollux"
   ],
-  "text": "The Pollux Betrayal happened in the years before the GCPS was founded. Together with the extinction of the Mojat, it led to the New World Wars.",
+  "text": "The Pollux Betrayal happened in the years before the GCPS was founded. Together with the extinction of the Mojat, it led to the New World Wars.\n\nWarpath sourcebook: An AEO delegation met the Mojat in the Pollux system and was killed or taken. The Mojat were probably as frightened as the humans.",
   "ew": null,
   "dz": null
  },
@@ -2111,7 +2112,7 @@
   "aliases": [
    "war with the Mojat"
   ],
-  "text": "The war with the Mojat began in 73 BE, as humanity was leaving Old Earth, and ended with the Mojat made extinct.",
+  "text": "The war with the Mojat began in 73 BE, as humanity was leaving Old Earth, and ended with the Mojat made extinct.\n\nWarpath sourcebook: McKinley-driven fleets appeared in the Pollux system all at once and destroyed the Mojat in about a week, cracking their homeworld's mantle.",
   "ew": null,
   "dz": null
  },
@@ -2147,7 +2148,7 @@
    "353AE",
    "Spitzenner"
   ],
-  "text": "Spitzenner, in 353 AE, was the first recorded contact between humans and Forge Fathers, during the GCPS's Third Sphere expansion. Corporate settlers had moved onto what looked like an empty world, not knowing that the Strikkhamr clan already claimed it. (The GCPS timeline gives the date of first contact as 348 AE.) The killing of those settlers began the War of the Short Front.",
+  "text": "Spitzenner, in 353 AE, was the first recorded contact between humans and Forge Fathers, during the GCPS's Third Sphere expansion. Corporate settlers had moved onto what looked like an empty world, not knowing that the Strikkhamr clan already claimed it. (The GCPS timeline gives the date of first contact as 348 AE.) The killing of those settlers began the War of the Short Front.\n\nWarpath sourcebook: A Strikkhamr Ward ship found human settlers on GV-229/03, which they called Spitzenner. Only about 3,000 of 10,000 settlers were evacuated.",
   "ew": null,
   "dz": null
  },
@@ -2157,9 +2158,10 @@
   "kind": "event",
   "aliases": [
    "War of the Short Front",
-   "Short Front"
+   "Short Front",
+   "Phineas"
   ],
-  "text": "The War of the Short Front began when the Forge Fathers exterminated the human colonists on Spitzenner. More clans and corporations were dragged in as the dwarfs found human colonies on worlds they thought were theirs. Fleets were reduced to drifting hulks, armies were wiped out and planets were made uninhabitable. In the end Forge Lords such as Stik Krestursson pushed for a less destructive way to settle the conflict.",
+  "text": "The War of the Short Front began when the Forge Fathers exterminated the human colonists on Spitzenner. More clans and corporations were dragged in as the dwarfs found human colonies on worlds they thought were theirs. Fleets were reduced to drifting hulks, armies were wiped out and planets were made uninhabitable. In the end Forge Lords such as Stik Krestursson pushed for a less destructive way to settle the conflict.\n\nWarpath sourcebook: Fought for nearly ten years over five worlds around the star Phineas. General H. Torten broke the deadlock, and peace was signed on Stjarnseer.",
   "ew": null,
   "dz": null
  },
@@ -2203,9 +2205,10 @@
   "slug": "battle-for-nihil-rex",
   "kind": "event",
   "aliases": [
-   "Nihil Rex"
+   "Nihil Rex",
+   "Nihil Prime"
   ],
-  "text": "The Battle for Nihil Rex, after the Mandrake Rebellion, wiped out more than eighty percent of the Marauders alive at the time. The survivors were scattered in bands too small to be a threat, or hunted down by the Enforcers. They held no grudge against the GCPS, and they were too useful to exterminate.",
+  "text": "The Battle for Nihil Rex, after the Mandrake Rebellion, wiped out more than eighty percent of the Marauders alive at the time. The survivors were scattered in bands too small to be a threat, or hunted down by the Enforcers. They held no grudge against the GCPS, and they were too useful to exterminate.\n\nWarpath sourcebook: The Council baited the Marauders into the Nihil Rex system, then fired a ring of McKinley drives into its dying white dwarf star to make it go supernova, killing nearly all of them and over half the corporate forces.",
   "ew": null,
   "dz": null
  },
@@ -2365,7 +2368,7 @@
    "Silent Lands",
    "So-var uk-ulash"
   ],
-  "text": "The Death Arc is a region in the Fifth Sphere where the Plague was first encountered. The Asterians call it the Silent Lands, or So-var uk-ulash. It was once densely settled by Asterians and full of learning and art, until the Scourge tore through them and the Empire had to lay waste to its own infected worlds. The Asterians warned humanity not to disturb what lay there, and were ignored. The Tesseract now aims to drive humans out of the region and seal it off entirely.",
+  "text": "The Death Arc is a region in the Fifth Sphere where the Plague was first encountered. The Asterians call it the Silent Lands, or So-var uk-ulash. It was once densely settled by Asterians and full of learning and art, until the Scourge tore through them and the Empire had to lay waste to its own infected worlds. The Asterians warned humanity not to disturb what lay there, and were ignored. The Tesseract now aims to drive humans out of the region and seal it off entirely.\n\nWarpath sourcebook: The Council declared it off limits in 701 AE after secret Lu-Fan surveys and a meeting with Asterian Counsels, and guarded it first with Orc commandos and later the Enforcer Long Patrol.",
   "ew": null,
   "dz": null
  },
@@ -2374,9 +2377,10 @@
   "slug": "old-earth",
   "kind": "place",
   "aliases": [
-   "Old Earth"
+   "Old Earth",
+   "Sol"
   ],
-  "text": "Old Earth is the birthplace of humanity, in the Orion Arm. The Council of Seven was once known as the Council of Old Earth, and the war with the Mojat began as humanity left it in 73 BE.",
+  "text": "Old Earth is the birthplace of humanity, in the Orion Arm. The Council of Seven was once known as the Council of Old Earth, and the war with the Mojat began as humanity left it in 73 BE.\n\nWarpath sourcebook: Sol, humanity's home star, now holds only temples of the big religions and research stations.",
   "ew": null,
   "dz": null
  },
@@ -2413,9 +2417,10 @@
   "kind": "place",
   "aliases": [
    "Exham IV",
-   "Exham"
+   "Exham",
+   "Priory Station"
   ],
-  "text": "Exham IV saw a mass exodus of Veer-Myn and a major Forge Father campaign against them. When transmissions around the planet went silent, the final images from an Asterian Recon Unit were enough to stir the Asterians into action. Exham IV is also the name of a Deadzone expansion.",
+  "text": "Exham IV saw a mass exodus of Veer-Myn and a major Forge Father campaign against them. When transmissions around the planet went silent, the final images from an Asterian Recon Unit were enough to stir the Asterians into action. Exham IV is also the name of a Deadzone expansion.\n\nWarpath sourcebook: Priory Station there is a busy, profitable McKinley waypoint. A Containment Protocol was enforced on Exham IV in 989 AE.",
   "ew": null,
   "dz": null
  },
@@ -2448,7 +2453,7 @@
   "aliases": [
    "Soto"
   ],
-  "text": "The Soto sector was gripped by panic as world after world fell to the Plague after Parris. Half of all the Enforcers in the galaxy were sent there to stop it.",
+  "text": "The Soto sector was gripped by panic as world after world fell to the Plague after Parris. Half of all the Enforcers in the galaxy were sent there to stop it.\n\nWarpath sourcebook: After Parris fell, panic spread through Soto: refugee ships were destroyed, three planets were poisoned and half of all Enforcers were sent in before the outbreak was ended.",
   "ew": null,
   "dz": null
  },
@@ -2470,7 +2475,7 @@
   "aliases": [
    "Adriana"
   ],
-  "text": "Adriana was the first Plague outbreak linked to an alien artefact. The Containment Protocols were written in response to it.",
+  "text": "Adriana was the first Plague outbreak linked to an alien artefact. The Containment Protocols were written in response to it.\n\nWarpath sourcebook: Site of the first artefact outbreak. Everything on it was killed and it was erased from all records, which led to the Containment Protocols.",
   "ew": null,
   "dz": null
  },
@@ -2525,7 +2530,7 @@
   "aliases": [
    "Perestia"
   ],
-  "text": "Perestia is a prison planet. Mazon Labs drafts many of its Plague Victim test subjects from places like it.",
+  "text": "Perestia is a prison planet. Mazon Labs drafts many of its Plague Victim test subjects from places like it.\n\nWarpath sourcebook: The historian Julius Kareem is held in its Ultra-Sec prison.",
   "ew": null,
   "dz": null
  },
@@ -2537,7 +2542,7 @@
    "Niobe Prime",
    "Niobe"
   ],
-  "text": "Niobe Prime, in the Third Sphere, holds the Niobe Prime Correctional Complex, where the ringleaders of riots were sent. Inside agents there and in Corporation Central helped the early Rebellion spread its message.",
+  "text": "Niobe Prime, in the Third Sphere, holds the Niobe Prime Correctional Complex, where the ringleaders of riots were sent. Inside agents there and in Corporation Central helped the early Rebellion spread its message.\n\nWarpath sourcebook: Hundreds of prisoners escaped from Niobe in 895 AE, sowing the rebellion.",
   "ew": null,
   "dz": null
  },
@@ -2726,9 +2731,12 @@
    "Orcs",
    "Orc",
    "Gorans",
-   "Goran"
+   "Goran",
+   "Hulks",
+   "Hulk",
+   "Auxiliaries"
   ],
-  "text": "Orcs are the core of the Marauders. Gorans are the orcs native to Gora, and through common use the name now covers the species as a whole. They look brutish, with tough hide, sloping brows and big teeth, but they are cunning, learn fast and adapt their tactics to the enemy. Humans have always underestimated them.",
+  "text": "Orcs are the core of the Marauders. Gorans are the orcs native to Gora, and through common use the name now covers the species as a whole. They look brutish, with tough hide, sloping brows and big teeth, but they are cunning, learn fast and adapt their tactics to the enemy. Humans have always underestimated them.\n\nWarpath sourcebook: Hulks are giant Orcs able to flip a tank, and Auxiliaries are smaller, unmodified Orcs still living on Gora. Orcs appear to be immune to the Plague.",
   "ew": null,
   "dz": null
  },
@@ -2753,7 +2761,7 @@
    "Teratons",
    "Teraton"
   ],
-  "text": "Teratons were brought into the GCPS during the Fourth Sphere expansion. Many have suffered under corporate rule, and Teraton warriors fight for the Rebellion.",
+  "text": "Teratons were brought into the GCPS during the Fourth Sphere expansion. Many have suffered under corporate rule, and Teraton warriors fight for the Rebellion.\n\nWarpath sourcebook: Their chemical and electronic expertise sped up human genetic engineering in the Fourth Sphere.",
   "ew": null,
   "dz": null
  },
@@ -2786,7 +2794,7 @@
   "aliases": [
    "Judwan"
   ],
-  "text": "Judwan are the species of the assassin Wrath. Nolan, the Reb killed in the Rebs short story, was also a Judwan.",
+  "text": "Judwan are the species of the assassin Wrath. Nolan, the Reb killed in the Rebs short story, was also a Judwan.\n\nWarpath sourcebook: They follow the pacifist Mu'Shen'Wan, and many abducted young play DreadBall or serve the Rebs as medics.",
   "ew": null,
   "dz": null
  },
@@ -2797,7 +2805,7 @@
   "aliases": [
    "Chovar"
   ],
-  "text": "The Chovar were brought into the GCPS during the Fourth Sphere expansion.",
+  "text": "The Chovar were brought into the GCPS during the Fourth Sphere expansion.\n\nWarpath sourcebook: Discovered in 691 AE. They float in many atmospheres, are psychic, and witness contract signings; some are held captive in research \"mind-nets\".",
   "ew": null,
   "dz": null
  },
@@ -2861,9 +2869,10 @@
   "slug": "crystallans",
   "kind": "species",
   "aliases": [
-   "Crystallans"
+   "Crystallans",
+   "Crystallis"
   ],
-  "text": "The Crystallans have been hostile to the Forge Fathers since an incident that destroyed their home planet.",
+  "text": "The Crystallans have been hostile to the Forge Fathers since an incident that destroyed their home planet.\n\nWarpath sourcebook: Their world Crystallis was being mined by the Forge Fathers when they fired the Phase Flare, a power machine the Ada-Lorana had given them. It drove the Dwarfs off but destroyed the planet. Survivors live fused into its shards and want revenge on both.",
   "ew": null,
   "dz": null
  },
@@ -2952,6 +2961,1169 @@
    "Craxis lurcher"
   ],
   "text": "The Craxis lurcher is a winged beast from Craxis III, where Ka'la Lightstar once fought one.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Isla McKinley",
+  "slug": "isla-mckinley",
+  "kind": "person",
+  "aliases": [
+   "Isla McKinley"
+  ],
+  "text": "Inventor of the McKinley drive. A dust miner's daughter from Callisto Major, she was given a professorship at Jupiter Technical University at sixteen. She built the drive for the war against the Mojat and vanished at 34 while testing a slingshot version of it. See The McKinley Drive.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Julius Kareem",
+  "slug": "julius-kareem",
+  "kind": "person",
+  "aliases": [
+   "Julius Kareem",
+   "Kareem"
+  ],
+  "text": "Historian who wrote \"The Beginning of Progress\", a twelve-part history of the GCPS paid for by the Council of Seven. An unpublished thirteenth part, written as prisoner AB-4556231-DB on Perestia, warns that the Council is hiding the Plague. See History of the GCPS.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Blaine",
+  "slug": "blaine",
+  "kind": "person",
+  "aliases": [
+   "Blaine"
+  ],
+  "text": "A mysterious go-between, not human, used by the original group of seven. Blaine walked into a Romasko Holdings board meeting past every alarm and offered unlimited funds, then vanished when the money stopped, setting off the Mandrake Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Holt Starmaker",
+  "slug": "holt-starmaker",
+  "kind": "person",
+  "aliases": [
+   "Holt Starmaker"
+  ],
+  "text": "Head of the Starmaker Corporation since his parents died, officially killed by Zeppelin sharks off Harmony IV. He bought the arms maker Gersher Peace Inc. and used its weapons to take the worlds around Harmony IV. He is courting Marissa von Drakenhof, a match that could bring him a seat on the Council.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Marissa von Drakenhof",
+  "slug": "marissa-von-drakenhof",
+  "kind": "person",
+  "aliases": [
+   "Marissa von Drakenhof"
+  ],
+  "text": "Heir of a heavily armed family courted by Holt Starmaker. A marriage would greatly strengthen his bid for power.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dr Chaved",
+  "slug": "dr-chaved",
+  "kind": "person",
+  "aliases": [
+   "Dr Chaved",
+   "Chaved"
+  ],
+  "text": "Head of the Council Protection Agency. Nobody who has met the Doctor can say whether Chaved is male or female. Chaved has great influence over the Council and perhaps over which corporations win its seats.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Captain Shaaw Tlaa",
+  "slug": "captain-shaaw-tlaa",
+  "kind": "person",
+  "aliases": [
+   "Shaaw Tlaa",
+   "Captain Tlaa"
+  ],
+  "text": "Enforcer commander of the Black Company (ID BL0101), which hunts Marauder warbands. She claims to have fought in the Mandrake Wars, which would make her at least 180 years old and possibly the oldest Enforcer alive.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Captain Bach Chaval",
+  "slug": "captain-bach-chaval",
+  "kind": "person",
+  "aliases": [
+   "Bach Chaval"
+  ],
+  "text": "Enforcer of the 3rd Strike Force, Scutum-Centaurus Battalion (ID SC12-89-1), quoted on directing force rather than using more of it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sergeant Howlett",
+  "slug": "sergeant-howlett",
+  "kind": "person",
+  "aliases": [
+   "Sergeant Howlett"
+  ],
+  "text": "Enforcer of the 14th Expeditionary Force, Long Patrol (ID LO76-16-6), quoted saying Enforcers are for when breaking the enemy without a fight has failed.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "General H. Torten",
+  "slug": "general-h-torten",
+  "kind": "person",
+  "aliases": [
+   "Torten",
+   "General Torten"
+  ],
+  "text": "Corporate commander-in-chief on the Short Front. His aggressive officers and new anti-grav tanks broke the deadlock against the Forge Fathers, and he later played a part in the Enforcer programme. He held that morality is a luxury war cannot afford.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Lord Steen Strikkhamr",
+  "slug": "lord-steen-strikkhamr",
+  "kind": "person",
+  "aliases": [
+   "Steen Strikkhamr"
+  ],
+  "text": "Forge Lord who, at the Kret on Kurkuk, demanded more war against humanity and even an invasion of the GCPS.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Terq ul-Ihaq",
+  "slug": "terq-ul-ihaq",
+  "kind": "person",
+  "aliases": [
+   "Terq ul-Ihaq"
+  ],
+  "text": "Adviser to Lord Steen Strikkhamr. He proposed turning the Forge Stars into a weapon against the humans of the Short Front, and was overruled.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Lord Akfrit Magmakkr",
+  "slug": "lord-akfrit-magmakkr",
+  "kind": "person",
+  "aliases": [
+   "Akfrit Magmakkr",
+   "Akfrit"
+  ],
+  "text": "Lord of the powerful Magmakkr clan. He won the War of the Two Kings in the Merrik cluster and drove back a Goran invasion after the Mandrake Rebellion. He may want to become Great King.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Neels Hrufsson",
+  "slug": "neels-hrufsson",
+  "kind": "person",
+  "aliases": [
+   "Neels Hrufsson"
+  ],
+  "text": "Young lord, at 110, of the nomadic Brotherhood of Frost. He wants to end its feud with the Magmakkrs and win back homeworlds for its three families.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Suven Born Harkkolmen",
+  "slug": "suven-born-harkkolmen",
+  "kind": "person",
+  "aliases": [
+   "Suven Born Harkkolmen",
+   "Suven"
+  ],
+  "text": "Leading lord of the Harkkolmen clan, grown rich by supplying arms and Enforcer armour to the GCPS.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Maggnus Krestursson",
+  "slug": "maggnus-krestursson",
+  "kind": "person",
+  "aliases": [
+   "Maggnus Krestursson"
+  ],
+  "text": "Forge Father of the Krestursson clan, killed on Hellview in 984 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Cadmeyer Grace",
+  "slug": "cadmeyer-grace",
+  "kind": "person",
+  "aliases": [
+   "Cadmeyer Grace"
+  ],
+  "text": "Patriarch of House Grace. He defied the Council's ban and sent three fleets into the Death Arc; they came back as the Plague. He was tried in the core and executed for treason.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Colonel A.Q. Niro-Faysal",
+  "slug": "colonel-a-q-niro-faysal",
+  "kind": "person",
+  "aliases": [
+   "Niro-Faysal"
+  ],
+  "text": "Enforcer commander who saved the Long Patrol when House Grace's infected fleets attacked. He regrouped the scattered ships and broke up the Plague fleet.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dr Gail Simmonds",
+  "slug": "dr-gail-simmonds",
+  "kind": "person",
+  "aliases": [
+   "Gail Simmonds",
+   "Simmonds"
+  ],
+  "text": "Scientist infected on Nexus Psi who kept her mind and gained control over other Plague mutants. She had a fortress built in Rieker City and may have made a sub-space transmitter; rumour says she has escaped.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Slobodan Chovyek",
+  "slug": "slobodan-chovyek",
+  "kind": "person",
+  "aliases": [
+   "Slobodan Chovyek",
+   "The Survivor"
+  ],
+  "text": "Plague victim known as the Survivor, who kept his mind and is said to be looking for a cure, though he has killed many.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Subject 901",
+  "slug": "subject-901",
+  "kind": "person",
+  "aliases": [
+   "Subject 901",
+   "Stelson Wire"
+  ],
+  "text": "Stelson Wire, a Plague victim who keeps some self-control and is linked to Plague attacks across the galaxy.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Aqissiaq",
+  "slug": "aqissiaq",
+  "kind": "person",
+  "aliases": [
+   "Aqissiaq"
+  ],
+  "text": "A Sphyr warrior infected by the Plague who still shows signs of thought and self-control.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dr Yoshio Ikeda",
+  "slug": "dr-yoshio-ikeda",
+  "kind": "person",
+  "aliases": [
+   "Yoshio Ikeda"
+  ],
+  "text": "Lu-Fan Conglomerate scientist who suggests that Plague Aberrations may resemble the Plague's original makers.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Professor Dennis Hide",
+  "slug": "professor-dennis-hide",
+  "kind": "person",
+  "aliases": [
+   "Dennis Hide"
+  ],
+  "text": "ETCU scientist at the Black Site called The Rock who studied Plague samples from Subar's World. He concluded it is a new form of life built to defeat every species.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Han'o Var",
+  "slug": "han-o-var",
+  "kind": "person",
+  "aliases": [
+   "Han'o Var",
+   "Han’o Var"
+  ],
+  "text": "Sho'senn pilot in a sourcebook story who flicks her mind between several Marionettes from her pod on a command ship.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Tui Hu Shu'u'ulak",
+  "slug": "tui-hu-shu-u-ulak",
+  "kind": "person",
+  "aliases": [
+   "Tui Hu Shu'u'ulak"
+  ],
+  "text": "One of the senior triad of the Golden Rose Clade. He argues the Clade should leave the Silent Lands and seize territory to hunt Asteria's enemies.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Taris mer'Rath",
+  "slug": "taris-mer-rath",
+  "kind": "person",
+  "aliases": [
+   "Taris mer'Rath"
+  ],
+  "text": "Kalyshi philosopher who warned that the machines Asterians built to guide them might trip them up.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "An'ai Nas",
+  "slug": "an-ai-nas",
+  "kind": "person",
+  "aliases": [
+   "An'ai Nas",
+   "An’ai Nas"
+  ],
+  "text": "Asterian sculptor whose singing, glowing works are prized in the GCPS. Humans clapped, whooped and touched one at a diplomatic event and ruined it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Prince Celysh",
+  "slug": "prince-celysh",
+  "kind": "person",
+  "aliases": [
+   "Celysh"
+  ],
+  "text": "Exiled Teraton prince who quietly supports, and may fight alongside, the Rebs.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "The Teraton Empress",
+  "slug": "the-teraton-empress",
+  "kind": "person",
+  "aliases": [
+   "Teraton Empress"
+  ],
+  "text": "Ancient ruler of the Teratons. Tricked and occupied by the GCPS, she avoids an uprising that could wipe out her people and plays a long game.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Manu Tuuta",
+  "slug": "manu-tuuta",
+  "kind": "person",
+  "aliases": [
+   "Manu Tuuta"
+  ],
+  "text": "Flight Lieutenant leading the Striking Atuas, the Hornet squadron that Mac Rees Mining hires out. Troops trust him to land them safely.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Captain Orokk",
+  "slug": "captain-orokk",
+  "kind": "person",
+  "aliases": [
+   "Orokk"
+  ],
+  "text": "Leader of the Cygni Crew Marauder mercenary company: you name the job, he names the price.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Guhr'hauk",
+  "slug": "guhr-hauk",
+  "kind": "person",
+  "aliases": [
+   "Guhr'hauk"
+  ],
+  "text": "Orc general who attacked the Sekk system in 985 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Shisako Mas",
+  "slug": "shisako-mas",
+  "kind": "person",
+  "aliases": [
+   "Shisako Mas"
+  ],
+  "text": "Defeated at the Gerekas Plateau in 951 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Two-Toes",
+  "slug": "two-toes",
+  "kind": "person",
+  "aliases": [
+   "Two-Toes"
+  ],
+  "text": "Veer-myn Nightcrawler in a sourcebook story who stowed away on the colony ship Arcturus and hunts the colonists once the nest lands.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "The Piper",
+  "slug": "the-piper",
+  "kind": "person",
+  "aliases": [
+   "the Piper"
+  ],
+  "text": "A wandering Veer-myn seen fighting in places thousands of light years apart, evidence that Veer-myn travel deliberately.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Hacker",
+  "slug": "hacker",
+  "kind": "person",
+  "aliases": [
+   "Half-Tail",
+   "HalfTail"
+  ],
+  "text": "A Veer-myn saboteur, called Half-Tail by corporate troops, seen in conflicts across the galaxy.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Chaise Jaustin",
+  "slug": "chaise-jaustin",
+  "kind": "person",
+  "aliases": [
+   "Chaise Jaustin"
+  ],
+  "text": "Second mate of the Jindal Manjula who sent its last message before sealing himself in his quarters. He was never found.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Forsberg",
+  "slug": "forsberg",
+  "kind": "person",
+  "aliases": [
+   "Forsberg"
+  ],
+  "text": "Marine in a sourcebook story who makes a last stand as Veer-myn swarm down the walls of a town square.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dunn",
+  "slug": "dunn",
+  "kind": "person",
+  "aliases": [
+   "Dunn"
+  ],
+  "text": "Enforcer melee expert in a sourcebook story, the last of his squad, killed by an Orc with a Hrunka blade.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sergeant Delga",
+  "slug": "sergeant-delga",
+  "kind": "person",
+  "aliases": [
+   "Delga"
+  ],
+  "text": "Veteran Marine sergeant in the sourcebook story \"Overtime\".",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "McCabe",
+  "slug": "mccabe",
+  "kind": "person",
+  "aliases": [
+   "McCabe"
+  ],
+  "text": "Young Marine in \"Overtime\" who jokes about earning overtime on a hot drop.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "James van der Steen",
+  "slug": "james-van-der-steen",
+  "kind": "person",
+  "aliases": [
+   "van der Steen"
+  ],
+  "text": "ETCU senior analyst who examined a Veer-myn spray gun from Govin Mining 012 and found that the nest had used the miners to test its weapons.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Karma",
+  "slug": "karma",
+  "kind": "person",
+  "aliases": [],
+  "text": "A data-activist who hijacks local news feeds. Karma leaked footage of the Plague on New Parris. Others like her go by Solo and Ghost.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Gulab-rgh'tk",
+  "slug": "gulab-rgh-tk",
+  "kind": "person",
+  "aliases": [
+   "Gulab-rgh'tk"
+  ],
+  "text": "A DreadBall player from the Nameless Federation.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Re-echk'th Kk-k'rrrk-k",
+  "slug": "re-echk-th-kk-k-rrrk-k",
+  "kind": "person",
+  "aliases": [
+   "Re-echk'th Kk-k'rrrk-k"
+  ],
+  "text": "A DreadBall player from the Nameless Federation.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Callisto Major",
+  "slug": "callisto-major",
+  "kind": "place",
+  "aliases": [
+   "Callisto Major"
+  ],
+  "text": "Jovian mining station, birthplace of Isla McKinley.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Tranquillity",
+  "slug": "tranquillity",
+  "kind": "place",
+  "aliases": [
+   "Tranquillity"
+  ],
+  "text": "Third Sphere world lost in the Mandrake Rebellion. An untested gas meant for Orcs leaked into the Ichiban Troopers' suits and turned them mindless. The Council still bars all travel there.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Anteaus VIII",
+  "slug": "anteaus-viii",
+  "kind": "place",
+  "aliases": [
+   "Anteaus VIII"
+  ],
+  "text": "Romasko farming world with 15,000 Orc troops that went silent early in the Mandrake Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Hellview",
+  "slug": "hellview",
+  "kind": "place",
+  "aliases": [
+   "Hellview",
+   "Stjarnseer"
+  ],
+  "text": "Once Stjarnseer, where the peace ending the War of the Short Front was signed. Decades of war have blasted it and earned it its new name. Maggnus Krestursson died there in 984 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Kurkuk",
+  "slug": "kurkuk",
+  "kind": "place",
+  "aliases": [
+   "Kurkuk"
+  ],
+  "text": "Forge Father world where fifteen clan lords held the emergency Kret that led to peace on the Short Front.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Harmony IV",
+  "slug": "harmony-iv",
+  "kind": "place",
+  "aliases": [
+   "Harmony IV"
+  ],
+  "text": "Homeworld of the Starmaker Corporation, on the eastern rim of the GCPS. Zeppelin sharks swim off its coast.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pelgar",
+  "slug": "pelgar",
+  "kind": "place",
+  "aliases": [
+   "Pelgar",
+   "Judang Mountain"
+  ],
+  "text": "Judwan homeworld. Minerals were found under Judang Mountain, its holiest site, and the GCPS took them and many Judwan young; the Judwan were removed from Pelgar in 948 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Cho",
+  "slug": "cho",
+  "kind": "place",
+  "aliases": [
+   "Cho"
+  ],
+  "text": "Gas giant home of the Chovar.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Zaigor",
+  "slug": "zaigor",
+  "kind": "place",
+  "aliases": [
+   "Zaigor"
+  ],
+  "text": "Third Sphere system known for its industrial powerhouses.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Udio",
+  "slug": "udio",
+  "kind": "place",
+  "aliases": [
+   "Udio"
+  ],
+  "text": "Third Sphere trading hub.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Alonely",
+  "slug": "alonely",
+  "kind": "place",
+  "aliases": [
+   "Alonely"
+  ],
+  "text": "Third Sphere retreat known for its karmic retreat; not very profitable but influential.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Hope",
+  "slug": "hope",
+  "kind": "place",
+  "aliases": [
+   "Newman Argo"
+  ],
+  "text": "Site of the Newman Argo disaster in 157 AE, early in the Second Sphere expansion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "New Czechia",
+  "slug": "new-czechia",
+  "kind": "place",
+  "aliases": [
+   "New Czechia"
+  ],
+  "text": "Backwater world chosen as the GCPS's first Black Site, where Lu-Fan's Death Arc scientists were held under Enforcer guard.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "The Rock",
+  "slug": "the-rock",
+  "kind": "place",
+  "aliases": [],
+  "text": "ETCU Black Site in the Stratford Sector, one of five allowed to hold Plague samples.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Cold Harbour",
+  "slug": "cold-harbour",
+  "kind": "place",
+  "aliases": [
+   "Cold Harbour"
+  ],
+  "text": "Relay colony near Asterian space, abandoned after relations with Asteria cooled. Smugglers and a large Veer-myn nest guided by a Tangle now share it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Vesperus Sector",
+  "slug": "vesperus-sector",
+  "kind": "place",
+  "aliases": [
+   "Vesperus"
+  ],
+  "text": "Industrial sector in the galactic north-east with a thriving Veer-myn nest ruled by three Brood Mother sisters.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Terrus",
+  "slug": "terrus",
+  "kind": "place",
+  "aliases": [
+   "Terrus",
+   "Semarite"
+  ],
+  "text": "Planet in the Semarite system. A Veer-myn nest set its two leaseholders, ADP Power and Samarand Ventures, against each other until both were driven off. The nest now owns it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Rzeszow",
+  "slug": "rzeszow",
+  "kind": "place",
+  "aliases": [
+   "Rzeszow"
+  ],
+  "text": "System whose gas-mining platforms were the site of the first Night Terror sighting.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Saren's World",
+  "slug": "saren-s-world",
+  "kind": "place",
+  "aliases": [
+   "Saren's World",
+   "Saren’s World"
+  ],
+  "text": "Colony struck by a weeping sickness blamed on Veer-myn Maligni.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Spree's Bounty",
+  "slug": "spree-s-bounty",
+  "kind": "place",
+  "aliases": [
+   "Spree's Bounty",
+   "Spree’s Bounty"
+  ],
+  "text": "Colony where Veer-myn Creepers downed a wing of Hornets and a Tangle drove defenders mad.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Ekfritt Point",
+  "slug": "ekfritt-point",
+  "kind": "place",
+  "aliases": [
+   "Ekfritt Point"
+  ],
+  "text": "Forge Father position overrun when Veer-myn tunnellers surfaced inside a Sturnhammer laager.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Wreak's Hill",
+  "slug": "wreak-s-hill",
+  "kind": "place",
+  "aliases": [
+   "Wreak's Hill",
+   "Wreak’s Hill"
+  ],
+  "text": "Battle site where a Veer-myn tunneller was captured and found to run on a home-made chemical engine.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Stampers Paradise",
+  "slug": "stampers-paradise",
+  "kind": "place",
+  "aliases": [
+   "Stampers Paradise"
+  ],
+  "text": "World where a Forge Father prospecting team met the first known Plague Aberration and lost seven of ten Dwarfs.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Subar's World",
+  "slug": "subar-s-world",
+  "kind": "place",
+  "aliases": [
+   "Subar's World",
+   "Subar’s World"
+  ],
+  "text": "Source of the Plague samples studied by Professor Dennis Hide.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Beta Zero Two",
+  "slug": "beta-zero-two",
+  "kind": "place",
+  "aliases": [
+   "Beta Zero Two"
+  ],
+  "text": "Infected world whose Plague artefact, nearly a metre long and carved like cuneiform, is the largest recovered.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Spire 60",
+  "slug": "spire-60",
+  "kind": "place",
+  "aliases": [
+   "Spire 60"
+  ],
+  "text": "Fortified mining city taken in an afternoon by the Perseus South 10th Enforcers using prototype GR75 Striders, proving Striders' worth.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "The Hexagon",
+  "slug": "the-hexagon",
+  "kind": "place",
+  "aliases": [
+   "Hexagon"
+  ],
+  "text": "Wormhole region discovered in 901 AE. The Koris were confirmed there in 903 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Merrik Cluster",
+  "slug": "merrik-cluster",
+  "kind": "place",
+  "aliases": [
+   "Merrik"
+  ],
+  "text": "Where Akfrit Magmakkr won the War of the Two Kings and drove out three rival clans.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Burges Asteroid Field",
+  "slug": "burges-asteroid-field",
+  "kind": "place",
+  "aliases": [
+   "Burges"
+  ],
+  "text": "Where the Selmer & Frin fleet tried to slip past the Death Arc blockade and was destroyed by Orcs.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sushima Point",
+  "slug": "sushima-point",
+  "kind": "place",
+  "aliases": [
+   "Sushima"
+  ],
+  "text": "Military McKinley drop point where the Battle of Sushima Night was fought.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pleiades",
+  "slug": "pleiades",
+  "kind": "place",
+  "aliases": [
+   "Pleiades"
+  ],
+  "text": "Cluster linked to criminal syndicates. An old marine who claims to have survived the Zloveshy Vassily drinks in the Pan's Jars bar there.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Bovan",
+  "slug": "bovan",
+  "kind": "place",
+  "aliases": [
+   "Bovan"
+  ],
+  "text": "GasPro's early Fourth Sphere world, sacked by its own Orc garrison in the Mandrake Rebellion. The sourcebook gives its population as both 10 million and 500 million.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sekk",
+  "slug": "sekk",
+  "kind": "place",
+  "aliases": [
+   "Sekk"
+  ],
+  "text": "System attacked by the Orc general Guhr'hauk in 985 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Gerekas Plateau",
+  "slug": "gerekas-plateau",
+  "kind": "place",
+  "aliases": [
+   "Gerekas"
+  ],
+  "text": "Where Shisako Mas was defeated in 951 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Homunculus Nebula",
+  "slug": "homunculus-nebula",
+  "kind": "place",
+  "aliases": [
+   "Homunculus"
+  ],
+  "text": "Its shipyard was destroyed in 982 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "SP433/05",
+  "slug": "sp433-05",
+  "kind": "place",
+  "aliases": [
+   "SP433/05"
+  ],
+  "text": "Colony found destroyed in 906 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Canaan",
+  "slug": "canaan",
+  "kind": "place",
+  "aliases": [
+   "Canaan",
+   "Black Gate"
+  ],
+  "text": "Near the Black Gate, scene of the Battle of the Black Gate in 904 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Ada-Lorana",
+  "slug": "ada-lorana",
+  "kind": "species",
+  "aliases": [
+   "Ada-Lorana"
+  ],
+  "text": "Beings of pure energy who can control their state and phase through walls. They acted as peacekeepers long before humanity reached the stars. Their GCPS Taskforce gathers evidence against the GCPS's leaders, partly through DreadBall players. They also gave the Crystallans the Phase Flare.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Koris",
+  "slug": "koris",
+  "kind": "species",
+  "aliases": [
+   "Koris"
+  ],
+  "text": "Alien race met in the Hexagon wormhole region to the galactic east. A Koris eye was grafted into the first Ichiban Troopers; it rejected its hosts and drove them mad.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Murakkir",
+  "slug": "murakkir",
+  "kind": "species",
+  "aliases": [
+   "Murakkir",
+   "Sons of the Dark Star"
+  ],
+  "text": "Dwarfs who live among the black holes at the galaxy's centre. They look identical to Forge Fathers, prefer influence to wealth, and some live secretly in the GCPS as traders and spies.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Prax",
+  "slug": "prax",
+  "kind": "species",
+  "aliases": [
+   "Prax"
+  ],
+  "text": "One of the few races older and stranger than the Asterians. GCPS analysts suspect a link between them and the origin of the Scourge.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Corcorans",
+  "slug": "corcorans",
+  "kind": "species",
+  "aliases": [
+   "Corcorans"
+  ],
+  "text": "Alien race that refused incorporation and was beaten by Goran troops under human officers.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Bagnus",
+  "slug": "bagnus",
+  "kind": "species",
+  "aliases": [
+   "Bagnus"
+  ],
+  "text": "Alien race that refused incorporation and was beaten by Goran troops under human officers.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Munchubentu Alpha Simians",
+  "slug": "munchubentu-alpha-simians",
+  "kind": "species",
+  "aliases": [
+   "Munchubentu"
+  ],
+  "text": "Alien guerrillas employed by the Reiker Corporation.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Tangle",
+  "slug": "tangle",
+  "kind": "species",
+  "aliases": [
+   "Tangle",
+   "Tangles"
+  ],
+  "text": "A rare Veer-myn birth: three to ten small white pups fused at the tail and blinded by the Maligni. Its psychic screams can drive a nest into a frenzy or an enemy insane, and some can see the future. The Council pays well for a live one.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Zeppelin sharks",
+  "slug": "zeppelin-sharks",
+  "kind": "species",
+  "aliases": [
+   "Zeppelin sharks"
+  ],
+  "text": "Sea creatures of Harmony IV, officially blamed for the deaths of Holt Starmaker's parents.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Battle of Sushima Night",
+  "slug": "battle-of-sushima-night",
+  "kind": "event",
+  "aliases": [
+   "Sushima Night"
+  ],
+  "text": "The first battle of the Ichiban Troopers. Their convoy dropped out of McKinley space beside a Marauder black hulk and they took it by boarding, though some then killed their own Marines.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sacking of Bovan",
+  "slug": "sacking-of-bovan",
+  "kind": "event",
+  "aliases": [
+   "Sacking of Bovan"
+  ],
+  "text": "Massacre of Bovan's people by its own Orc garrison, far from the Mandrake sector, which spread the rebellion across the Fourth Sphere and made corporations turn on their Orcs.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Newman Argo disaster",
+  "slug": "newman-argo-disaster",
+  "kind": "event",
+  "aliases": [
+   "Newman Argo disaster"
+  ],
+  "text": "Disaster at Hope in 157 AE, early in the Second Sphere expansion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Loss of the Jindal Manjula",
+  "slug": "loss-of-the-jindal-manjula",
+  "kind": "event",
+  "aliases": [
+   "Jindal Manjula",
+   "Jindal Majula"
+  ],
+  "text": "In 401 AE the Singh Corporation tanker Jindal Manjula reported Veer-myn trouble, then went silent. Found a year later empty, with three chemical tanks gone, it forced the GCPS to admit Veer-myn were dangerous.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "House Grace expedition",
+  "slug": "house-grace-expedition",
+  "kind": "event",
+  "aliases": [
+   "House Grace"
+  ],
+  "text": "In 845 AE House Grace sent three fleets into the forbidden Death Arc. In 891 AE they came back infected and attacked the Long Patrol, the first Plague assault.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Tamar War",
+  "slug": "tamar-war",
+  "kind": "event",
+  "aliases": [
+   "Tamar War"
+  ],
+  "text": "War that began in 898 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Battle of the Black Gate",
+  "slug": "battle-of-the-black-gate",
+  "kind": "event",
+  "aliases": [
+   "Battle of the Black Gate"
+  ],
+  "text": "Battle fought near Canaan in 904 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Trotanic Wars",
+  "slug": "trotanic-wars",
+  "kind": "event",
+  "aliases": [
+   "Trotanic Wars"
+  ],
+  "text": "Wars of 983 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Carver blockade of Gora",
+  "slug": "carver-blockade-of-gora",
+  "kind": "event",
+  "aliases": [
+   "Gora Non-Interference Act"
+  ],
+  "text": "In 920 AE Carver Inc. blockaded Gora to charge Marauders tolls. Every Orc with a ship came home, destroyed the blockade and killed Carver's ground troops. The Gora Non-Interference Act of 923 AE followed.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "War of the Two Kings",
+  "slug": "war-of-the-two-kings",
+  "kind": "event",
+  "aliases": [
+   "War of the Two Kings"
+  ],
+  "text": "Forge Father war in which Akfrit Magmakkr drove three clans out of the Merrik cluster.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Experiment 32.3",
+  "slug": "experiment-32-3",
+  "kind": "event",
+  "aliases": [
+   "Experiment 32.3"
+  ],
+  "text": "Ichiban test of more individual Enforcers. The subjects went renegade and massacred Councillor Eskander Hurte's household, and the project was buried.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Execution of the rebels",
+  "slug": "execution-of-the-rebels",
+  "kind": "event",
+  "aliases": [
+   "931 AE"
+  ],
+  "text": "In 931 AE Enforcers executed thousands of rebels.",
   "ew": null,
   "dz": null
  }
