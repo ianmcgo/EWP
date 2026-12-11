@@ -40,6 +40,15 @@ for fid, units in dz_teams.get('catalogue', {}).items():
             u['img'] = url
             n_dz += 1
 print('deadzone images attached:', n_dz)
+dz_dice = json.load(open(os.path.join(base_dir, 'dz_dice.json'), encoding='utf-8'))
+def dz_dice_uri(rel):
+    with open(os.path.join(base_dir, '..', 'images', 'dice', rel), 'rb') as f:
+        return 'data:image/png;base64,' + base64.b64encode(f.read()).decode('ascii')
+for fc in dz_dice['faces']:
+    fc['img'] = dz_dice_uri(fc['img'])
+for fid, fs in dz_dice['factions'].items():
+    fs['img'] = {k: dz_dice_uri(v) for k, v in fs.get('img', {}).items()}
+html = html.replace('__DZDICE__', json.dumps(dz_dice, ensure_ascii=False, separators=(',', ':')))
 html = html.replace('__DZTEAMS__', json.dumps(dz_teams, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 import datetime
 ver = json.load(open(os.path.join(base_dir, 'version.json')))

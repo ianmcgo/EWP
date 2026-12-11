@@ -1,0 +1,12 @@
+{
+  "faces": [
+    {"id": "model", "label": "+1 Model", "rule": "+1 Model", "img": "generic/model.png"},
+    {"id": "dice", "label": "Dice Symbol", "rule": "Dice Symbol", "img": "generic/dice.png"},
+    {"id": "move", "label": "Move", "rule": "Advance", "img": "generic/move.png"},
+    {"id": "shoot", "label": "Shoot", "rule": "Shoot", "img": "generic/shoot.png"},
+    {"id": "fight", "label": "Fight", "rule": "Assault", "img": "generic/fight.png"},
+    {"id": "splat", "label": "Mantic Splat!", "rule": "Special Order", "img": "generic/splat.png"}
+  ],
+  "generic": {"name": "Standard", "body": "#f4f4f1", "ink": "#111111"},
+  "factions": {}
+}
