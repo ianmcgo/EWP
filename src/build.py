@@ -63,6 +63,9 @@ wiki = open(os.path.join(base_dir, 'wiki.tpl.html'), encoding='utf-8').read()
 articles = json.load(open(os.path.join(base_dir, 'wiki_articles.json'), encoding='utf-8'))
 entities = json.load(open(os.path.join(base_dir, 'wiki_entities.json'), encoding='utf-8'))
 articles = articles + entities
+missing_src = [x['slug'] for x in articles if not x.get('src')]
+if missing_src:
+    raise SystemExit('wiki pages without src: ' + ', '.join(missing_src))
 def js(v):
     return json.dumps(v, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 wiki = wiki.replace('__DATA__', js(data))
