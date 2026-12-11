@@ -413,6 +413,30 @@ body.noscroll{overflow:hidden}
 .lc.cmd{color:#111}.lc.cmd.Black{background:#151515;color:#eee;border-color:#444}.lc.cmd.Orange{background:#e8641e;border-color:#e8641e}.lc.cmd.Green{background:#7ccf3a;border-color:#7ccf3a}
 .lc.cmd.rr{box-shadow:0 0 0 2px var(--fac)}
 .lc.tap{cursor:pointer;transform:scale(1.08)}
+.dmenu.dz2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dzf{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:9px;background:var(--body);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25);flex:none}
+.dzf i{display:block;width:78%;height:78%;background:var(--ink);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.dzf.big{width:56px;height:56px;border-radius:11px}
+.dzf.sm{width:30px;height:30px;border-radius:6px}
+.dzf.lcz{width:26px;height:26px;border-radius:5px}
+.dzf.lcz.rr{box-shadow:0 0 0 2px var(--fac)}
+.lc.lrr{box-shadow:0 0 0 2px var(--fac) inset}
+.dzrow{display:flex;flex-wrap:wrap;gap:8px}
+.dzt{display:flex;flex-direction:column;align-items:center;gap:4px;width:82px;padding:8px 4px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);cursor:pointer}
+.dzt .dzf{width:52px;height:52px}
+.dzt small{font-size:11px;line-height:1.15;text-align:center}
+.dzt.sel{border-color:var(--fac);box-shadow:0 0 0 2px var(--fac)}
+.dzt.rr .dzf{box-shadow:0 0 0 2px var(--fac)}
+.dzt.sp{opacity:.35}
+.dzt.sp small{text-decoration:line-through}
+.dzrules{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.dzrules details{border:1px solid var(--line);border-radius:9px;background:var(--panel2);padding:6px 10px}
+.dzrules summary{display:flex;align-items:center;justify-content:flex-start;gap:8px;cursor:pointer;list-style:none;text-align:left}
+.dzrules summary>span:last-child{margin-left:auto;color:var(--muted)}
+.dzrules p{margin:6px 0 2px;font-size:14px;line-height:1.45}
+.dzkey{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+.dzkey div{display:flex;align-items:center;gap:8px;font-size:14px}
+.dzkey span{color:var(--dim);font-size:12px}
 .lc.tg{gap:3px;grid-auto-flow:column;color:var(--text);padding:0 6px}
 .lc.tg i{font-style:normal;font-size:10px;color:var(--fac);display:inline-block}
 @media (max-width:1100px){.dmenu{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -2186,7 +2210,7 @@ if (dice.sound === undefined) dice.sound = true;
 const saveDice = () => store(false, "ewp_dice_v2", JSON.stringify({n: dice.n, need: dice.need, explode: dice.explode, cmd: dice.cmd, faces: dice.faces, anim3d: dice.anim3d, sound: dice.sound, style: dice.style || null}));
 const d = n => 1 + Math.floor(crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296 * n);
 
-function openDice() { renderDice(); $("#drawer").classList.add("open"); }
+function openDice() { if (dlogFor !== game) { loadLog(); dview = "menu"; } renderDice(); $("#drawer").classList.add("open"); }
 
 function armyDice() {
   const t = cur ? totals() : {dice: {Black: 0, Orange: 0, Green: 0}};
@@ -2238,6 +2262,67 @@ function rollCmd() {
   dice.rerolls = rerollsPerRoll();
 }
 function rerollsPerRoll() { return dice.rrOverride !== null ? dice.rrOverride : armyDice().cmdUnits; }
+
+const DZ_DICE = __DZDICE__;
+let dzd = {cmdN: null, rolled: [], phase: "", sel: [], half: false, fac: null};
+try { const sz = JSON.parse(store(true, "ewp_dz_dice_v1") || "null"); if (sz) dzd = Object.assign(dzd, {cmdN: sz.cmdN === undefined ? null : sz.cmdN, half: !!sz.half, fac: sz.fac || null}); } catch (e) {}
+const saveDz = () => store(false, "ewp_dz_dice_v1", JSON.stringify({cmdN: dzd.cmdN, half: dzd.half, fac: dzd.fac}));
+const dzOpenList = () => game === "dz" && dzNav.screen === "list" ? dzFindList(dzNav.list) : null;
+function dzTactician() {
+  const l = dzOpenList();
+  if (!l) return 0;
+  return l.units.reduce((m, u) => { const k = (u.keywords || "").match(/Tactician\s*\((\d+)\)/i); return k ? Math.max(m, +k[1]) : m; }, 0);
+}
+const dzCmdCount = () => dzd.cmdN !== null ? dzd.cmdN : 3 + dzTactician();
+function dzDiceFac() {
+  const l = dzOpenList();
+  const f = l ? l.faction : dzd.fac || dzNav.fac;
+  return f && DZ_DICE.factions[f] ? f : null;
+}
+function dzDiceSet() {
+  const fid = dzDiceFac(), fs = fid ? DZ_DICE.factions[fid] : null, g = DZ_DICE.generic;
+  return {id: fid || "generic", body: fs && fs.body || g.body, ink: fs && fs.ink || g.ink, img: DZ_DICE.faces.map(f => fs && fs.img && fs.img[f.id] || f.img)};
+}
+const DZ_IMG = {};
+function dzImg(src) {
+  if (!DZ_IMG[src]) { const im = new Image(); DZ_IMG[src] = {im, ready: new Promise(r => { im.onload = im.onerror = () => r(); })}; im.src = src; }
+  return DZ_IMG[src];
+}
+function dzFaceRule(i) {
+  const t = DZ_DICE.faces[i].rule.toLowerCase();
+  const ch = RULESETS.dz.rules.c.find(c => /command dice/i.test(c.t));
+  const s = ch && ch.s.find(x => x.t.toLowerCase() === t);
+  return s ? s.h : "";
+}
+const dzSym = (set, i, cls) => `<span class="dzf ${cls || ""}" style="--body:${set.body};--ink:${set.ink}"><i style="-webkit-mask-image:url(${set.img[i]});mask-image:url(${set.img[i]})"></i></span>`;
+function dzRollCmd() {
+  const n = dzCmdCount();
+  dzd.rolled = [];
+  for (let k = 0; k < n; k++) dzd.rolled.push({i: d(6) - 1, rr: 0, sp: 0});
+  dzd.sel = [];
+  dzd.phase = dzd.half ? "spend" : "reroll";
+}
+function dzRerollSel() {
+  const idx = dzd.sel.slice();
+  idx.forEach(k => { const x = dzd.rolled[k]; if (x) { x.i = d(6) - 1; x.rr = 1; } });
+  dzd.sel = [];
+  dzd.phase = "spend";
+  return idx;
+}
+function rerollOneMiss() {
+  const L = dice.last;
+  if (!L) return null;
+  let at = -1;
+  L.base.forEach((v, k) => { if (v < L.need && !(L.rr1 || []).includes(k) && (at < 0 || v < L.base[at])) at = k; });
+  if (at < 0) return null;
+  const v = d(8);
+  L.base[at] = v;
+  L.rr1 = (L.rr1 || []).concat(at);
+  const fresh = [];
+  if (v === 8) { let pending = 1, guard = 0; while (pending && guard++ < 200) { const r = d(8); fresh.push(r); pending--; if (r === 8) pending++; } }
+  L.bonus = L.bonus.concat(fresh);
+  return {v, fresh};
+}
 
 
 const SCN = [
@@ -2304,9 +2389,11 @@ function rollRecon() {
   saveScn();
 }
 
-let dlog = [];
-try { dlog = JSON.parse(store(true, "ewp_dice_log_v1") || "[]"); } catch (e) { dlog = []; }
-const saveLog = () => store(false, "ewp_dice_log_v1", JSON.stringify(dlog.slice(0, 60)));
+let dlog = [], dlogFor = null;
+const logKey = () => game === "dz" ? "ewp_dz_dice_log_v1" : "ewp_dice_log_v1";
+function loadLog() { if (dlogFor === game) return; dlogFor = game; try { dlog = JSON.parse(store(true, logKey()) || "[]"); } catch (e) { dlog = []; } }
+loadLog();
+const saveLog = () => store(false, logKey(), JSON.stringify(dlog.slice(0, 60)));
 let dview = "menu";
 
 function logEntry(kind) {
@@ -2317,6 +2404,16 @@ function logEntry(kind) {
     e.title = (kind === "refail" ? "Re-rolled misses · " : "") + L.base.length + "D8 · need " + L.need + "+";
     e.total = hits + " success" + (hits === 1 ? "" : "es");
     e.chips = [...L.base].sort((a, b) => b - a).map(v => ({v, hit: v >= L.need ? 1 : 0})).concat(L.bonus.map(v => ({v, hit: v >= L.need ? 1 : 0, bonus: 1})));
+  } else if (kind === "re1") {
+    const L = dice.last;
+    const hits = L.base.filter(v => v >= L.need).length + L.bonus.filter(v => v >= L.need).length;
+    e.title = "Re-rolled 1 die · " + L.base.length + "D8 · need " + L.need + "+";
+    e.total = hits + " success" + (hits === 1 ? "" : "es");
+    e.chips = L.base.map((v, k) => ({v, k, hit: v >= L.need ? 1 : 0, rr: (L.rr1 || []).includes(k) ? 1 : 0})).sort((a, b) => b.v - a.v).concat(L.bonus.map(v => ({v, hit: v >= L.need ? 1 : 0, bonus: 1})));
+  } else if (kind === "dzcmd") {
+    e.title = "Command Dice";
+    dzFillLog(e);
+    dzd.logId = e.id;
   } else if (kind === "cmd") {
     e.title = "Command Dice";
     fillCmd(e);
@@ -2352,6 +2449,12 @@ function fillCmd(e) {
   e.rerolls = dice.rerolls;
 }
 
+function dzFillLog(e) {
+  e.dzc = dzd.rolled.map(x => ({i: x.i, rr: x.rr}));
+  e.total = dzd.rolled.length + " dice";
+}
+function dzUpdateLog() { const e = dlog.find(x => x.id === dzd.logId); if (e) { dzFillLog(e); e.title = "Command Dice · re-rolled " + dzd.rolled.filter(x => x.rr).length; saveLog(); } }
+
 function updateCmdLog() {
   const e = dlog.find(x => x.id === dice.cmdLogId);
   if (e) { fillCmd(e); saveLog(); }
@@ -2371,6 +2474,9 @@ function doRoll(kind, arg) {
   if (kind === "d8") { rollD8(); logEntry("d8"); }
   else if (kind === "refail") { const fr = rerollFails(); logEntry("refail"); arg = fr; }
   else if (kind === "cmd") { rollCmd(); logEntry("cmd"); }
+  else if (kind === "re1") { const r = rerollOneMiss(); if (!r) { toast("No missed dice left to re-roll"); return; } logEntry("re1"); arg = r; }
+  else if (kind === "dzcmd") { dzRollCmd(); logEntry("dzcmd"); }
+  else if (kind === "dzre") { if (!dzd.sel.length) { toast("Tap the dice you want to re-roll first"); return; } arg = dzRerollSel(); dzUpdateLog(); }
   else if (kind === "cmdOne") { if (!rerollCmdDie(arg)) { toast("No re-rolls left"); return; } }
   else if (kind === "tgt") { rollTgt(); logEntry("tgt"); }
   else if (kind === "scn") { rollScenario(); logEntry("scn"); }
@@ -2381,7 +2487,7 @@ function doRoll(kind, arg) {
 }
 
 function rollAgain(kind) {
-  doRoll(kind === "refail" ? "d8" : kind === "cmdOne" ? "cmd" : kind);
+  doRoll(kind === "refail" || kind === "re1" ? "d8" : kind === "cmdOne" ? "cmd" : kind === "dzre" ? "dzcmd" : kind);
 }
 
 const ICON_D8 = `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 44 24 24 45 4 24Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M4 24h40M24 3 16 24l8 21 8-21Z" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/><text x="24" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor" font-family="Barlow Condensed,sans-serif">8</text></svg>`;
@@ -2396,7 +2502,8 @@ function logHtml() {
     const tm = new Date(e.t).toLocaleTimeString([], {hour: "numeric", minute: "2-digit"});
     const live = e.kind === "cmd" && e.id === dice.cmdLogId && dice.rerolls > 0;
     let chips = "";
-    if (e.chips) chips = e.chips.map(c => `<span class="lc ${c.hit ? "hit" : ""} ${c.bonus ? "bonus" : ""} ${c.v === 8 && c.hit ? "ex" : ""}">${c.v}</span>`).join("");
+    if (e.chips) chips = e.chips.map(c => `<span class="lc ${c.hit ? "hit" : ""} ${c.bonus ? "bonus" : ""} ${c.v === 8 && c.hit ? "ex" : ""} ${c.rr ? "lrr" : ""}">${c.v}</span>`).join("");
+    else if (e.dzc) { const set = dzDiceSet(); chips = e.dzc.map(c => dzSym(set, c.i, "lcz" + (c.rr ? " rr" : ""))).join(""); }
     else if (e.cmd) chips = e.cmd.map((c, i) => `<span class="lc cmd ${c.c} ${c.rr ? "rr" : ""} ${live ? "tap" : ""}" ${live ? `data-lcr="${i}" title="Tap to re-roll"` : ""}>${c.v}</span>`).join("");
     else if (e.tgt) chips = e.tgt.hit ? `<span class="lc hit wide">ON TARGET</span>` : `<span class="lc tg"><i style="transform:rotate(${e.tgt.rot}deg)">▲</i>${e.tgt.dist}"</span>`;
     h += `<div class="le ${idx === 0 ? "new" : ""} ${e.scn ? "lscn" : ""}" ${e.scn ? 'data-view="scn" title="Open Scenario"' : ""}><div class="lh"><b>${esc(e.title)}</b><span>${tm}</span></div>
@@ -2406,7 +2513,54 @@ function logHtml() {
   return h + `</div>`;
 }
 
+function renderDzDice() {
+  const back = t => `<div class="dsec dback"><button class="ibtn" data-view="menu">‹ Back</button><h3 style="margin:0">${t}</h3></div>`;
+  const set = dzDiceSet();
+  let h = "";
+  if (dview === "menu" || !["d8", "cmd"].includes(dview)) {
+    dview = "menu";
+    h += `<div class="dsec"><div class="dmenu dz2">
+      <button class="dbig" data-view="d8">${ICON_D8}<b>D8 Test</b><small>Ranged, Fight, Survive</small></button>
+      <button class="dbig" data-view="cmd">${dzSym(set, 5, "big")}<b>Command</b><small>${dzCmdCount()} Command Dice</small></button>
+    </div>
+    <div class="drow" style="margin:12px 0 0;gap:16px"><label class="ct" style="color:var(--text)"><input type="checkbox" id="d3d" ${dice.anim3d ? "checked" : ""}> 3D dice</label><label class="ct" style="color:var(--text)"><input type="checkbox" id="dsnd" ${dice.sound ? "checked" : ""}> Sound</label></div></div>`;
+  } else if (dview === "d8") {
+    const L = dice.last, miss = L ? L.base.filter((v, k) => v < L.need && !(L.rr1 || []).includes(k)).length : 0;
+    h += back("D8 Test") + `<div class="dsec">
+    <div class="hint" style="margin-bottom:4px">Number of dice</div>
+    <div class="drow">${[1, 2, 3, 4, 5, 6, 7, 8].map(n => `<button class="qn ${dice.n === n ? "on" : ""}" data-dn="${n}">${n}</button>`).join("")}
+      <span class="stepper"><button data-dstep="-1">−</button><b style="min-width:24px;text-align:center">${dice.n}</b><button data-dstep="1">+</button></span></div>
+    <div class="hint" style="margin-bottom:4px">Target (the model's stat)</div>
+    <div class="drow">${[2, 3, 4, 5, 6, 7, 8].map(n => `<button class="qn ${dice.need === n ? "on" : ""}" data-need="${n}">${n}+</button>`).join("")}</div>
+    <p class="hint" style="margin:0 0 10px">Exploding 8s are always on: every 8 is a success and rolls a bonus die.</p>
+    <div class="drow"><label class="ct" style="color:var(--text)">Dice style <select id="dStyle"><option value="" ${!dice.style ? "selected" : ""}>Match my list</option>${Object.keys(DICE_STYLES).map(k => `<option value="${k}" ${dice.style === k ? "selected" : ""}>${DICE_STYLES[k].name}</option>`).join("")}</select></label></div>
+    <button class="rollbtn wide" data-roll="d8">Roll ${dice.n}D8</button>
+    ${miss ? `<button class="tbtn wide" data-roll="re1" style="margin-top:8px">Re-roll one missed die (Purchase a Re-roll)</button>` : ""}
+    </div>`;
+  } else {
+    const tac = dzTactician(), auto = 3 + tac, l = dzOpenList();
+    h += back("Command Dice") + `<div class="dsec">
+    <div class="drow"><span class="hint">Dice to roll</span><span class="stepper"><button data-dzn="-1">−</button><b style="min-width:24px;text-align:center">${dzCmdCount()}</b><button data-dzn="1">+</button></span>${dzd.cmdN !== null ? `<button class="tbtn" data-dzn="auto">Use my list (${auto})</button>` : ""}</div>
+    <p class="hint" style="margin:0 0 8px">${l ? `3 + Tactician(${tac}) from ${esc(l.name)}. Only the highest Tactician counts.` : "3 dice. Open a list to add its Tactician dice."}</p>
+    <div class="drow"><label class="ct" style="color:var(--text)"><input type="checkbox" id="dzHalf" ${dzd.half ? "checked" : ""}> Fewer than half my Strike Team left (no re-roll)</label></div>
+    <button class="rollbtn wide" data-roll="dzcmd">Roll ${dzCmdCount()} Command Dice</button></div>`;
+    if (dzd.rolled.length) {
+      const rr = dzd.phase === "reroll";
+      h += `<div class="dsec"><h3>${rr ? "Re-roll Command" : "This Round's Dice"}</h3>
+      <p class="hint" style="margin:0 0 8px">${rr ? "Tap the dice you want to re-roll, once. Keep the new results." : "Tap a die when you spend it. Any die can also buy a re-roll of one die in a test. Unspent dice are lost at the end of the Round."}</p>
+      <div class="dzrow">${dzd.rolled.map((x, k) => `<button class="dzt ${rr && dzd.sel.includes(k) ? "sel" : ""} ${x.sp ? "sp" : ""} ${x.rr ? "rr" : ""}" data-dzt="${k}">${dzSym(set, x.i)}<small>${esc(DZ_DICE.faces[x.i].label)}</small></button>`).join("")}</div>
+      ${rr ? `<div class="drow" style="margin-top:10px"><button class="rollbtn" data-roll="dzre" ${dzd.sel.length ? "" : "disabled"}>Re-roll ${dzd.sel.length || ""} selected</button><button class="tbtn" data-roll="dzkeep">Keep all</button></div>` : `<p class="hint" style="margin:8px 0 0">${dzd.rolled.filter(x => !x.sp).length} of ${dzd.rolled.length} left</p>`}
+      <div class="dzrules">${[...new Set(dzd.rolled.map(x => x.i))].sort((a, b) => a - b).map(i => `<details><summary>${dzSym(set, i, "sm")}<b>${esc(DZ_DICE.faces[i].label)}</b><span>× ${dzd.rolled.filter(x => x.i === i).length}</span></summary>${dzFaceRule(i)}</details>`).join("")}</div></div>`;
+    }
+    h += `<div class="dsec"><details><summary class="hint" style="cursor:pointer">Faces on these dice</summary><div class="dzkey">${DZ_DICE.faces.map((f, i) => `<div>${dzSym(set, i, "sm")}<b>${esc(f.label)}</b>${f.label !== f.rule ? `<span>rulebook: ${esc(f.rule)}</span>` : ""}</div>`).join("")}</div>
+    <p class="hint">One of each result per die. <a href="#" data-openrules="command dice">Read the Command Dice rules</a></p></details></div>`;
+  }
+  h += logHtml();
+  $("#diceBody").innerHTML = h;
+}
+
 function renderDice() {
+  if (game === "dz") { renderDzDice(); return; }
   const back = t => `<div class="dsec dback"><button class="ibtn" data-view="menu">‹ Back</button><h3 style="margin:0">${t}</h3></div>`;
   let h = "";
   if (dview === "menu") {
@@ -2454,8 +2608,10 @@ $("#diceBody").addEventListener("click", e => {
   if (ro) { e.preventDefault(); const ci = RCH.findIndex(c => c.t.toLowerCase() === ro.dataset.openrules); openRules(ci); return; }
   const b = e.target.closest("button,[data-lcr],.lscn");
   if (!b) return;
-  if (b.dataset.view) { dview = b.dataset.view; if (dview === "d8") dice.explode = false; renderDice(); $("#diceBody").scrollTop = 0; return; }
+  if (b.dataset.view) { dview = b.dataset.view; if (dview === "d8") dice.explode = game === "dz"; renderDice(); $("#diceBody").scrollTop = 0; return; }
   if (b.dataset.lcr !== undefined) { doRoll("cmdOne", +b.dataset.lcr); return; }
+  if (b.dataset.dzt !== undefined) { const k = +b.dataset.dzt; if (dzd.phase === "reroll") dzd.sel = dzd.sel.includes(k) ? dzd.sel.filter(q => q !== k) : dzd.sel.concat(k); else dzd.rolled[k].sp = dzd.rolled[k].sp ? 0 : 1; renderDice(); return; }
+  if (b.dataset.dzn) { dzd.cmdN = b.dataset.dzn === "auto" ? null : Math.max(1, Math.min(12, dzCmdCount() + +b.dataset.dzn)); saveDz(); renderDice(); return; }
   if (b.dataset.dn) dice.n = +b.dataset.dn;
   else if (b.dataset.dstep) dice.n = Math.max(1, Math.min(60, dice.n + +b.dataset.dstep));
   else if (b.dataset.need) dice.need = +b.dataset.need;
@@ -2463,7 +2619,9 @@ $("#diceBody").addEventListener("click", e => {
   else if (b.dataset.cstep) { const c = b.dataset.cstep; dice.cmd[c] = Math.max(0, Math.min(20, (dice.cmd[c] || 0) + +b.dataset.d)); }
   else if (b.dataset.roll) {
     const r = b.dataset.roll;
-    if (["d8", "refail", "cmd", "tgt", "scn", "r6", "recon"].includes(r)) { doRoll(r); return; }
+    if (r === "d8" && game === "dz") dice.explode = true;
+    if (["d8", "refail", "cmd", "tgt", "scn", "r6", "recon", "re1", "dzcmd", "dzre"].includes(r)) { doRoll(r); return; }
+    if (r === "dzkeep") { dzd.phase = "spend"; dzd.sel = []; renderDice(); return; }
     if (r === "fromarmy") { const a = armyDice(); dice.cmd = {Black: a.Black, Orange: a.Orange, Green: a.Green}; }
     else if (r === "resetfaces") dice.faces = JSON.parse(JSON.stringify(DEFAULT_FACES));
     else if (r === "clearlog") { if (!confirm("Clear the roll log?")) return; dlog = []; dice.cmdLogId = null; saveLog(); }
@@ -2475,6 +2633,7 @@ $("#diceBody").addEventListener("change", e => {
   if (e.target.id === "dExplode") dice.explode = e.target.checked;
   if (e.target.id === "d3d") dice.anim3d = e.target.checked;
   if (e.target.id === "dsnd") dice.sound = e.target.checked;
+  if (e.target.id === "dzHalf") { dzd.half = e.target.checked; if (dzd.half && dzd.phase === "reroll") { dzd.phase = "spend"; dzd.sel = []; } saveDz(); }
   if (e.target.id === "dStyle") dice.style = e.target.value || null;
   if (e.target.dataset.face) dice.faces[e.target.dataset.face][+e.target.dataset.fi] = +e.target.value;
   saveDice(); renderDice();
@@ -2492,6 +2651,7 @@ const DICE_STYLES = {
 };
 function diceStyleId() {
   if (dice.style && DICE_STYLES[dice.style]) return dice.style;
+  if (game === "dz") { const l = dzOpenList(), f = l && l.faction === "the-plague" ? "plague" : l && l.faction; return f && DICE_STYLES[f] ? f : "default"; }
   return cur && DICE_STYLES[cur.faction] ? cur.faction : "default";
 }
 function refreshD8Mats() {
@@ -2692,6 +2852,21 @@ function refreshCmdMats() {
     R3.mats[key] = dice.faces[c].map(v => new THREE.MeshStandardMaterial({map: faceCanvas(DIE_COL[c][0], DIE_COL[c][1], x => drawSwords(x, v)), roughness: 0.85, metalness: 0}));
     R3.mats[key + "sig"] = sig;
   });
+}
+
+function refreshDzMats() {
+  const set = dzDiceSet();
+  if (R3.mats.cmdDZsig === set.id) return;
+  R3.mats.cmdDZ = set.img.map(src => new THREE.MeshStandardMaterial({map: faceCanvas(set.body, set.ink, x => {
+    const m = dzImg(src).im, t = document.createElement("canvas");
+    t.width = t.height = 256;
+    const tx = t.getContext("2d");
+    tx.fillStyle = set.ink; tx.fillRect(0, 0, 256, 256);
+    tx.globalCompositeOperation = "destination-in";
+    tx.drawImage(m, 36, 36, 184, 184);
+    x.drawImage(t, 0, 0);
+  }), roughness: 0.85, metalness: 0}));
+  R3.mats.cmdDZsig = set.id;
 }
 
 function grassMat() {
@@ -3145,6 +3320,21 @@ function rollSpecs(kind, arg) {
     if (w2.length) waves.push({label: `Exploding 8s! +${w2.length} bonus ${w2.length === 1 ? "die" : "dice"}`, dice: w2});
     return {waves, good: hits + bh > 0, sum: `<b>${hits + bh}</b> success${hits + bh === 1 ? "" : "es"}<small>${hits} from ${L.base.length}D8${L.bonus.length ? ` + ${bh} from ${L.bonus.length} exploding` : ""} · needing ${L.need}+</small>`};
   }
+  if (kind === "re1") {
+    const L = dice.last, mk = v => ({kind: "d8", face: d8face(v), hit: v >= L.need, dim: v < L.need, v});
+    const hits = L.base.filter(v => v >= L.need).length + L.bonus.filter(v => v >= L.need).length;
+    const waves = [{label: "Re-rolling 1 missed die", dice: [mk(arg.v)]}];
+    if (arg.fresh.length) waves.push({label: `Exploding 8s! +${arg.fresh.length} bonus ${arg.fresh.length === 1 ? "die" : "dice"}`, dice: arg.fresh.map(mk)});
+    return {waves, good: arg.v >= L.need, sum: `<b>${hits}</b> success${hits === 1 ? "" : "es"} in total<small>The re-rolled die shows ${arg.v} · needing ${L.need}+</small>`};
+  }
+  if (kind === "dzcmd" || kind === "dzre") {
+    const idxs = kind === "dzcmd" ? dzd.rolled.map((_, i) => i) : arg;
+    const w = idxs.map(i => ({kind: "cmd", color: "DZ", face: dzd.rolled[i].i, hit: false, idx: i}));
+    const cnt = {};
+    dzd.rolled.forEach(x => { const lb = DZ_DICE.faces[x.i].label; cnt[lb] = (cnt[lb] || 0) + 1; });
+    const txt = Object.entries(cnt).map(([k, n]) => n + " × " + k).join(" · ");
+    return {waves: [{label: kind === "dzcmd" ? "Command Dice" : `Re-rolling ${idxs.length} Command ${idxs.length === 1 ? "Die" : "Dice"}`, dice: w}], good: true, nosort: 1, sum: `<b>${dzd.rolled.length} Command Dice</b><small>${esc(txt)}</small>`};
+  }
   if (kind === "cmd" || kind === "cmdOne") {
     const idxs = kind === "cmd" ? dice.rolled.map((_, i) => i) : [arg];
     const w = idxs.map(i => { const x = dice.rolled[i]; return {kind: "cmd", color: x.c, face: x.i, v: x.v, hit: false, idx: i}; });
@@ -3179,8 +3369,10 @@ async function play3D(kind, arg) {
   R3.kind = kind; R3.arg = arg;
   sfx();
   try { await loadThree(); } catch (e) { R3.busy = false; toast("3D dice need an internet connection – showing results instead"); return; }
+  if (kind === "dzcmd" || kind === "dzre") await Promise.all(dzDiceSet().img.map(src => dzImg(src).ready));
   buildAssets();
   refreshCmdMats();
+  if (kind === "dzcmd" || kind === "dzre") refreshDzMats();
   setupScene();
   R3.resize();
   const spec = rollSpecs(kind, arg);

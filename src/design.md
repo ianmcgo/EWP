@@ -92,3 +92,17 @@
 - src/wiki_entities.json is the draft list of entity pages (people, places, species, events, organisations, technology, named weapon families, vehicles) with name, type, aliases, note, status and mentioned_in. It is not read by build.py yet.
 - plans/wiki-entity-review.csv is the same list for Ian to mark Y/N; plans/wiki-entity-review.md explains it; plans/wiki-and-missions-plan.md is the phased plan.
 - Rule from Ian: if two names sound like the same person or thing, they are one entry with aliases.
+
+## Deadzone dice roller (v1.13)
+
+- renderDice hands off to renderDzDice when game is "dz". Menu: D8 Test and Command, plus the shared 3D and Sound toggles. Epic Warpath's roller is unchanged.
+- The roll log key depends on the game (logKey: ewp_dice_log_v1 or ewp_dz_dice_log_v1). loadLog reloads it when openDice sees the game changed, and resets dview to the menu.
+- D8 Test reuses dice.n, dice.need and rollD8 with dice.explode forced on (Exploding 8s is a core Deadzone rule). "Re-roll one missed die" (kind re1, rerollOneMiss) re-rolls the lowest miss not already re-rolled (dice.last.rr1 keeps the indexes), adds a new exploding chain if it rolls an 8, and throws only that die and its bonus dice in 3D. Dice style "Match my list" uses the open Deadzone list's faction (the-plague maps to plague).
+- Command: count is 3 + the highest Tactician(n) among the open list's units (the rule says only the highest counts). The stepper sets dzd.cmdN; "Use my list" clears it. Settings in ewp_dz_dice_v1 (cmdN, half, fac).
+- After a roll, phase "reroll" lets you tap dice to select (dzd.sel) and re-roll them once (kind dzre), or Keep all. "Fewer than half my Strike Team left" skips straight to phase "spend". In phase spend a tap toggles a die spent (greyed, struck through). Each rolled result also gets a fold-out with its rule text, read at run time from the Deadzone rules chapter "Command Dice" (section title = face.rule).
+- Faces come from Ian's symbol key (11 Dec 2026): +1 Model, Dice Symbol, Move, Shoot, Fight, Mantic Splat!. Assumed mapping to the rulebook: Move = Advance, Fight = Assault, Mantic Splat! = Special Order. The faces list shows "rulebook: ..." beside the three that differ. One face per result per die.
+- src/dz_dice.json holds faces (id, label, rule, img), generic colours (white body, black ink, as in the key) and factions (empty). build.py turns every img path (relative to images/dice/) into a PNG data URI and injects it as __DZDICE__.
+- Symbols are 128 px alpha masks (black with alpha) in images/dice/generic/, cropped from the key. The panel shows them with CSS mask-image over var(--ink) on a var(--body) tile (.dzf), so any ink/body colour works without new art.
+- 3D: Command Dice reuse the cube (kind "cmd", color "DZ"). refreshDzMats tints each mask with the ink colour on a canvas and draws it on the body colour; cached by dice set id. play3D waits for the mask images to load first.
+- Per-faction dice: add an entry to factions in dz_dice.json, e.g. "enforcers": {"body": "#...", "ink": "#...", "img": {"model": "enforcers/model.png", ...}}. Missing faces fall back to generic. dzDiceFac picks the open list's faction, then dzd.fac, then dzNav.fac. No faction sets exist yet: Ian has not supplied faction face pictures, and none were found online.
+- Tested v1.13 at 1400 px and 390 px: menu, Command roll in 3D, re-roll selected, spend, D8 test with re-roll one miss, rules link, and Epic Warpath roller still showing its own menu and log.
