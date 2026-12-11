@@ -49,6 +49,7 @@ nav.index a{display:block;padding:4px 8px;border-radius:5px;color:var(--text);te
 nav.index a:hover{background:var(--panel2)}
 nav.index a.on{background:var(--panel2);color:var(--accent);font-weight:600}
 nav.index a[hidden]{display:none}
+.srcs{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:28px;padding-top:10px}
 nav.index details summary{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-size:.8rem;margin:16px 0 6px;cursor:pointer}
 a.wl{color:var(--link);text-decoration:underline dotted;text-underline-offset:2px}
 .mention{columns:2 200px;padding-left:18px}
@@ -193,14 +194,14 @@ function gameSections(a) {
   return "";
 }
 
-const KINDS = [["person", "People", "Person"], ["place", "Places", "Place"], ["species", "Species", "Species"], ["event", "History", "Historical event"], ["vehicle", "Vehicles", "Vehicle"], ["weapon", "Weapons", "Weapon"]];
+const KINDS = [["person", "People", "Person"], ["place", "Places", "Place"], ["species", "Species", "Species"], ["event", "History", "History"], ["vehicle", "Vehicles", "Vehicle"], ["weapon", "Weapons", "Weapon"]];
 const KIND_LABEL = Object.fromEntries([["faction", "Faction"], ["lore", "Lore"], ["game", "Game"]].concat(KINDS.map(k => [k[0], k[2]])));
 const byTitle = (x, y) => x.title.localeCompare(y.title);
 const NAV = [
   {label: "Games", fold: true, kind: "game", items: ["Warpath", "Epic Warpath", "Deadzone", "Firefight", "Star Saga", "DreadBall"]},
   {label: "Factions", fold: true, kind: "faction", items: ARTICLES.filter(a => a.kind === "faction").map(a => a.title)},
   {label: "Lore", fold: true, kind: "lore", items: ARTICLES.filter(a => a.kind === "lore").map(a => a.title)},
-].concat(KINDS.map(([k, label]) => ({label, fold: true, kind: k, items: ARTICLES.filter(a => a.kind === k).sort(byTitle).map(a => a.title)})).filter(g => g.items.length));
+].concat(KINDS.map(([k, label]) => ({label, fold: true, kind: k, items: ARTICLES.filter(a => a.kind === k).sort(byTitle).map(a => a.title)}))).filter(g => g.items.length);
 const BY_SLUG = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
 const TITLE_SLUG = Object.fromEntries(ARTICLES.map(a => [a.title, a.slug]));
 
@@ -227,7 +228,7 @@ function homeHtml() {
       <a class="card" href="#warpath"><b>Warpath</b><small>The setting and its history</small></a>
     </div>
     <h2>Factions</h2><div class="grid">${ARTICLES.filter(a => a.kind === "faction").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b><small>${a.ew || a.dz ? "Army data available" : "Lore only"}</small></a>`).join("")}</div>
-    <h2>Lore</h2><div class="grid">${ARTICLES.filter(a => a.kind === "lore").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b></a>`).join("")}</div>
+    ${ARTICLES.some(a => a.kind === "lore") ? `<h2>Lore</h2><div class="grid">${ARTICLES.filter(a => a.kind === "lore").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b></a>`).join("")}</div>` : ""}
     <h2>Encyclopedia</h2><div class="grid">${KINDS.map(([k, label]) => { const n = ARTICLES.filter(a => a.kind === k).length; return n ? `<a class="card" href="#list-${k}"><b>${esc(label)}</b><small>${n} pages</small></a>` : ""; }).join("")}</div>
     <p class="credit">${esc(CREDIT)}</p>`;
 }
@@ -236,7 +237,7 @@ function articleHtml(a) {
   const ent = KINDS.some(k => k[0] === a.kind);
   const body = a.text && a.text.trim() ? linkify(prose(a.text), a.slug) : ent ? `<p>${esc(autoIntro(a))}</p>` : `<p class="empty">No lore text yet.</p>`;
   const extra = a.kind === "faction" ? factionSections(a) : ent ? entitySections(a) : gameSections(a);
-  return `<h1>${esc(a.title)}</h1><div class="kind">${kind}</div>${body}${extra}<p class="credit">${esc(CREDIT)}</p>`;
+  return `<h1>${esc(a.title)}</h1><div class="kind">${kind}</div>${body}${extra}<p class="srcs"><b>Sources:</b> ${esc((a.src || []).join("; "))}</p><p class="credit">${esc(CREDIT)}</p>`;
 }
 const EW_UNIT = {};
 DATA.factions.forEach(f => f.units.forEach(u => { (EW_UNIT[u.n] = EW_UNIT[u.n] || []).push({f, u}); }));
@@ -332,6 +333,7 @@ function gameOnlyArticle(title) {
 }
 function render() {
   const raw = decodeURIComponent(location.hash.replace(/^#/, ""));
+  if (raw === "list-lore") { location.replace("#list-event"); return; }
   let a = BY_SLUG[raw];
   if (!a && ["epic-warpath", "deadzone", "firefight", "star-saga", "dreadball", "warpath"].includes(raw)) {
     const map = {"epic-warpath": "Epic Warpath", "deadzone": "Deadzone", "firefight": "Firefight", "star-saga": "Star Saga", "dreadball": "DreadBall", "warpath": "Warpath"};
