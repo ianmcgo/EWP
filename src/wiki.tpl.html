@@ -26,6 +26,14 @@
   --text:#e8e4da;--muted:#9aa3ad;--accent:#e0a63a;--link:#f0c26a;
 }
 *{box-sizing:border-box}
+:root{color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light}}
+*{scrollbar-color:#353e4a #0f1216}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#0f1216}
+::-webkit-scrollbar-thumb{background:#353e4a;border-radius:5px;border:2px solid #0f1216}
+::-webkit-scrollbar-corner{background:#0f1216}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.5}
 a{color:var(--link)}
 header.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
@@ -107,7 +115,7 @@ const DATA = __DATA__;
 const DZ = __DZTEAMS__;
 const DZ_GLOSS = __DZGLOSS__;
 const ARTICLES = __WIKI_ARTICLES__;
-const CREDIT = "Lore adapted from the Warpath Universe Wiki (Fandom), available under CC BY-SA. Sections headed \"From the Deadzone rulebook\" and the Mercs page are summarised from the Deadzone rulebook by Mantic Games. Mantic Games and the names of its games and factions belong to Mantic Games. This is an unofficial fan reference and not an official Mantic publication.";
+const CREDIT = "These games and factions belong to Mantic Games. This is an unofficial fan reference and not an official Mantic publication.";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
