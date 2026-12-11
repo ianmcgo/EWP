@@ -58,12 +58,20 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .soon{max-width:560px;margin:48px auto;padding:0 16px;text-align:center;color:var(--muted)}
 .soon h2{font-family:var(--head);color:var(--text);letter-spacing:.04em;text-transform:uppercase}
 .dz-fold{margin:10px 0}
-.dz-fold>summary,.dz-addunit>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:center;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--panel);font-family:var(--head);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-.dz-fold>summary::-webkit-details-marker,.dz-addunit>summary::-webkit-details-marker{display:none}
-.dz-fold>summary::after,.dz-addunit>summary::after{content:"+";font-size:20px;line-height:1;opacity:.7}
-.dz-fold[open]>summary::after,.dz-addunit[open]>summary::after{content:"\2212"}
-.dz-addunit{margin:8px 0}
-.dz-addunit>summary span{font-family:var(--body);font-weight:400;text-transform:none;letter-spacing:0;opacity:.8;font-size:14px}
+.dz-fold>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:center;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--panel);font-family:var(--head);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.dz-fold>summary::-webkit-details-marker{display:none}
+.dz-fold>summary::after{content:"+";font-size:20px;line-height:1;opacity:.7}
+.dz-fold[open]>summary::after{content:"\2212"}
+.dz-addunit{margin:0;border-bottom:1px solid var(--line)}
+.dz-addunit:last-of-type{border-bottom:0}
+.dz-addunit>summary{list-style:none;cursor:pointer;margin:0 -14px}
+.dz-addunit>summary::-webkit-details-marker{display:none}
+.dz-addunit>summary .p{font-family:var(--head);font-weight:600;font-size:17px}
+.dz-addunit[open]>summary{background:var(--panel2)}
+.dz-addunit>summary .why:empty{display:none}
+.dz-addbody{padding:4px 0 12px}
+.dz-grp{margin:0 -14px;padding-top:12px}
+.dz-pickhint{margin:12px 0 0}
 .dz-addunit .dz-unit{margin:8px 0}
 .dz-wrap{max-width:960px;margin:0 auto;padding:16px}
 .dz-wrap h2{font-family:var(--head);letter-spacing:.04em;text-transform:uppercase;margin:6px 0 4px}
@@ -153,7 +161,7 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .sold{display:block;font-size:12px;color:var(--muted);margin:4px 0 0}
 .ct input{accent-color:var(--fac)}
 .addc{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 4px}
-.picker .ph{position:sticky;top:0}
+.picker .ph{position:sticky;top:0;z-index:2;background:var(--panel);border-radius:var(--radius) var(--radius) 0 0}
 .pick-tools{display:flex;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center}
 .search{flex:1;min-width:140px;background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:7px 10px}
 .target{font-size:13px;color:var(--muted)}
@@ -620,7 +628,7 @@ a.tbtn{text-decoration:none;display:inline-flex;align-items:center;color:inherit
     <section class="col" data-tab="info" id="colInfo"></section>
   </main>
   <footer>
-    <span class="ver-foot">v1.3 · 11 Dec 2026 00:46 UTC</span><br>
+    <span class="ver-foot">v1.4 · 11 Dec 2026 00:49 UTC</span><br>
     Created by Ian McGonigal · <a href="https://ianmcgo.github.io/website/" target="_blank" rel="noopener">Website</a> · <a href="https://www.patreon.com/cw/ianmcg" target="_blank" rel="noopener">Patreon</a><br>
     <a href="https://www.manticgames.com/wp-content/uploads/2025/07/MGEWM101-Epic-Warpath-Rulebook-EN.pdf" target="_blank" rel="noopener">Rulebook PDF</a> · <a href="https://www.manticgames.com/epic-warpath/getting-started/latest-faq-errata/" target="_blank" rel="noopener">FAQ &amp; Errata</a> · <a href="https://companion.manticgames.com/epic-warpath-rules/" target="_blank" rel="noopener">Free online rules</a><br>
     Unofficial fan tool. Epic Warpath and all related content © Mantic Games. Data from the Epic Warpath Rulebook (1st Edition).
@@ -662,7 +670,7 @@ let lists = [];
 let cur = null;
 let activeCompany = 0;
 let openCards = new Set();
-const APP_VERSION = "v1.3 · 11 Dec 2026 00:46 UTC";
+const APP_VERSION = "v1.4 · 11 Dec 2026 00:49 UTC";
 let pickerQuery = "";
 let tab = "list";
 
@@ -715,6 +723,9 @@ const DZ_STATS = ["SP", "RA", "FI", "SV", "AR", "HP", "SZ", "BASE"];
 const DZ_LIMIT = 150;
 const DZ_LIMITS = [100, 150, 200, 250, 300];
 const DZ_TYPES = ["Leader", "Troop", "Specialist", "Support", "Living Legend"];
+const DZ_TYPE_LABEL = {"Leader": "Leaders", "Troop": "Troops", "Specialist": "Specialists", "Support": "Support", "Living Legend": "Living Legends"};
+const DZ_TYPE_VAR = {"Leader": "--hq", "Troop": "--troop", "Specialist": "--spec", "Support": "--sup", "Living Legend": "--super"};
+const dzOpenAdd = new Set();
 const dzLimitOf = l => (l && l.limit) || DZ_LIMIT;
 const DZ_LS = "ewp_dz_lists_v1";
 let dzLists = [];
@@ -814,13 +825,24 @@ function dzCatalogueHtml(fid) {
     const first = cat[g.items[0]];
     const pts = g.items.map(i => cat[i].pts), vps = g.items.map(i => cat[i].vp);
     const range = Math.min(...pts) === Math.max(...pts) ? `${pts[0]} pts, ${vps[0]} VP` : `${Math.min(...pts)}–${Math.max(...pts)} pts`;
-    const head = `<summary><b>${esc(g.base)}</b><span>${first.type ? esc(first.type) + ", " : ""}${range}</span></summary>`;
-    if (g.items.length === 1) return `<details class="dz-fold dz-addunit">${head}${dzUnitHtml(first)}${dzAddBtn(dzCurList(), cat, g.items[0])}</details>`;
+    const why = dzAddBlock(dzCurList(), first);
+    const pp = Math.min(...pts) === Math.max(...pts) ? `${pts[0]}` : `${Math.min(...pts)}+`;
+    const thumb = first.img ? `<img class="thumb" src="${esc(first.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : `<span class="thumb none"></span>`;
+    const sub = `${first.type ? esc(first.type) + " · " : ""}${range}${g.items.length > 1 ? ` · ${g.items.length} loadouts` : ""}`;
+    const head = `<summary class="prow${why ? " off" : ""}">${thumb}<div class="nm"><b>${esc(g.base)}</b><span class="sub">${sub}</span><span class="why">${esc(why)}</span></div><span class="p">${pp}</span><button class="add" data-addunit="${g.items[0]}"${why ? ` disabled title="${esc(why)}"` : ` title="Add to list"`} aria-label="Add ${esc(g.base)}">+</button></summary>`;
+    const open = dzOpenAdd.has(g.base) ? " open" : "";
+    if (g.items.length === 1) return `<details class="dz-addunit" data-base="${esc(g.base)}"${open}>${head}<div class="dz-addbody">${dzUnitHtml(first)}${dzAddBtn(dzCurList(), cat, g.items[0])}</div></details>`;
     const opts = g.items.map(i => `<option value="${i}">${esc(loadout(cat[i].name))}: ${cat[i].pts} pts, ${cat[i].vp} VP</option>`).join("");
     const variants = g.items.map((i, k) => `<div class="dz-variant"${k ? " hidden" : ""} data-variant="${i}">${dzUnitHtml(cat[i])}</div>`).join("");
-    return `<details class="dz-fold dz-addunit">${head}<label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}${dzAddBtn(dzCurList(), cat, g.items[0])}</details>`;
+    return `<details class="dz-addunit" data-base="${esc(g.base)}"${open}>${head}<div class="dz-addbody"><label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}${dzAddBtn(dzCurList(), cat, g.items[0])}</div></details>`;
   };
-  return groups.map(row).join("");
+  const typeOf = g => cat[g.items[0]].type || "";
+  const order = [...DZ_TYPES, ""];
+  return order.map(t => {
+    const gs = groups.filter(g => (DZ_TYPES.includes(typeOf(g)) ? typeOf(g) : "") === t);
+    if (!gs.length) return "";
+    return `<div class="grp dz-grp"><i class="sw" style="background:var(${DZ_TYPE_VAR[t] || "--dim"})"></i>${DZ_TYPE_LABEL[t] || "Other"}</div>${gs.map(row).join("")}`;
+  }).join("") + `<p class="hint dz-pickhint">Tap a unit to see its profile and loadouts. + adds the first loadout. Greyed units explain why they can't be added.</p>`;
 }
 
 function dzCheck(units) {
@@ -1066,6 +1088,7 @@ document.querySelector("main").addEventListener("click", e => {
   }
   if ((x = hit("data-list"))) { const l = dzFindList(x.dataset.list); if (l) return dzGo(dzListNav(l)); }
   if ((x = hit("data-addunit"))) {
+    e.preventDefault();
     const l = dzFindList(dzNav.list);
     const base = l && ((DZ.catalogue || {})[l.faction] || [])[+x.dataset.addunit];
     const u = dzWithChosen(base, x.closest("details"));
@@ -1086,12 +1109,18 @@ document.querySelector("main").addEventListener("click", e => {
   }
 });
 
+document.querySelector("main").addEventListener("toggle", e => {
+  const d = e.target;
+  if (!d.matches || !d.matches(".dz-addunit[data-base]")) return;
+  if (d.open) dzOpenAdd.add(d.dataset.base); else dzOpenAdd.delete(d.dataset.base);
+}, true);
 function dzRefreshAdd(d) {
-  const btn = d.querySelector("[data-addunit]"), l = dzCurList();
-  const cat = (DZ.catalogue || {})[l ? l.faction : null] || [];
-  const why = dzAddBlock(l, dzWithChosen(cat[+btn.dataset.addunit], d));
-  btn.disabled = !!why; btn.title = why;
-  btn.nextElementSibling.textContent = why;
+  const l = dzCurList(), cat = (DZ.catalogue || {})[l ? l.faction : null] || [];
+  const btns = d.querySelectorAll("[data-addunit]");
+  const why = dzAddBlock(l, dzWithChosen(cat[+btns[0].dataset.addunit], d));
+  btns.forEach(b => { b.disabled = !!why; b.title = why || "Add to list"; const n = b.nextElementSibling; if (n && n.classList.contains("dz-why")) n.textContent = why; });
+  d.querySelector("summary").classList.toggle("off", !!why);
+  d.querySelector("summary .why").textContent = why;
 }
 function dzSetEquip(inp) {
   const l = dzCurList(), u = l && l.units[+inp.dataset.eqidx];
@@ -1113,7 +1142,7 @@ document.querySelector("main").addEventListener("change", e => {
   if (!e.target.matches("[data-loadout]")) return;
   const d = e.target.closest("details"), v = e.target.value;
   d.querySelectorAll(".dz-variant").forEach(x => x.hidden = x.dataset.variant !== v);
-  d.querySelector("[data-addunit]").dataset.addunit = v;
+  d.querySelectorAll("[data-addunit]").forEach(b => b.dataset.addunit = v);
   dzRefreshAdd(d);
 });
 

@@ -213,3 +213,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.1 (11 Dec 2026): first version stamp; Deadzone single-model pictures from Ian's zip (see src/design.md, Deadzone unit pictures).
 - v1.2 (11 Dec 2026): Deadzone faction colors and Deadzone opens to the last list (see src/design.md, Deadzone faction colors and resume).
 - v1.3 (11 Dec 2026): Deadzone list page uses the Epic Warpath panels, headings and tabs (Units, Add Units, Summary); no Back button on the list (see src/design.md, Deadzone list page layout).
+- v1.4 (11 Dec 2026): Deadzone Add Units rows show picture, name, points and a + button like Epic Warpath, grouped by type, and open for loadouts and the full profile (see src/design.md, Deadzone Add Units cards).
