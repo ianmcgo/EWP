@@ -1207,7 +1207,7 @@
  },
  {
   "title": "Sigrúnn Pattern Dropship",
-  "slug": "sigr-nn-pattern-dropship",
+  "slug": "sigrunn-pattern-dropship",
   "kind": "vehicle",
   "aliases": [
    "Sigrúnn Pattern Dropship"
@@ -1592,6 +1592,687 @@
   "aliases": [],
   "index": true,
   "text": "Every weapon in the army data that does not have its own page, with its stats and the units that carry it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Ka'la Lightstar",
+  "slug": "kala-lightstar",
+  "kind": "person",
+  "aliases": [
+   "Ka’la",
+   "Ka-la",
+   "Ka'la"
+  ],
+  "text": "Ka'la Lightstar is an Asterian overseer of Clade Burning Tide. When the clade picked up a distress call from Research Station Gorgon, she went to investigate at once rather than wait for the Tesseract, taking a trio of her best cyphers.\n\nShe stayed safe aboard the Chira in orbit and guided the cyphers through the station with her mind. In its computers she kept finding references to Professor Hiraku Kaneko and a stolen design for a wormhole device, and her cyphers then met the Nightstalkers coming through it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pyraxis of the Burning Tide",
+  "slug": "pyraxis-of-the-burning-tide",
+  "kind": "person",
+  "aliases": [
+   "Pyraxis"
+  ],
+  "text": "Pyraxis is one of the three Asterians of Clade Burning Tide who survived the first Nightstalker encounter. The Matsudan rescued him, and he swore his allegiance to them in return.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Chief Mahúar",
+  "slug": "chief-mahuar",
+  "kind": "person",
+  "aliases": [
+   "Mahúar",
+   "Mauhúar",
+   "Chief Mauhúar"
+  ],
+  "text": "Chief Mahúar, commander of the Red Hand mercenaries, led the Marauders in the Mandrake Rebellion. He happened to be on TCx87653c with 20,000 Orc Commandos when the coup was set in motion, something its planners had not accounted for.\n\nHe is a legend among the Gorans. His name is engraved on the barrels of a hundred thousand guntracks, and only he had the strength of will to bind the quarrelling tribes of Gora into a force that threatened the galaxy. The spelling varies between sources (Mahúar and Mauhúar).",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Marshal Tung",
+  "slug": "marshal-tung",
+  "kind": "person",
+  "aliases": [
+   "Mahu’Oran",
+   "Mahu'Oran"
+  ],
+  "text": "Marshal Tung is the name used by the massive orc whose real name is Mahu'Oran. He is the grandson of Chief Mahúar, the Marauder leader of the Mandrake Rebellion, and he has a vision of his own. He leads a cadre of non-humans cast out from the rest of the Five Spheres, whose plans have been nearly a century in the making.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Gavriel Mandrake",
+  "slug": "gavriel-mandrake",
+  "kind": "person",
+  "aliases": [
+   "Gavriel Mandrak"
+  ],
+  "text": "Gavriel Mandrake was the CEO of Romasko Holdings. His ambitions, together with an insignificant planet named TCx87653c, are where the Mandrake Rebellion began for the Marauders. The source text spells the name \"Mandrak e\", which is almost certainly a typo for Mandrake.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "General Ellen Ekpo",
+  "slug": "general-ellen-ekpo",
+  "kind": "person",
+  "aliases": [
+   "General Ekpo",
+   "Ellen Ekpo"
+  ],
+  "text": "General Ellen Ekpo led the Mars Corp expedition to Lagann in 687 AE. When the Bitasverd Forge Father clan refused her demands she walked out of the talks almost at once, and she is believed to have engineered the fight on purpose. Her aim was not just to take the planet but to show what a battalion of unrestrained Marauders could do. Lagann was the first time a corporation used Marauders as a tool of diplomacy.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Captain Apaugh",
+  "slug": "captain-apaugh",
+  "kind": "person",
+  "aliases": [
+   "Apaugh"
+  ],
+  "text": "Apaugh was the orc captain of two divisions of Orc Commandos under General Ekpo at Lagann. He relished the task, and within two months his Commandos had killed more than four thousand Brokkrs and Steel Warriors, driving Clan Bitasverd out of the system.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "General Julius Klimt",
+  "slug": "general-julius-klimt",
+  "kind": "person",
+  "aliases": [
+   "General Klimt",
+   "Julius Klimt",
+   "Klimt"
+  ],
+  "text": "General Julius Klimt was a celebrated soldier with a reputation for shrewd and unexpected tactics. After the disastrous first contact on Gora, Klandax ordered him to firebomb the planet from orbit. He ignored the order and landed on Gora alone and unarmed instead. He had studied spy-drone footage of the Gorans and saw in them a military potential no other race had shown, which led to the orcs becoming the GCPS's mercenaries, the Marauders.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Commander Prakal Mitrandesh",
+  "slug": "commander-prakal-mitrandesh",
+  "kind": "person",
+  "aliases": [
+   "Mitrandesh",
+   "Commander Mitrandesh"
+  ],
+  "text": "Commander Prakal Mitrandesh led the Klandax strike force sent to Gora after the first expedition went silent in 644 AE. Unwilling to take chances, he landed his whole force of 5,000 marines with armour and support. It was not enough, and his final fortification was overrun by the Gorans.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "General Elias Mannerheim",
+  "slug": "general-elias-mannerheim",
+  "kind": "person",
+  "aliases": [
+   "Mannerheim"
+  ],
+  "text": "General Elias Mannerheim heads Enforcer High Command, to which the commander of every Enforcer battalion reports directly.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Artemis Connor",
+  "slug": "artemis-connor",
+  "kind": "person",
+  "aliases": [
+   "Artemis Connor"
+  ],
+  "text": "Artemis Connor is the CEO of Mazon Labs, a post he has held for an unusually long time. In public he is all shareholder-pleasing smiles, but there are whispers of a much murkier Mazon Labs beneath, including a worrying link between Plague outbreaks and planets where Mazon has research facilities.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Rupert Connor",
+  "slug": "rupert-connor",
+  "kind": "person",
+  "aliases": [
+   "Rupert Connor"
+  ],
+  "text": "Rupert Connor founded Mazon Labs. He was a distant relation of Johnson Mazon, and the company passed down through the Connor family to Artemis Connor.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Johnson Mazon",
+  "slug": "johnson-mazon",
+  "kind": "person",
+  "aliases": [
+   "Johnson Mazon"
+  ],
+  "text": "Johnson Mazon is the namesake of the Mazon companies. Mazon Labs was founded by his distant relation Rupert Connor.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Professor Hiraku Kaneko",
+  "slug": "professor-hiraku-kaneko",
+  "kind": "person",
+  "aliases": [
+   "Hiraku Kaneko",
+   "Hiraku"
+  ],
+  "text": "Professor Hiraku Kaneko was a scientist at Mazon Propulsion Systems who developed the Voltex Generator, a device that opened wormholes. He hoped it would replace the McKinley Drive for interstellar travel. During test 47a at Pluton III the wormhole connected to somewhere unknown instead of the sister lab on Pluton II, and the first Nightstalkers came through. He is now dead, and a former colleague later stole his designs.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Alice Kaneko",
+  "slug": "alice-kaneko",
+  "kind": "person",
+  "aliases": [
+   "Alice Kaneko"
+  ],
+  "text": "Alice Kaneko took part in Voltex Generator test 47a at Pluton III. She was the one who reported that Pluton II had no connection, moments before something began moving in the rift.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Professor Mortimer Connolly",
+  "slug": "professor-mortimer-connolly",
+  "kind": "person",
+  "aliases": [
+   "Mortimer Connolly",
+   "Professor Connolly"
+  ],
+  "text": "Professor Mortimer Connolly powered up the machinery for Voltex Generator test 47a at Pluton III, and was the first to see something moving in the rift.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Ruth Harding",
+  "slug": "ruth-harding",
+  "kind": "person",
+  "aliases": [
+   "Ruth Harding",
+   "Miss Harding"
+  ],
+  "text": "Ruth Harding was the Mazon Propulsion Systems COO who attended Voltex Generator test 47a at Pluton III, the test that let the Nightstalkers in.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Renaldo Abominava",
+  "slug": "renaldo-abominava",
+  "kind": "person",
+  "aliases": [
+   "Renaldo Abominava"
+  ],
+  "text": "Renaldo Abominava is a bio-scientist recently taken on by Mazon Labs. His dubious procedures created the Reanimation Division, which uses cybernetic implants to turn subjects into mindless soldiers that follow orders without hesitation.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Commander Graves",
+  "slug": "commander-graves",
+  "kind": "person",
+  "aliases": [
+   "Commander Graves"
+  ],
+  "text": "Commander Graves is a stoic Mazon Labs veteran from the Eiras complex. Mazon Life's bio-engineering keeps him alive as he infiltrates, or even starts, Deadzones for Mazon's goals.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dr. Koyner",
+  "slug": "dr-koyner",
+  "kind": "person",
+  "aliases": [
+   "Koyner"
+  ],
+  "text": "Dr. Koyner is a Mazon Labs genius from the Eiras complex. Like Commander Graves, he is kept alive by Mazon Life's bio-engineering and works in Deadzones to further Mazon's aims.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Severin Roth",
+  "slug": "severin-roth",
+  "kind": "person",
+  "aliases": [
+   "Severin Roth"
+  ],
+  "text": "Severin Roth is one of the known members of the Council of Seven.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Eskander Hurte",
+  "slug": "eskander-hurte",
+  "kind": "person",
+  "aliases": [
+   "Eskander Hurte"
+  ],
+  "text": "Eskander Hurte is a known member of the Council of Seven, linked to the Tolvit-Hathway corporation.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Councillor Lang",
+  "slug": "councillor-lang",
+  "kind": "person",
+  "aliases": [
+   "Councillor Lang"
+  ],
+  "text": "Councillor Lang is one of the known members of the Council of Seven.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Wrath",
+  "slug": "wrath",
+  "kind": "person",
+  "aliases": [
+   "Wrath"
+  ],
+  "text": "Wrath is a rogue Judwan assassin. In 986 AE, while under Enforcer control, he killed a member of the Council of Seven, and he has since escaped. He also appears as a mercenary model in Deadzone.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Ingulf Krestursson",
+  "slug": "ingulf-krestursson",
+  "kind": "person",
+  "aliases": [
+   "Ingulf Krestursson",
+   "Ingulf"
+  ],
+  "text": "Ingulf Krestursson, called \"the Dragon\" by his people, is the lord of the Forge Father clan Krestursson. He led the Steel Warriors in the siege of Triton with two goals: to seize its seams of primordial metal, and to start a war between the Forge Fathers and the GCPS. That conflict became Operation Heracles.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Stik Krestursson",
+  "slug": "stik-krestursson",
+  "kind": "person",
+  "aliases": [
+   "Stik Krestursson"
+  ],
+  "text": "Stik Krestursson is a Forge Lord who argued for a far less violent way to end the War of the Short Front, rather than wiping humanity out and wasting the resources that would be destroyed along with them.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Farangir",
+  "slug": "farangir",
+  "kind": "person",
+  "aliases": [
+   "Farangir"
+  ],
+  "text": "Farangir is a hero of Forge Father legend, the bold and courageous son of the dragon-king Frakkir. His brother Murakin tricked him into breathing fire on the ingot of Primordial Metal his father had given him. The ingot shattered and scattered into space, and in the legend this is how every element in creation came to be.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Murakin",
+  "slug": "murakin",
+  "kind": "person",
+  "aliases": [
+   "Murakin"
+  ],
+  "text": "Murakin is the devious son of the dragon-king Frakkir in Forge Father legend. He tricked his brother Farangir into destroying the ingot of Primordial Metal, then hid many of its fragments in the dark places of the universe. The Sons of the Dark Star are said to emerge from these black holes.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Great King Frakkir",
+  "slug": "great-king-frakkir",
+  "kind": "person",
+  "aliases": [
+   "Frakkir"
+  ],
+  "text": "In Forge Father legend, the Great King Frakkir was a dragon mightier than fire who ruled over everything before the universe existed. He was the father of Farangir and Murakin.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Gert Ameenajad III",
+  "slug": "gert-ameenajad-iii",
+  "kind": "person",
+  "aliases": [
+   "Gert Ameenajad"
+  ],
+  "text": "Gert Ameenajad III translated an abridged version of the Legend of Farangir and Murakin for the Exo Counter-Threat Unit.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Toshiyori",
+  "slug": "toshiyori",
+  "kind": "person",
+  "aliases": [
+   "Toshiyori"
+  ],
+  "text": "Toshiyori is the champion the Matsari send into battle, in their finest armour, to defend the honour of the old Matsudan families.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Jesus Ortiz",
+  "slug": "jesus-ortiz",
+  "kind": "person",
+  "aliases": [
+   "Jesus Ortiz"
+  ],
+  "text": "Jesus Ortiz invented DreadBall in 896 AE and heads the DreadBall Governing Body.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Digby",
+  "slug": "digby",
+  "kind": "person",
+  "aliases": [
+   "Digby"
+  ],
+  "text": "Digby is the DreadBall official behind the risky decision to let a Rebellion team play in officially sanctioned leagues.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Corporal Jac Rieger",
+  "slug": "corporal-jac-rieger",
+  "kind": "person",
+  "aliases": [
+   "Jac Rieger",
+   "Rieger"
+  ],
+  "text": "Corporal Jac Rieger leads 3rd platoon in a short story on The Plague page, dug in on the flank of an advance into an infected city.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sergeant Connelly",
+  "slug": "sergeant-connelly",
+  "kind": "person",
+  "aliases": [
+   "Sergeant Connelly"
+  ],
+  "text": "Sergeant Connelly led the Enforcer strike team sent into Pluton III. His recovered comms recording describes creatures in the fog that laser fire passed straight through. The team went dark soon afterwards.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Lieutenant Jenkins",
+  "slug": "lieutenant-jenkins",
+  "kind": "person",
+  "aliases": [
+   "Lieutenant Jenkins"
+  ],
+  "text": "Lieutenant Jenkins served in Sergeant Connelly's strike team on Pluton III, and reported that her laser blast went straight through one of the creatures.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Fillon",
+  "slug": "fillon",
+  "kind": "person",
+  "aliases": [
+   "Fillon"
+  ],
+  "text": "Fillon is the Reb leader of team OTR-9 in the short story on the Rebs page. Trapped in a ruined diner by Marauder Commandos, she rallies her survivors to break out towards the water tower.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Belwin",
+  "slug": "belwin",
+  "kind": "person",
+  "aliases": [
+   "Belwin"
+  ],
+  "text": "Belwin is a Reb trooper in Fillon's team in the Rebs short story, whose frag grenade covers the breakout.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Radna",
+  "slug": "radna",
+  "kind": "person",
+  "aliases": [
+   "Radna"
+  ],
+  "text": "Radna is the Reb medic in Fillon's team in the Rebs short story.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Nolan",
+  "slug": "nolan",
+  "kind": "person",
+  "aliases": [
+   "Nolan"
+  ],
+  "text": "Nolan is a Judwan Reb in Fillon's team in the Rebs short story, killed by an Orc Commando while Radna treated his wounds.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Joruk",
+  "slug": "joruk",
+  "kind": "person",
+  "aliases": [
+   "Joruk"
+  ],
+  "text": "Joruk is a Grogan Reb in Fillon's team in the Rebs short story. His Onslaught Cannon holds off the attacking Marauders.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Mandrake Rebellion",
+  "slug": "mandrake-rebellion",
+  "kind": "event",
+  "aliases": [
+   "Mandrake Rebellion"
+  ],
+  "text": "The Mandrake Rebellion began in 850 AE when Orcs in the Mandrake Sector rose against their GCPS employers. It was not a spontaneous revolt. The Council of Seven manipulated the Marauders into rebelling so that it could unite the quarrelling corporations behind it, and Romasko Holdings' CEO Gavriel Mandrake was involved in setting it up.\n\nThe planners did not count on how many Marauders would be gathered in one place, on Chief Mahúar being on TCx87653c with 20,000 Orc Commandos, or on how eager the orcs were for war. The rebellion nearly toppled the GCPS. It was won with the first prototype Enforcers, and the Council came out of it with the political capital to take absolute power. The Battle for Nihil Rex later wiped out most of the Marauders.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pluton Disaster",
+  "slug": "pluton-disaster",
+  "kind": "event",
+  "aliases": [
+   "Pluton Disaster"
+  ],
+  "text": "The Pluton Disaster was the first full Nightstalker incursion. After smaller breakouts at the Mazon Propulsion Systems laboratory on Pluton III, which the company kept quiet, anywhere from a dozen to a hundred portals opened across the planet. Hordes of creatures flooded the streets and hab-blocks. An Enforcer strike team sent in went silent, and the Council had the Enforcer ship in orbit destroy the planet below.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pollux Betrayal",
+  "slug": "pollux-betrayal",
+  "kind": "event",
+  "aliases": [
+   "Pollux Betrayal"
+  ],
+  "text": "The Pollux Betrayal happened in the years before the GCPS was founded. Together with the extinction of the Mojat, it led to the New World Wars.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "New World Wars",
+  "slug": "new-world-wars",
+  "kind": "event",
+  "aliases": [
+   "New World Wars"
+  ],
+  "text": "The New World Wars broke out after the Pollux Betrayal and the extinction of the Mojat. In their wake, the seven corporate leaders who had acted as a coordinating committee built the structure that bound the corporations together, and the Council of Seven and the GCPS were formally founded.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "War with the Mojat",
+  "slug": "war-with-the-mojat",
+  "kind": "event",
+  "aliases": [
+   "war with the Mojat"
+  ],
+  "text": "The war with the Mojat began in 73 BE, as humanity was leaving Old Earth, and ended with the Mojat made extinct.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "First contact on Gora",
+  "slug": "first-contact-on-gora",
+  "kind": "event",
+  "aliases": [
+   "644AE",
+   "644 AE"
+  ],
+  "text": "In 644 AE a Klandax Corp expedition landed on Gora and began sending back reports of a hostile native race before falling silent. A strike force of 5,000 marines under Commander Prakal Mitrandesh followed and was overrun. Klandax ordered the planet firebombed, but General Julius Klimt landed alone and unarmed instead. He saw how quickly the Gorans grasped warfare, and his approach led to the orcs being hired as the GCPS's mercenaries, the Marauders.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Capture of Lagann",
+  "slug": "capture-of-lagann",
+  "kind": "event",
+  "aliases": [
+   "Capture of Lagann"
+  ],
+  "text": "In 687 AE Mars Corp arrived to exploit Lagann and found a Bitasverd Forge Father clan already there. General Ellen Ekpo walked out of the talks, and Captain Apaugh's Orc Commandos killed more than four thousand Brokkrs and Steel Warriors in under 60 days. Clan Bitasverd left the system, and Lagann became the first time a corporation used Marauders as a tool of diplomacy.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "First contact with the Forge Fathers",
+  "slug": "first-contact-with-the-forge-fathers",
+  "kind": "event",
+  "aliases": [
+   "353AE",
+   "348 AE"
+  ],
+  "text": "Spitzenner, in 353 AE, was the first recorded contact between humans and Forge Fathers, during the GCPS's Third Sphere expansion. Corporate settlers had moved onto what looked like an empty world, not knowing that the Strikkhamr clan already claimed it. (The GCPS timeline gives the date of first contact as 348 AE.) The killing of those settlers began the War of the Short Front.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "War of the Short Front",
+  "slug": "war-of-the-short-front",
+  "kind": "event",
+  "aliases": [
+   "War of the Short Front",
+   "Short Front"
+  ],
+  "text": "The War of the Short Front began when the Forge Fathers exterminated the human colonists on Spitzenner. More clans and corporations were dragged in as the dwarfs found human colonies on worlds they thought were theirs. Fleets were reduced to drifting hulks, armies were wiped out and planets were made uninhabitable. In the end Forge Lords such as Stik Krestursson pushed for a less destructive way to settle the conflict.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Operation Heracles",
+  "slug": "operation-heracles",
+  "kind": "event",
+  "aliases": [
+   "Operation Heracles"
+  ],
+  "text": "Operation Heracles is the conflict sparked when Ingulf Krestursson's Steel Warriors besieged the corporate forces on Triton, both to seize its primordial metal and to start a war with the GCPS. Operation Heracles is also the name of the Firefight starter set, which pits Forge Fathers against the Enforcers.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Battle of Aizu",
+  "slug": "battle-of-aizu",
+  "kind": "event",
+  "aliases": [
+   "Battle of Aizu",
+   "Aizu"
+  ],
+  "text": "The Battle of Aizu was an early disaster for the Rebellion. An Enforcer armada destroyed nearly two thirds of the assembled rebel fleet, which pushed the survivors into the small, independent crews the Rebs use today.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Battle of Deneb",
+  "slug": "battle-of-deneb",
+  "kind": "event",
+  "aliases": [
+   "Battle of Deneb",
+   "Deneb"
+  ],
+  "text": "Some thirty years ago, systems that had broken away from corporate control and founded a republic lost their navy in a crushing defeat around the white star Deneb, and were brought back under control. The Council now believes Deneb was only a delaying action. Much of the Reb military escaped with millions of refugees on colony ships, and the Rebs have been building new armies since.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Battle for Nihil Rex",
+  "slug": "battle-for-nihil-rex",
+  "kind": "event",
+  "aliases": [
+   "Nihil Rex"
+  ],
+  "text": "The Battle for Nihil Rex, after the Mandrake Rebellion, wiped out more than eighty percent of the Marauders alive at the time. The survivors were scattered in bands too small to be a threat, or hunted down by the Enforcers. They held no grudge against the GCPS, and they were too useful to exterminate.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Battle of Ewan-Io",
+  "slug": "battle-of-ewan-io",
+  "kind": "event",
+  "aliases": [
+   "Ewan-Io"
+  ],
+  "text": "At the Ewan-Io waypoint in the Yukatrin sector, an armada from Clade Sleek Moon Rising ambushed and devastated the McAlpine corporation's colonisation fleet. It was part of the Tesseract's campaign to drive humans out of the Silent Lands.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Nexus Psi outbreak",
+  "slug": "nexus-psi-outbreak",
+  "kind": "event",
+  "aliases": [
+   "Nexus Psi"
+  ],
+  "text": "The GCPS operation to contain the Plague on Nexus Psi was a disaster. The outbreak spread until the whole planet was overrun, and errors and delays in setting up the quarantine blockade let Reb cells and others breach it again and again. It ended the Asterians' watchful neutrality. Deadzone: Nexus Psi (2014) was also the game's first campaign book.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Destruction of Matsudo",
+  "slug": "destruction-of-matsudo",
+  "kind": "event",
+  "aliases": [
+   "Destruction of Matsudo",
+   "Matsudo"
+  ],
+  "text": "The Matsudan homeworld of Matsudo was destroyed, and its official fate is unknown because the Matsudan keep it secret. Surviving records speak of a great beast that rose from the ocean and destroyed cities like a child kicking over toys, and some say it came to punish a house for a great sin. After Matsudo fell, the Tesseract agreed to take the Matsudan in, and they settled on Neo Matsudo.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Assassination of a Councillor",
+  "slug": "assassination-of-a-councillor",
+  "kind": "event",
+  "aliases": [
+   "986 AE"
+  ],
+  "text": "In 986 AE the Judwan assassin Wrath killed a member of the Council of Seven while he was supposed to be under Enforcer control, and then escaped.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Project Ichiban",
+  "slug": "project-ichiban",
+  "kind": "event",
+  "aliases": [
+   "Project Ichiban"
+  ],
+  "text": "Project Ichiban was the Council programme that produced the Enforcers. As it began to succeed, the Council asked the Forge Fathers to build armoured suits like their Forge Guard wear. The trade concessions it paid the Star Realm for them were huge and are still in force.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sphere expansions",
+  "slug": "sphere-expansions",
+  "kind": "event",
+  "aliases": [
+   "Sphere Expansion",
+   "Sphere licensing"
+  ],
+  "text": "The GCPS grew in licensed waves called Spheres. Corporation Central was founded in 0 AE, the start of the GCPS. Second Sphere licensing began in 133 AE and Third Sphere licensing in 340 AE, which led to first contact with the Forge Fathers. The Fourth Sphere began in 635 AE and brought in the Teratons and the Chovar, and the Fifth Sphere took humanity on towards the Death Arc.",
   "ew": null,
   "dz": null
  }
