@@ -51,4 +51,13 @@
 - The list page has no Back button. Faction and team pages keep theirs. Other lists are reached through My Lists.
 - Bottom tabs for both games read Units (with points), Add Units, Summary, Dice, Rules. The empty list shows an "Add units" button on phones (data-goadd) that opens the Add Units tab, like Epic Warpath's empty company.
 - Deadzone Summary keeps its own content (type counts, composition issues, keywords); Epic Warpath's stat tiles, stratagems and Command Dice have no Deadzone equivalent.
-- Phase 2 (not built yet): Add Units entries become picture and name cards that expand for details. Phase 3: polish and print check.
+- Phase 3 (not built yet): polish and print check.
+
+## Deadzone Add Units cards (v1.4, phase 2)
+
+- dzCatalogueHtml groups catalogue entries by base name (one row per unit, all loadouts inside) and lists them under type headings in the order Leaders, Troops, Specialists, Support, Living Legends, then Other, using the Epic Warpath .grp swatch colors (DZ_TYPE_VAR, DZ_TYPE_LABEL).
+- Each unit is a details.dz-addunit whose summary reuses the Warpath .prow markup: .thumb picture (hatched box when there is none), name, type, points and VP or range, loadout count, a .why line when it cannot be added, the points (lowest with + when loadouts differ) and a + button.
+- The + button adds the selected loadout (the first one until the card is opened and changed) with no equipment. Its click calls preventDefault so it does not open the card. Disabled buttons show the reason in the row.
+- Opening the card shows the loadout select, the full profile and the Add to list button, as before. dzRefreshAdd updates both buttons, the row's greyed state and its .why text when the loadout or equipment changes.
+- dzOpenAdd keeps which cards are open (by base name, captured with a toggle listener on main) so they stay open after adding a unit.
+- The sticky Add Units heading now has a panel background so rows don't show through it (Epic Warpath too).
