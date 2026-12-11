@@ -1,0 +1,3469 @@
+[
+ {
+  "name": "Ka'la Lightstar",
+  "type": "person",
+  "aliases": [
+   "Ka’la",
+   "Ka-la",
+   "Overseer Ka’la"
+  ],
+  "note": "Asterian overseer of Clade Burning Tide who investigated the Nightstalker incursion with her cyphers",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Pyraxis of the Burning Tide",
+  "type": "person",
+  "aliases": [
+   "Pyraxis"
+  ],
+  "note": "Asterian rescued by the Matsudan who now serves them",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Mahu'Oran (Chief Mahúar, Marshal Tung)",
+  "type": "person",
+  "aliases": [
+   "Mahu’Oran",
+   "Mahúar",
+   "Mauhúar",
+   "Marshal Tung",
+   "Chief Mahúar",
+   "Chief Mauhúar"
+  ],
+  "note": "Goran leader of the Marauders in the Mandrake Rebellion, also called Chief Mahúar and Marshal Tung",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "marauders"
+  ]
+ },
+ {
+  "name": "Gavriel Mandrake",
+  "type": "person",
+  "aliases": [
+   "Gavriel Mandrak"
+  ],
+  "note": "Romasko Holdings CEO whose ambitions began the Mandrake Rebellion (the source text splits it as 'Mandrak e')",
+  "status": "check: spelling",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "General Ellen Ekpo",
+  "type": "person",
+  "aliases": [
+   "General Ekpo",
+   "Ellen Ekpo"
+  ],
+  "note": "GCPS general whose command included Orc Commandos",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Captain Apaugh",
+  "type": "person",
+  "aliases": [
+   "Apaugh"
+  ],
+  "note": "Orc captain of two divisions of Orc Commandos under General Ekpo",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "General Julius Klimt",
+  "type": "person",
+  "aliases": [
+   "General Klimt",
+   "Julius Klimt",
+   "Klimt"
+  ],
+  "note": "GCPS general linked to a sphere expansion",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "General Elias Mannerheim",
+  "type": "person",
+  "aliases": [
+   "Mannerheim"
+  ],
+  "note": "Enforcer-related general named in the Enforcers article",
+  "status": "check: role",
+  "mentioned_in": [
+   "enforcers"
+  ]
+ },
+ {
+  "name": "Commander Prakal Mitrandesh",
+  "type": "person",
+  "aliases": [
+   "Mitrandesh",
+   "Commander Mitrandesh"
+  ],
+  "note": "Commander named in the GCPS lore",
+  "status": "check: role",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Artemis Connor",
+  "type": "person",
+  "aliases": [
+   "Artemis Connor",
+   "Artemis’"
+  ],
+  "note": "Long-serving CEO of Mazon Labs",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Rupert Connor",
+  "type": "person",
+  "aliases": [
+   "Rupert Connor"
+  ],
+  "note": "Founder of Mazon Labs, a distant relation of Johnson Mazon",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Johnson Mazon",
+  "type": "person",
+  "aliases": [
+   "Johnson Mazon"
+  ],
+  "note": "Ancestor figure of the Mazon corporations",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Professor Hiraku Kaneko",
+  "type": "person",
+  "aliases": [
+   "Hiraku Kaneko",
+   "Hiraku"
+  ],
+  "note": "Mazon Propulsion Systems scientist whose wormhole research led to the Nightstalkers",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Alice Kaneko",
+  "type": "person",
+  "aliases": [
+   "Alice Kaneko"
+  ],
+  "note": "Present at the Voltex Generator test",
+  "status": "sure",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Professor Mortimer Connolly",
+  "type": "person",
+  "aliases": [
+   "Mortimer Connolly",
+   "Professor Connolly"
+  ],
+  "note": "Scientist at the Voltex Generator test",
+  "status": "sure",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Ruth Harding",
+  "type": "person",
+  "aliases": [
+   "Ruth Harding",
+   "Miss Harding"
+  ],
+  "note": "COO at the Voltex Generator test",
+  "status": "sure",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Renaldo Abominava",
+  "type": "person",
+  "aliases": [
+   "Renaldo Abominava"
+  ],
+  "note": "Bio-scientist behind Mazon Labs' Reanimation Division",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Commander Graves",
+  "type": "person",
+  "aliases": [
+   "Commander Graves"
+  ],
+  "note": "Mazon Labs commander kept alive by Mazon Life bio-engineering",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Dr. Koyner",
+  "type": "person",
+  "aliases": [
+   "Koyner"
+  ],
+  "note": "Mazon Labs genius kept alive by Mazon Life bio-engineering",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Severin Roth",
+  "type": "person",
+  "aliases": [
+   "Severin Roth"
+  ],
+  "note": "Known member of the Council of Seven",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "Eskander Hurte",
+  "type": "person",
+  "aliases": [
+   "Eskander Hurte"
+  ],
+  "note": "Council of Seven member (Tolvit-Hathway)",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "Councillor Lang",
+  "type": "person",
+  "aliases": [
+   "Councillor Lang"
+  ],
+  "note": "Council of Seven member",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "Wrath",
+  "type": "person",
+  "aliases": [
+   "Wrath"
+  ],
+  "note": "Judwan rogue assassin who killed a Council member in 986 AE. Probably the same Wrath as the Deadzone Mercs unit, so one page covers both",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "Ingulf Krestursson",
+  "type": "person",
+  "aliases": [
+   "Ingulf Krestursson",
+   "Ingulf"
+  ],
+  "note": "Forge Father clan lord known as 'the Dragon'",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers",
+   "gcps"
+  ]
+ },
+ {
+  "name": "Stik Krestursson",
+  "type": "person",
+  "aliases": [
+   "Stik Krestursson"
+  ],
+  "note": "Forge Lord who favoured a less violent path",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Farangir",
+  "type": "person",
+  "aliases": [
+   "Farangir"
+  ],
+  "note": "Figure of Forge Father legend tricked by his brother",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Murakin",
+  "type": "person",
+  "aliases": [
+   "Murakin"
+  ],
+  "note": "Farangir's brother in Forge Father legend",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Great King Frakkir",
+  "type": "person",
+  "aliases": [
+   "Frakkir"
+  ],
+  "note": "First king in Forge Father creation legend",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Gert Ameenajad III",
+  "type": "person",
+  "aliases": [
+   "Gert Ameenajad"
+  ],
+  "note": "Translator of the Legend of Farangir and Murakin for the Exo Counter-Threat Unit",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Toshiyori",
+  "type": "person",
+  "aliases": [
+   "Toshiyori"
+  ],
+  "note": "Champion of the Matsari",
+  "status": "check: may be a rank, not a name",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Jesus Ortiz",
+  "type": "person",
+  "aliases": [
+   "Jesus Ortiz"
+  ],
+  "note": "Inventor of DreadBall in 896 AE",
+  "status": "sure",
+  "mentioned_in": [
+   "dreadball"
+  ]
+ },
+ {
+  "name": "Corporal Jac Rieger",
+  "type": "person",
+  "aliases": [
+   "Rieger",
+   "Jac Rieger"
+  ],
+  "note": "Platoon leader in a Plague story",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Sergeant Connelly",
+  "type": "person",
+  "aliases": [
+   "Sergeant Connelly"
+  ],
+  "note": "Soldier whose comms recording describes a Nightstalker attack",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Lieutenant Jenkins",
+  "type": "person",
+  "aliases": [
+   "Lieutenant Jenkins"
+  ],
+  "note": "Soldier in the same recording",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Fillon",
+  "type": "person",
+  "aliases": [
+   "Fillon"
+  ],
+  "note": "Reb in a short story",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Belwin",
+  "type": "person",
+  "aliases": [
+   "Belwin"
+  ],
+  "note": "Reb in a short story",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Radna",
+  "type": "person",
+  "aliases": [
+   "Radna"
+  ],
+  "note": "Reb medic in a short story",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Nolan",
+  "type": "person",
+  "aliases": [
+   "Nolan"
+  ],
+  "note": "Wounded Reb in a short story",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Joruk",
+  "type": "person",
+  "aliases": [
+   "Joruk"
+  ],
+  "note": "Reb with an Onslaught Cannon in a short story",
+  "status": "check: minor story character",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Digby",
+  "type": "person",
+  "aliases": [
+   "Digby"
+  ],
+  "note": "DreadBall decision-maker in the Rebs lore",
+  "status": "check: minor",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Pluton III",
+  "type": "place",
+  "aliases": [
+   "Pluton III",
+   "Pluton City",
+   "Pluton"
+  ],
+  "note": "Planet of the Pluton Disaster, where the Nightstalkers first fully broke through",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "mazon-labs",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Pluton II",
+  "type": "place",
+  "aliases": [
+   "Pluton II"
+  ],
+  "note": "Planet in the Pluton system",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "mazon-labs",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Neo Matsudo",
+  "type": "place",
+  "aliases": [
+   "Neo Matsudo"
+  ],
+  "note": "New home of the Matsudan",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Dojomina",
+  "type": "place",
+  "aliases": [
+   "Dojomina"
+  ],
+  "note": "Capital city of Matsudo",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Kajima Belt",
+  "type": "place",
+  "aliases": [
+   "Kajima Belt"
+  ],
+  "note": "System incorporated by House Kajima",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Asteria",
+  "type": "place",
+  "aliases": [
+   "Asteria",
+   "Asteria Prime"
+  ],
+  "note": "Asterian home and empire",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "enforcers",
+   "forge-fathers",
+   "gcps",
+   "marauders",
+   "matsudan",
+   "the-plague",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Star Realm",
+  "type": "place",
+  "aliases": [
+   "Star Realm"
+  ],
+  "note": "Forge Father space, coreward of the GCPS",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "enforcers",
+   "forge-fathers",
+   "gcps"
+  ]
+ },
+ {
+  "name": "Death Arc (Silent Lands)",
+  "type": "place",
+  "aliases": [
+   "Death Arc",
+   "Silent Lands",
+   "So-var uk-ulash"
+  ],
+  "note": "Region in the Fifth Sphere where the Plague was found; Asterians call it the Silent Lands",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "marauders",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Old Earth",
+  "type": "place",
+  "aliases": [
+   "Old Earth"
+  ],
+  "note": "Humanity's origin world",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven",
+   "forge-fathers",
+   "gcps",
+   "marauders"
+  ]
+ },
+ {
+  "name": "The Five Spheres",
+  "type": "place",
+  "aliases": [
+   "First Sphere",
+   "Second Sphere",
+   "Third Sphere",
+   "Fourth Sphere",
+   "Fifth Sphere",
+   "Five Spheres"
+  ],
+  "note": "The expansion zones of the GCPS, First to Fifth Sphere",
+  "status": "check: one page or five",
+  "mentioned_in": [
+   "asterians",
+   "council-of-seven",
+   "gcps",
+   "marauders",
+   "nightstalkers",
+   "rebs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Gora",
+  "type": "place",
+  "aliases": [
+   "Gora"
+  ],
+  "note": "Homeworld of the Gorans (Marauder orcs)",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "marauders"
+  ]
+ },
+ {
+  "name": "Exham IV",
+  "type": "place",
+  "aliases": [
+   "Exham IV",
+   "Exham"
+  ],
+  "note": "World named in the Plague/GCPS lore",
+  "status": "check: context",
+  "mentioned_in": [
+   "asterians",
+   "forge-fathers",
+   "gcps",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Spitzenner",
+  "type": "place",
+  "aliases": [
+   "Spitzenner"
+  ],
+  "note": "Site of first human contact with the Forge Fathers",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Lagann (Capture of Lagann, 687 AE)",
+  "type": "place",
+  "aliases": [
+   "Capture of Lagann",
+   "Capture of Lagann (687 AE)",
+   "Lagann"
+  ],
+  "note": "World seized by Forge Fathers (Capture of Lagann, 687 AE); Forge Fathers held Lagann against Mars Corp",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "TCx87653c",
+  "type": "place",
+  "aliases": [
+   "TCx87653c"
+  ],
+  "note": "Insignificant planet at the start of the Mandrake Rebellion",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Mandrake Sector",
+  "type": "place",
+  "aliases": [
+   "Mandrake Sector"
+  ],
+  "note": "Sector where the Orc revolt began",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Soto Sector",
+  "type": "place",
+  "aliases": [
+   "Soto"
+  ],
+  "note": "Sector gripped by Plague panic after Parris",
+  "status": "sure",
+  "mentioned_in": [
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Parris",
+  "type": "place",
+  "aliases": [
+   "Parris"
+  ],
+  "note": "World lost to the Plague",
+  "status": "sure",
+  "mentioned_in": [
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Adriana",
+  "type": "place",
+  "aliases": [
+   "Adriana"
+  ],
+  "note": "First artefact-related Plague outbreak",
+  "status": "sure",
+  "mentioned_in": [
+   "containment-protocol"
+  ]
+ },
+ {
+  "name": "Research Station Gorgon",
+  "type": "place",
+  "aliases": [
+   "Research Station",
+   "Gorgon"
+  ],
+  "note": "Station on a former logging planet",
+  "status": "check: Gorgons are also a Nameless unit",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Craxis III",
+  "type": "place",
+  "aliases": [
+   "Craxis III",
+   "Craxis"
+  ],
+  "note": "World where Ka'la fought a Craxis lurcher",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Cavlax III",
+  "type": "place",
+  "aliases": [
+   "Cavlax III"
+  ],
+  "note": "World where Mazon Labs tested vaccines on the natives",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Eiras",
+  "type": "place",
+  "aliases": [
+   "Eiras"
+  ],
+  "note": "Site of a Mazon facility (Vector-P)",
+  "status": "check: also Eiras Contract Mercenaries",
+  "mentioned_in": [
+   "gcps",
+   "mazon-labs",
+   "star-saga",
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Perestia",
+  "type": "place",
+  "aliases": [
+   "Perestia"
+  ],
+  "note": "Prison planet",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Niobe Prime",
+  "type": "place",
+  "aliases": [
+   "Niobe Prime",
+   "Niobe"
+  ],
+  "note": "Site of the Niobe Prime Correctional Complex",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Triton",
+  "type": "place",
+  "aliases": [
+   "Triton"
+  ],
+  "note": "World besieged by the Steel Warriors",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Kappa Nu",
+  "type": "place",
+  "aliases": [
+   "Kappa Nu"
+  ],
+  "note": "Where Halvorakken Clan Forge Fathers emerged",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Tersia Prime",
+  "type": "place",
+  "aliases": [
+   "Tersia Prime"
+  ],
+  "note": "World of recent Asterian involvement",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Eagle Nebula",
+  "type": "place",
+  "aliases": [
+   "Eagle Nebula"
+  ],
+  "note": "Emission clouds where Asterians fought",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Yukatrin Sector",
+  "type": "place",
+  "aliases": [
+   "Yukatrin"
+  ],
+  "note": "Sector of the Ewan-Io waypoint battle",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Mariana Curtain",
+  "type": "place",
+  "aliases": [
+   "Mariana Curtain"
+  ],
+  "note": "Nebula that separated the GCPS from the Nameless",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Midnight VII",
+  "type": "place",
+  "aliases": [
+   "Midnight VII"
+  ],
+  "note": "Most core-distant GCPS outpost",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Acreon",
+  "type": "place",
+  "aliases": [
+   "Acreon"
+  ],
+  "note": "Colony world that sparked a war",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Argolis, Fergal and Colema",
+  "type": "place",
+  "aliases": [
+   "Argolis",
+   "Fergal",
+   "Colema"
+  ],
+  "note": "Systems attacked by the Nameless",
+  "status": "check: one page each",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Barker's World",
+  "type": "place",
+  "aliases": [
+   "Barker's World"
+  ],
+  "note": "Site of an incident",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Upphämer",
+  "type": "place",
+  "aliases": [
+   "Upphämer"
+  ],
+  "note": "Planet held by Forge Fathers by force",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Orion Arm",
+  "type": "place",
+  "aliases": [
+   "Orion Arm",
+   "Orion Spur"
+  ],
+  "note": "Galactic arm where humanity began",
+  "status": "sure",
+  "mentioned_in": [
+   "enforcers",
+   "gcps"
+  ]
+ },
+ {
+  "name": "Blackstar Station",
+  "type": "place",
+  "aliases": [
+   "Blackstar Station"
+  ],
+  "note": "Star Saga location",
+  "status": "check: Star Saga mission name",
+  "mentioned_in": [
+   "star-saga"
+  ]
+ },
+ {
+  "name": "Humans",
+  "type": "species",
+  "aliases": [
+   "Humans",
+   "Humanity"
+  ],
+  "note": "",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "marauders",
+   "rebs"
+  ]
+ },
+ {
+  "name": "Asterians",
+  "type": "species",
+  "aliases": [
+   "Asterians"
+  ],
+  "note": "Already a faction page",
+  "status": "exists",
+  "mentioned_in": [
+   "asterians",
+   "enforcers",
+   "forge-fathers",
+   "marauders",
+   "matsudan",
+   "the-plague",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Forge Fathers (Dwarfs)",
+  "type": "species",
+  "aliases": [
+   "Forge Fathers",
+   "Dwarfs"
+  ],
+  "note": "Already a faction page",
+  "status": "exists",
+  "mentioned_in": [
+   "asterians",
+   "enforcers",
+   "forge-fathers",
+   "gcps",
+   "marauders",
+   "matsudan",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Orcs (Gorans)",
+  "type": "species",
+  "aliases": [
+   "Goran",
+   "Gorans",
+   "Orc",
+   "Orcs"
+  ],
+  "note": "Marauder species; Gorans are the Gora-born orcs; Orcs native to Gora",
+  "status": "sure",
+  "mentioned_in": [
+   "containment-protocol",
+   "gcps",
+   "marauders",
+   "rebs"
+  ]
+ },
+ {
+  "name": "Goblins",
+  "type": "species",
+  "aliases": [
+   "Goblins",
+   "Hobgoblins"
+  ],
+  "note": "Marauder species",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Veer-Myn",
+  "type": "species",
+  "aliases": [
+   "Veer-Myn",
+   "Veer-myn"
+  ],
+  "note": "Already a faction page",
+  "status": "exists",
+  "mentioned_in": [
+   "containment-protocol",
+   "forge-fathers",
+   "gcps",
+   "mazon-labs",
+   "veer-myn",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Teratons",
+  "type": "species",
+  "aliases": [
+   "Teratons",
+   "Teraton"
+  ],
+  "note": "Alien species in the Rebs and GCPS lore",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "rebs"
+  ]
+ },
+ {
+  "name": "Yndij",
+  "type": "species",
+  "aliases": [
+   "Yndij"
+  ],
+  "note": "Hunter species in the Rebellion",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Grogan",
+  "type": "species",
+  "aliases": [
+   "Grogan"
+  ],
+  "note": "Mercenary species in the Rebellion",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Judwan",
+  "type": "species",
+  "aliases": [
+   "Judwan"
+  ],
+  "note": "Species of the assassin Wrath",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven",
+   "rebs"
+  ]
+ },
+ {
+  "name": "Chovar",
+  "type": "species",
+  "aliases": [
+   "Chovar"
+  ],
+  "note": "Species incorporated into the GCPS",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Mojat",
+  "type": "species",
+  "aliases": [
+   "Mojat"
+  ],
+  "note": "Species made extinct in a war before the GCPS",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven",
+   "gcps"
+  ]
+ },
+ {
+  "name": "Sphyr",
+  "type": "species",
+  "aliases": [
+   "Sphyr"
+  ],
+  "note": "Species in the Rebellion",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Sorak",
+  "type": "species",
+  "aliases": [
+   "Sorak"
+  ],
+  "note": "Species in the Rebellion",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Rin",
+  "type": "species",
+  "aliases": [
+   "Rin nomads"
+  ],
+  "note": "Nomads in the Rebellion",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Kraaw",
+  "type": "species",
+  "aliases": [
+   "Kraaw"
+  ],
+  "note": "Primitive species harmed by corporate miners",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Crystallans",
+  "type": "species",
+  "aliases": [
+   "Crystallans"
+  ],
+  "note": "Species hostile to the Forge Fathers",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Tsudoshans",
+  "type": "species",
+  "aliases": [
+   "Tsudoshans"
+  ],
+  "note": "Civilisation that woke up to the Orc threat",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Z'zor",
+  "type": "species",
+  "aliases": [
+   "Z'zor"
+  ],
+  "note": "Biohazard species with its own Containment Protocol",
+  "status": "sure",
+  "mentioned_in": [
+   "containment-protocol"
+  ]
+ },
+ {
+  "name": "Orthocs",
+  "type": "species",
+  "aliases": [
+   "Orthocs"
+  ],
+  "note": "Large Nameless species, DreadBall stars",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Undulans",
+  "type": "species",
+  "aliases": [
+   "Undulans"
+  ],
+  "note": "Smaller Nameless species",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Caratids",
+  "type": "species",
+  "aliases": [
+   "Caratids"
+  ],
+  "note": "Smaller Nameless species",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Argoleans",
+  "type": "species",
+  "aliases": [
+   "Argolean"
+  ],
+  "note": "Species who helped communication with the Nameless",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Krastavor",
+  "type": "species",
+  "aliases": [
+   "Krastavor"
+  ],
+  "note": "Extra-dimensional arachnid aliens used by Mazon Labs",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Nightstalkers",
+  "type": "species",
+  "aliases": [
+   "Nightstalkers"
+  ],
+  "note": "Already a faction page",
+  "status": "exists",
+  "mentioned_in": [
+   "asterians",
+   "matsudan",
+   "mazon-labs",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Plague stages",
+  "type": "species",
+  "aliases": [
+   "Stage 1",
+   "Stage 2",
+   "Stage 3",
+   "Stage 3Z"
+  ],
+  "note": "Stage 1, 2, 3 and 3Z infected",
+  "status": "check: one page or part of The Plague",
+  "mentioned_in": [
+   "mazon-labs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Sheba",
+  "type": "species",
+  "aliases": [
+   "Sheba"
+  ],
+  "note": "Beast whose hide is mentioned in an Asterian saying",
+  "status": "check: minor",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Craxis lurcher",
+  "type": "species",
+  "aliases": [
+   "Craxis lurcher"
+  ],
+  "note": "Beast of Craxis III",
+  "status": "check: minor",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Mandrake Rebellion",
+  "type": "event",
+  "aliases": [
+   "Mandrake Rebellion"
+  ],
+  "note": "Orc revolt that ended the Marauders' service to the Council",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven",
+   "enforcers",
+   "gcps",
+   "marauders"
+  ]
+ },
+ {
+  "name": "Pluton Disaster",
+  "type": "event",
+  "aliases": [
+   "Pluton Disaster"
+  ],
+  "note": "First full incursion of the Nightstalkers",
+  "status": "sure",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Pollux Betrayal",
+  "type": "event",
+  "aliases": [
+   "Pollux Betrayal"
+  ],
+  "note": "Event before the New World Wars",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "New World Wars",
+  "type": "event",
+  "aliases": [
+   "New World Wars"
+  ],
+  "note": "Wars after the Mojat extinction that led to the Council",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "War with the Mojat (73 BE)",
+  "type": "event",
+  "aliases": [
+   "war with the Mojat"
+  ],
+  "note": "War that made the Mojat extinct",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "War of the Short Front",
+  "type": "event",
+  "aliases": [
+   "War of the Short Front",
+   "Short Front"
+  ],
+  "note": "War that began with the extermination of Spitzenner colonists",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Operation Heracles",
+  "type": "event",
+  "aliases": [
+   "Operation Heracles"
+  ],
+  "note": "Conflict between the Forge Fathers and the GCPS (also a Firefight starter set)",
+  "status": "check: two meanings",
+  "mentioned_in": [
+   "firefight",
+   "forge-fathers",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Aizu (Battle of Aizu)",
+  "type": "event",
+  "aliases": [
+   "Aizu",
+   "Battle of Aizu"
+  ],
+  "note": "Early Rebel defeat, two thirds of the fleet lost; Site of the Battle of Aizu",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Deneb (Battle of Deneb)",
+  "type": "event",
+  "aliases": [
+   "Battle of Deneb",
+   "Deneb"
+  ],
+  "note": "Rebel navy defeat about thirty years ago; Star where the Rebel navy was defeated",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Nihil Rex (Battle for Nihil Rex)",
+  "type": "event",
+  "aliases": [
+   "Nihil Rex"
+  ],
+  "note": "Wiped out over 80% of Marauders; Battle that wiped out most Marauders",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Battle of Ewan-Io",
+  "type": "event",
+  "aliases": [
+   "Ewan-Io"
+  ],
+  "note": "Ambush of the McAlpine colonisation fleet",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Nexus Psi (and its Plague outbreak)",
+  "type": "event",
+  "aliases": [
+   "Nexus Psi"
+  ],
+  "note": "Plague outbreak that drew in the Asterians; Site of the Plague outbreak that drew in the Asterians",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "warpath"
+  ]
+ },
+ {
+  "name": "Matsudo (and its destruction)",
+  "type": "event",
+  "aliases": [
+   "Destruction of Matsudo",
+   "Matsudo"
+  ],
+  "note": "Loss of the Matsudan homeworld; Original Matsudan home, destroyed",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Council assassination (986 AE)",
+  "type": "event",
+  "aliases": [
+   "986 AE"
+  ],
+  "note": "Wrath killed a Council member",
+  "status": "sure",
+  "mentioned_in": [
+   "council-of-seven"
+  ]
+ },
+ {
+  "name": "Invention of DreadBall (896 AE)",
+  "type": "event",
+  "aliases": [
+   "896 AE"
+  ],
+  "note": "",
+  "status": "check: could stay on the DreadBall page",
+  "mentioned_in": [
+   "dreadball"
+  ]
+ },
+ {
+  "name": "Sphere expansions",
+  "type": "event",
+  "aliases": [
+   "Sphere Expansion"
+  ],
+  "note": "First to Fifth Sphere expansions of the GCPS",
+  "status": "check: one page or part of GCPS",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "Project Ichiban",
+  "type": "event",
+  "aliases": [
+   "Project Ichiban"
+  ],
+  "note": "Council programme that created the Enforcers",
+  "status": "sure",
+  "mentioned_in": [
+   "enforcers"
+  ]
+ },
+ {
+  "name": "Containment Protocol",
+  "type": "event",
+  "aliases": [
+   "Containment Protocol"
+  ],
+  "note": "Already a lore page",
+  "status": "exists",
+  "mentioned_in": [
+   "asterians",
+   "containment-protocol",
+   "deadzone",
+   "marauders",
+   "mazon-labs",
+   "mercs",
+   "nightstalkers",
+   "the-plague",
+   "veer-myn"
+  ]
+ },
+ {
+  "name": "Council of Seven",
+  "type": "organisation",
+  "aliases": [],
+  "note": "Already a lore page",
+  "status": "exists",
+  "mentioned_in": [
+   "council-of-seven",
+   "deadzone",
+   "enforcers",
+   "forge-fathers",
+   "gcps",
+   "marauders",
+   "nightstalkers",
+   "rebs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Corporation Central",
+  "type": "organisation",
+  "aliases": [
+   "Corporation Central"
+  ],
+  "note": "Enforcer command body",
+  "status": "sure",
+  "mentioned_in": [
+   "enforcers",
+   "gcps",
+   "rebs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "House Kajima",
+  "type": "organisation",
+  "aliases": [
+   "House Kajima",
+   "House Kajimia"
+  ],
+  "note": "Matsudan house",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Houses of Neo Matsudo",
+  "type": "organisation",
+  "aliases": [
+   "House Daida",
+   "House Grace",
+   "House Varll"
+  ],
+  "note": "Daida, Grace, Varll and others",
+  "status": "check",
+  "mentioned_in": [
+   "asterians",
+   "matsudan",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Clade Burning Tide",
+  "type": "organisation",
+  "aliases": [
+   "Clade Burning Tide",
+   "Burning Tide"
+  ],
+  "note": "Asterian clade",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Clade Sleek Moon Rising",
+  "type": "organisation",
+  "aliases": [
+   "Sleek Moon Rising"
+  ],
+  "note": "Asterian clade",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "The Tesseract",
+  "type": "organisation",
+  "aliases": [
+   "Tesseract"
+  ],
+  "note": "Ruling council of the Asterians",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Sho'senn",
+  "type": "organisation",
+  "aliases": [
+   "Sho’senn"
+  ],
+  "note": "Professional Asterian military",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Kalyshi",
+  "type": "organisation",
+  "aliases": [
+   "Kalyshi"
+  ],
+  "note": "Asterian warbands",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Forge Lords",
+  "type": "organisation",
+  "aliases": [
+   "Forge Lords",
+   "Forge Lord"
+  ],
+  "note": "Forge Father clan lords",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Brokkrs",
+  "type": "organisation",
+  "aliases": [
+   "Brokkrs",
+   "Brokkr"
+  ],
+  "note": "Forge Father engineer-prospector caste",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers",
+   "marauders"
+  ]
+ },
+ {
+  "name": "Huscarls",
+  "type": "organisation",
+  "aliases": [
+   "Huscarl"
+  ],
+  "note": "Forge Lord's trusted warriors",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Forge Father clans",
+  "type": "organisation",
+  "aliases": [
+   "Krestursson",
+   "Strikkhamr",
+   "Bitasverd",
+   "Halvorakken",
+   "Steel Warriors"
+  ],
+  "note": "Krestursson, Strikkhamr, Bitasverd, Halvorakken, Steel Warriors",
+  "status": "check: one page or one each",
+  "mentioned_in": [
+   "asterians",
+   "forge-fathers",
+   "gcps",
+   "marauders"
+  ]
+ },
+ {
+  "name": "Mazon Holdings",
+  "type": "organisation",
+  "aliases": [
+   "Mazon Holdings"
+  ],
+  "note": "Parent of the Mazon companies",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan",
+   "mazon-labs",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Mazon Propulsion Systems",
+  "type": "organisation",
+  "aliases": [
+   "Mazon Propulsion Systems",
+   "MPS"
+  ],
+  "note": "Mazon company behind the Voltex wormhole work",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan",
+   "mazon-labs",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Mazon Life",
+  "type": "organisation",
+  "aliases": [
+   "Mazon Life"
+  ],
+  "note": "Mazon bio-engineering arm",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Reanimation Division",
+  "type": "organisation",
+  "aliases": [
+   "Reanimation Division"
+  ],
+  "note": "Mazon Labs division",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Vector-P Experimental Division",
+  "type": "organisation",
+  "aliases": [
+   "Vector-P"
+  ],
+  "note": "Mazon experiment",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Romasko Holdings",
+  "type": "organisation",
+  "aliases": [
+   "Romasko Holdings"
+  ],
+  "note": "Company of Gavriel Mandrake",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Klandax Corp",
+  "type": "organisation",
+  "aliases": [
+   "Klandax"
+  ],
+  "note": "Corporation whose expedition landed on Gora in 644 AE",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Mars Corp",
+  "type": "organisation",
+  "aliases": [
+   "Mars Corp"
+  ],
+  "note": "Corporation that bought rights to Lagann",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Genling Corporation",
+  "type": "organisation",
+  "aliases": [
+   "Genling Corporation"
+  ],
+  "note": "Sole supplier of Enforcer weapons",
+  "status": "sure",
+  "mentioned_in": [
+   "enforcers"
+  ]
+ },
+ {
+  "name": "Kamono Tech",
+  "type": "organisation",
+  "aliases": [
+   "Kamono Tech"
+  ],
+  "note": "Corporation",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "BioMed Industrial",
+  "type": "organisation",
+  "aliases": [
+   "BioMed"
+  ],
+  "note": "Corporation",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "McAlpine",
+  "type": "organisation",
+  "aliases": [
+   "McAlpine"
+  ],
+  "note": "Corporation whose fleet was ambushed at Ewan-Io",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "Other corporations",
+  "type": "organisation",
+  "aliases": [
+   "Dionetik",
+   "Xian Seng",
+   "Carver Inc",
+   "Recoil Industries",
+   "NaviCorp",
+   "Matsudo Tectonics",
+   "Tolvit-Hathway"
+  ],
+  "note": "Dionetik, Xian Seng, Carver Inc, Recoil Industries, NaviCorp, Matsudo Tectonics, Tolvit-Hathway",
+  "status": "check: one page or one each",
+  "mentioned_in": [
+   "council-of-seven",
+   "enforcers",
+   "gcps",
+   "marauders",
+   "matsudan"
+  ]
+ },
+ {
+  "name": "ETCU (Exo-Threat Counteraction Unit)",
+  "type": "organisation",
+  "aliases": [
+   "ETCU",
+   "Exo-Threat Counteraction Unit",
+   "Exo Counter-Threat Unit"
+  ],
+  "note": "GCPS unit",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers",
+   "gcps",
+   "nightstalkers",
+   "the-nameless",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Enforcer Black Company",
+  "type": "organisation",
+  "aliases": [
+   "Black Company"
+  ],
+  "note": "Enforcer formation",
+  "status": "sure",
+  "mentioned_in": [
+   "marauders"
+  ]
+ },
+ {
+  "name": "Urbana Black Wing",
+  "type": "organisation",
+  "aliases": [
+   "Black Wing"
+  ],
+  "note": "Black Wing Marines, Rangers and Security Services",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Eiras Contract Mercenaries",
+  "type": "organisation",
+  "aliases": [
+   "Eiras Contract"
+  ],
+  "note": "Private mercenary group",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "star-saga",
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Ul-Ug",
+  "type": "organisation",
+  "aliases": [
+   "Ul-Ug"
+  ],
+  "note": "Violent Nameless group",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "Nameless Federation",
+  "type": "organisation",
+  "aliases": [
+   "Nameless Federation"
+  ],
+  "note": "Nameless government",
+  "status": "sure",
+  "mentioned_in": [
+   "the-nameless"
+  ]
+ },
+ {
+  "name": "DreadBall Governing Body (DGB)",
+  "type": "organisation",
+  "aliases": [
+   "DGB",
+   "Dreadball Governing Body"
+  ],
+  "note": "",
+  "status": "check: could stay on DreadBall page",
+  "mentioned_in": [
+   "dreadball",
+   "rebs"
+  ]
+ },
+ {
+  "name": "Marauder groups",
+  "type": "organisation",
+  "aliases": [
+   "Skyscrapers",
+   "Howling Skulls",
+   "Red Maws",
+   "Red Hand",
+   "Blackbands"
+  ],
+  "note": "Skyscrapers, Howling Skulls, Red Maws, Red Hand, Blackbands",
+  "status": "check",
+  "mentioned_in": [
+   "enforcers",
+   "marauders"
+  ]
+ },
+ {
+  "name": "McKinley Gravitic Well Drive",
+  "type": "technology",
+  "aliases": [
+   "McKinley"
+  ],
+  "note": "FTL drive that let humanity spread out",
+  "status": "sure",
+  "mentioned_in": [
+   "gcps",
+   "marauders",
+   "mazon-labs",
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Voltex Generator",
+  "type": "technology",
+  "aliases": [
+   "Voltex"
+  ],
+  "note": "Wormhole device tested by Mazon Propulsion Systems",
+  "status": "sure",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "Primordial Metal",
+  "type": "technology",
+  "aliases": [
+   "Primordial Metal"
+  ],
+  "note": "Forge Father legendary metal",
+  "status": "sure",
+  "mentioned_in": [
+   "forge-fathers"
+  ]
+ },
+ {
+  "name": "Peacekeeper Armour",
+  "type": "technology",
+  "aliases": [
+   "Peacekeeper Armour"
+  ],
+  "note": "Enforcer Veteran armour built on Forge Father tech",
+  "status": "sure",
+  "mentioned_in": [
+   "enforcers"
+  ]
+ },
+ {
+  "name": "The Plague (Scourge)",
+  "type": "technology",
+  "aliases": [
+   "Scourge"
+  ],
+  "note": "The Scourge that struck the Asterians mutated into the Plague, so it joins the existing Plague page as another name",
+  "status": "exists",
+  "mentioned_in": [
+   "asterians",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Plague Artefacts",
+  "type": "technology",
+  "aliases": [
+   "artefact",
+   "Artefact"
+  ],
+  "note": "Ancient alien artefacts linked to the Plague",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "containment-protocol",
+   "gcps",
+   "mazon-labs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Cyphers",
+  "type": "technology",
+  "aliases": [
+   "Cypher"
+  ],
+  "note": "Asterian remote drones piloted from orbit",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "matsudan"
+  ]
+ },
+ {
+  "name": "SubNet",
+  "type": "technology",
+  "aliases": [
+   "SubNet",
+   "Reb-Net"
+  ],
+  "note": "Rebel communication network",
+  "status": "check",
+  "mentioned_in": [
+   "mazon-labs",
+   "rebs"
+  ]
+ },
+ {
+  "name": "MercNet",
+  "type": "technology",
+  "aliases": [
+   "MercNet"
+  ],
+  "note": "Mercenary network",
+  "status": "check",
+  "mentioned_in": [
+   "gcps"
+  ]
+ },
+ {
+  "name": "NavComp",
+  "type": "technology",
+  "aliases": [
+   "NavComp"
+  ],
+  "note": "Navigation records",
+  "status": "check",
+  "mentioned_in": [
+   "containment-protocol"
+  ]
+ },
+ {
+  "name": "Accutek weapons",
+  "type": "weapon",
+  "aliases": [
+   "Accutek Id-kfb Peacemaker",
+   "Accutek Lw-awp",
+   "Accutek Shotgun"
+  ],
+  "note": "Named weapon family: Accutek Id-kfb Peacemaker, Accutek Lw-awp, Accutek Shotgun",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Genling weapons",
+  "type": "weapon",
+  "aliases": [
+   "Genling 45 Laser Rifles",
+   "Genling Bullpup",
+   "Genling G60 Gatling Array",
+   "Genling Laser Pistols"
+  ],
+  "note": "Named weapon family: Genling 45 Laser Rifles, Genling Bullpup, Genling G60 Gatling Array, Genling Laser Pistols",
+  "status": "sure",
+  "mentioned_in": [
+   "enforcers",
+   "marauders"
+  ]
+ },
+ {
+  "name": "Hailstorm weapons",
+  "type": "weapon",
+  "aliases": [
+   "Dual Hailstorm Pistols",
+   "Hailstorm Autocannon",
+   "Hailstorm Autocannons",
+   "Hailstorm Pistol",
+   "Hailstorm Pistols",
+   "Hailstorm Point Defence",
+   "Mk1 Hailstorm Rifle",
+   "Mk2 Hailstorm Rifle",
+   "Mk2 Hailstorm Rifles",
+   "Mk3 Hailstorm Rifles",
+   "Quad Heavy Hailstorm Cannons",
+   "Twin Hailstorm Autocannon",
+   "Twin Hailstorm Autocannons",
+   "Twin Hailstorm Rifles"
+  ],
+  "note": "Named weapon family: Dual Hailstorm Pistols, Hailstorm Autocannon, Hailstorm Autocannons, Hailstorm Pistol, Hailstorm Pistols, Hailstorm Point Defence, Mk1 Hailstorm Rifle, Mk2 Hailstorm Rifle, Mk2 Hailstorm Rifles, Mk3 Hailstorm Rifles, Quad Heavy Hailstorm Cannons, Twin Hailstorm Autocannon, Twin Hailstorm Autocannons, Twin Hailstorm Rifles",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Noh weapons",
+  "type": "weapon",
+  "aliases": [
+   "Noh Blasters",
+   "Noh Pistol",
+   "Noh Rifle",
+   "Noh Rifles",
+   "Talon Noh Rifles",
+   "Twin Noh Rifles"
+  ],
+  "note": "Named weapon family: Noh Blasters, Noh Pistol, Noh Rifle, Noh Rifles, Talon Noh Rifles, Twin Noh Rifles",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians"
+  ]
+ },
+ {
+  "name": "H.E.W. weapons",
+  "type": "weapon",
+  "aliases": [
+   "HEW Beamer",
+   "HEW Beamer Targeter",
+   "HEW Beamers",
+   "HEW Cannon",
+   "HEW Cannons",
+   "Hew Beamer",
+   "Hew Cannon",
+   "Kymera HEW Cannon",
+   "Stabilised Hew Cannon"
+  ],
+  "note": "Named weapon family: HEW Beamer, HEW Beamer Targeter, HEW Beamers, HEW Cannon, HEW Cannons, Hew Beamer, Hew Cannon, Kymera HEW Cannon, Stabilised Hew Cannon",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "TAG weapons",
+  "type": "weapon",
+  "aliases": [
+   "TAG Pistol",
+   "TAG Rifle",
+   "TAG Rifles"
+  ],
+  "note": "Named weapon family: TAG Pistol, TAG Rifle, TAG Rifles",
+  "status": "sure",
+  "mentioned_in": [
+   "nightstalkers"
+  ]
+ },
+ {
+  "name": "TAC weapons",
+  "type": "weapon",
+  "aliases": [
+   "TAC Autocannons",
+   "TAC Missile Launchers"
+  ],
+  "note": "Named weapon family: TAC Autocannons, TAC Missile Launchers",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Polaris weapons",
+  "type": "weapon",
+  "aliases": [
+   "Polaris Cannon",
+   "Polaris Railgun"
+  ],
+  "note": "Named weapon family: Polaris Cannon, Polaris Railgun",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Fission Beamers",
+  "type": "weapon",
+  "aliases": [
+   "Fission Beamer",
+   "Heavy Fission Beamer",
+   "Micro Fission Beamer",
+   "Twin Fission Beamers"
+  ],
+  "note": "Named weapon family: Fission Beamer, Heavy Fission Beamer, Micro Fission Beamer, Twin Fission Beamers",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Phlogistor",
+  "type": "weapon",
+  "aliases": [
+   "Phlogisters",
+   "Phlogistor"
+  ],
+  "note": "Named weapon family: Phlogisters, Phlogistor",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Iron Ancestor weapons",
+  "type": "weapon",
+  "aliases": [
+   "I.A. Heavy Heat Hammer",
+   "I.A. Heavy Heat Hammer and Shield",
+   "I.A. Power Claw"
+  ],
+  "note": "Named weapon family: I.A. Heavy Heat Hammer, I.A. Heavy Heat Hammer and Shield, I.A. Power Claw",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Matsudan blades and shields",
+  "type": "weapon",
+  "aliases": [
+   "Chain Linked Kusarigama",
+   "Gunbai",
+   "Katana",
+   "Kusarigama",
+   "Light Blade and Tedate",
+   "One-Hander and Tedate",
+   "Shirudo Shield",
+   "Surido Shield Smash",
+   "Wakizashi"
+  ],
+  "note": "Named weapon family: Chain Linked Kusarigama, Gunbai, Katana, Kusarigama, Light Blade and Tedate, One-Hander and Tedate, Shirudo Shield, Surido Shield Smash, Wakizashi",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Onslaught Cannon",
+  "type": "weapon",
+  "aliases": [
+   "Onslaught Cannon"
+  ],
+  "note": "Named weapon family: Onslaught Cannon",
+  "status": "sure",
+  "mentioned_in": [
+   "rebs"
+  ]
+ },
+ {
+  "name": "Mjolnir Missile Launcher",
+  "type": "weapon",
+  "aliases": [
+   "Mjolnir Missile Launchers"
+  ],
+  "note": "Named weapon family: Mjolnir Missile Launchers",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Nastanza Sniper Rifle",
+  "type": "weapon",
+  "aliases": [
+   "Nastanza Sniper Rifle"
+  ],
+  "note": "Named weapon family: Nastanza Sniper Rifle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Neptune-1 Heavy Turret Gun",
+  "type": "weapon",
+  "aliases": [
+   "Neptune-1 Heavy Turret Gun"
+  ],
+  "note": "Named weapon family: Neptune-1 Heavy Turret Gun",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Raskan Executioner Sword",
+  "type": "weapon",
+  "aliases": [
+   "Raskan Executioner Sword"
+  ],
+  "note": "Named weapon family: Raskan Executioner Sword",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Xerxes Cannon",
+  "type": "weapon",
+  "aliases": [
+   "Xerxes Cannon"
+  ],
+  "note": "Named weapon family: Xerxes Cannon",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Zeus HE",
+  "type": "weapon",
+  "aliases": [
+   "Zeus HE"
+  ],
+  "note": "Named weapon family: Zeus HE",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Ajax Assault Weapons",
+  "type": "weapon",
+  "aliases": [
+   "Ajax Assault Weapons"
+  ],
+  "note": "Named weapon family: Ajax Assault Weapons",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Drakkar Rifles",
+  "type": "weapon",
+  "aliases": [
+   "Drakkar Rifles"
+  ],
+  "note": "Named weapon family: Drakkar Rifles",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Dominator Rifle",
+  "type": "weapon",
+  "aliases": [
+   "Dominator Rifle",
+   "Dominator Rifles"
+  ],
+  "note": "Named weapon family: Dominator Rifle, Dominator Rifles",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Desolator",
+  "type": "weapon",
+  "aliases": [
+   "Desolator"
+  ],
+  "note": "Named weapon family: Desolator",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "JV4 Light Cannon",
+  "type": "weapon",
+  "aliases": [
+   "JV4 Light Cannons"
+  ],
+  "note": "Named weapon family: JV4 Light Cannons",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "HMX-32 Missile Launcher",
+  "type": "weapon",
+  "aliases": [
+   "HMX-32 Missile Launchers"
+  ],
+  "note": "Named weapon family: HMX-32 Missile Launchers",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "XR-2 Flamer",
+  "type": "weapon",
+  "aliases": [
+   "XR-2 Flamer"
+  ],
+  "note": "Named weapon family: XR-2 Flamer",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Db Laser Rifle",
+  "type": "weapon",
+  "aliases": [
+   "Db Laser Rifle"
+  ],
+  "note": "Named weapon family: Db Laser Rifle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Mata Magma Lance",
+  "type": "weapon",
+  "aliases": [
+   "Mata Magma Lance"
+  ],
+  "note": "Named weapon family: Mata Magma Lance",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Killswitch Pistol",
+  "type": "weapon",
+  "aliases": [
+   "Killswitch Pistol"
+  ],
+  "note": "Named weapon family: Killswitch Pistol",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Weapons index",
+  "type": "weapon",
+  "aliases": [],
+  "note": "One table page for the 394 generic weapon names (Blades, Laser Rifle, Claws...) with stats and who carries them",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Aberration",
+  "type": "vehicle",
+  "aliases": [
+   "Aberration"
+  ],
+  "note": "Plague walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": [
+   "mazon-labs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Accuser Interceptor",
+  "type": "vehicle",
+  "aliases": [
+   "Accuser Interceptor"
+  ],
+  "note": "Enforcers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Aedis Clade Warden",
+  "type": "vehicle",
+  "aliases": [
+   "Aedis Clade Warden"
+  ],
+  "note": "Asterians super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Ajax Siege Strider",
+  "type": "vehicle",
+  "aliases": [
+   "Ajax Siege Strider"
+  ],
+  "note": "Enforcers walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Artillery",
+  "type": "vehicle",
+  "aliases": [
+   "Plague Artillery"
+  ],
+  "note": "Plague vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Assassin",
+  "type": "vehicle",
+  "aliases": [
+   "Assassin"
+  ],
+  "note": "Asterians vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Bargocysts",
+  "type": "vehicle",
+  "aliases": [
+   "Bargocysts"
+  ],
+  "note": "Nameless vehicle",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Bathomites",
+  "type": "vehicle",
+  "aliases": [
+   "Bathomites"
+  ],
+  "note": "Nameless walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Battle Mech",
+  "type": "vehicle",
+  "aliases": [
+   "GCPS Battle Mech",
+   "Plague Battle Mech"
+  ],
+  "note": "GCPS super-heavy; Plague super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Brandr Urban Assault Vehicles",
+  "type": "vehicle",
+  "aliases": [
+   "Brandr Urban Assault Vehicles"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Brokkyr Land Hauler",
+  "type": "vehicle",
+  "aliases": [
+   "Brokkyr Land Hauler"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Bronco Armoured Car",
+  "type": "vehicle",
+  "aliases": [
+   "Bronco Armoured Car"
+  ],
+  "note": "GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Chira Transporter",
+  "type": "vehicle",
+  "aliases": [
+   "Chira Transporter",
+   "Chira"
+  ],
+  "note": "Asterians vehicle; Ka'la's ship the Chira is probably one of these",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Chroma Force Platform",
+  "type": "vehicle",
+  "aliases": [
+   "Chroma Force Platform"
+  ],
+  "note": "Asterians vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Daidarabotchi",
+  "type": "vehicle",
+  "aliases": [
+   "Daidarabotchi"
+  ],
+  "note": "Asterians walker",
+  "status": "sure",
+  "mentioned_in": [
+   "matsudan"
+  ]
+ },
+ {
+  "name": "Damantor Sniper Platform",
+  "type": "vehicle",
+  "aliases": [
+   "Damantor Sniper Platform"
+  ],
+  "note": "Enforcers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Death Engines",
+  "type": "vehicle",
+  "aliases": [
+   "Death Engines"
+  ],
+  "note": "Veer-Myn vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Drakkar APC",
+  "type": "vehicle",
+  "aliases": [
+   "Drakkar APC"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Drakon Light Cruiser",
+  "type": "vehicle",
+  "aliases": [
+   "Drakon Light Cruiser"
+  ],
+  "note": "Enforcers super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Exocites",
+  "type": "vehicle",
+  "aliases": [
+   "Exocites"
+  ],
+  "note": "Nameless bike",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "GCPS Ajax Strider",
+  "type": "vehicle",
+  "aliases": [
+   "GCPS Ajax Strider"
+  ],
+  "note": "GCPS walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Goblin Raptors",
+  "type": "vehicle",
+  "aliases": [
+   "Goblin Raptors"
+  ],
+  "note": "Marauders bike",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Goliath",
+  "type": "vehicle",
+  "aliases": [
+   "Goliath"
+  ],
+  "note": "Nameless vehicle",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Gorgons",
+  "type": "vehicle",
+  "aliases": [
+   "Gorgons"
+  ],
+  "note": "Nameless vehicle",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Gruntbots",
+  "type": "vehicle",
+  "aliases": [
+   "Gruntbots"
+  ],
+  "note": "Marauders walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Gungnir Artillery",
+  "type": "vehicle",
+  "aliases": [
+   "Gungnir Artillery"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Hammer Assault Tanks",
+  "type": "vehicle",
+  "aliases": [
+   "Hammer Assault Tanks"
+  ],
+  "note": "Marauders vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Heavy Inferno Drills",
+  "type": "vehicle",
+  "aliases": [
+   "Heavy Inferno Drills"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Hlokk Atmospheric Fighter",
+  "type": "vehicle",
+  "aliases": [
+   "Hlokk Atmospheric Fighter"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Hornet (Hornets and Hornet Gunships)",
+  "type": "vehicle",
+  "aliases": [
+   "GCPS Hornet Gunships",
+   "GCPS Hornets",
+   "Hornet Gunships",
+   "Marauder Hornet Gunships",
+   "Marauder Hornets",
+   "Plague Hornet Gunships",
+   "Plague Hornets"
+  ],
+  "note": "GCPS vehicle; Marauders vehicle; Plague vehicle; GCPS vehicle; Marauders vehicle; Plague vehicle",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Hrungnir Magma Destroyer",
+  "type": "vehicle",
+  "aliases": [
+   "Hrungnir Magma Destroyer"
+  ],
+  "note": "Forge Fathers super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Hrunka Jet Fighter",
+  "type": "vehicle",
+  "aliases": [
+   "Hrunka Jet Fighter"
+  ],
+  "note": "Marauders vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Hultr Halftrack",
+  "type": "vehicle",
+  "aliases": [
+   "Hultr Halftrack"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Iron Ancestors",
+  "type": "vehicle",
+  "aliases": [
+   "Iron Ancestors"
+  ],
+  "note": "Forge Fathers walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Jet Bikes",
+  "type": "vehicle",
+  "aliases": [
+   "Jet Bikes"
+  ],
+  "note": "Enforcers bike",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Jotunn Weapon Platform",
+  "type": "vehicle",
+  "aliases": [
+   "Jotunn Weapon Platform"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Jouster Tank Hunter",
+  "type": "vehicle",
+  "aliases": [
+   "Jouster Tank Hunter"
+  ],
+  "note": "GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Juggernaut",
+  "type": "vehicle",
+  "aliases": [
+   "Juggernaut"
+  ],
+  "note": "Forge Fathers walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Kalyshi Rai-Mega",
+  "type": "vehicle",
+  "aliases": [
+   "Kalyshi Rai-Mega"
+  ],
+  "note": "Asterians vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Kymera Gunship",
+  "type": "vehicle",
+  "aliases": [
+   "Kymera Gunship"
+  ],
+  "note": "Marauders super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Lancer (Tank and APC)",
+  "type": "vehicle",
+  "aliases": [
+   "Lancer APC",
+   "Lancer Tank"
+  ],
+  "note": "GCPS vehicle; GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Latropod",
+  "type": "vehicle",
+  "aliases": [
+   "Latropod"
+  ],
+  "note": "Nameless super-heavy",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Light Recon Drone",
+  "type": "vehicle",
+  "aliases": [
+   "Light Recon Drone"
+  ],
+  "note": "GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Lophitidae 'Angler Beast'",
+  "type": "vehicle",
+  "aliases": [
+   "Lophitidae 'Angler Beast'"
+  ],
+  "note": "Nameless vehicle",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Marauder Thumper",
+  "type": "vehicle",
+  "aliases": [
+   "Marauder Thumper"
+  ],
+  "note": "Marauders vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Maul Battleship",
+  "type": "vehicle",
+  "aliases": [
+   "Maul Battleship"
+  ],
+  "note": "GCPS super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Mule",
+  "type": "vehicle",
+  "aliases": [
+   "GCPS Mule",
+   "Marauder Mule",
+   "Plague Mule"
+  ],
+  "note": "GCPS vehicle; Marauders vehicle; Plague vehicle",
+  "status": "sure",
+  "mentioned_in": [
+   "mazon-labs",
+   "the-plague"
+  ]
+ },
+ {
+  "name": "Mutant Rat Fiends",
+  "type": "vehicle",
+  "aliases": [
+   "Mutant Rat Fiends"
+  ],
+  "note": "Veer-Myn walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Night Terrors",
+  "type": "vehicle",
+  "aliases": [
+   "Night Terrors"
+  ],
+  "note": "Veer-Myn walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Onager Artillery Vehicle",
+  "type": "vehicle",
+  "aliases": [
+   "Onager Artillery Vehicle"
+  ],
+  "note": "GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Panther (Grav Tank, Missile Tank, Punisher, APC)",
+  "type": "vehicle",
+  "aliases": [
+   "Panther APC",
+   "Panther Grav Tank",
+   "Panther Missile Tank",
+   "Panther Punisher"
+  ],
+  "note": "Enforcers vehicle; Enforcers vehicle; Enforcers vehicle; Enforcers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Persecutor Bomber",
+  "type": "vehicle",
+  "aliases": [
+   "Persecutor Bomber"
+  ],
+  "note": "Enforcers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Phrakatid",
+  "type": "vehicle",
+  "aliases": [
+   "Phrakatid"
+  ],
+  "note": "Nameless walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Plague Colossus",
+  "type": "vehicle",
+  "aliases": [
+   "Plague Colossus"
+  ],
+  "note": "Plague super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Plague Tankbuster Strider",
+  "type": "vehicle",
+  "aliases": [
+   "Plague Tankbuster Strider"
+  ],
+  "note": "Plague walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Psychomolsc",
+  "type": "vehicle",
+  "aliases": [
+   "Psychomolsc"
+  ],
+  "note": "Nameless super-heavy",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Rumbler",
+  "type": "vehicle",
+  "aliases": [
+   "Rumbler"
+  ],
+  "note": "Veer-Myn vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Shade Escort Gunship",
+  "type": "vehicle",
+  "aliases": [
+   "Shade Escort Gunship"
+  ],
+  "note": "Asterians vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Sigrúnn Pattern Dropship",
+  "type": "vehicle",
+  "aliases": [
+   "Sigrúnn Pattern Dropship"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Sky Razors",
+  "type": "vehicle",
+  "aliases": [
+   "Sky Razors"
+  ],
+  "note": "Asterians bike",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Skyhammer",
+  "type": "vehicle",
+  "aliases": [
+   "Skyhammer"
+  ],
+  "note": "Marauders vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Slaughter Bird",
+  "type": "vehicle",
+  "aliases": [
+   "Slaughter Bird"
+  ],
+  "note": "Plague vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Slugs",
+  "type": "vehicle",
+  "aliases": [
+   "Slugs"
+  ],
+  "note": "Nameless vehicle",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Spectra Blademaster",
+  "type": "vehicle",
+  "aliases": [
+   "Spectra Blademaster",
+   "Spectra"
+  ],
+  "note": "Asterians walker; the Spectra mech in the lore",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Strider",
+  "type": "vehicle",
+  "aliases": [
+   "Enforcer Strider",
+   "GCPS Strider",
+   "Plague Strider"
+  ],
+  "note": "GCPS walker; Plague walker; Enforcers walker",
+  "status": "sure",
+  "mentioned_in": [
+   "asterians",
+   "marauders",
+   "matsudan",
+   "mazon-labs"
+  ]
+ },
+ {
+  "name": "Stuntbots",
+  "type": "vehicle",
+  "aliases": [
+   "Stuntbots"
+  ],
+  "note": "Marauders walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Sturnhammer Battle Tank",
+  "type": "vehicle",
+  "aliases": [
+   "Sturnhammer Battle Tank"
+  ],
+  "note": "Forge Fathers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "The Great Underminer",
+  "type": "vehicle",
+  "aliases": [
+   "The Great Underminer"
+  ],
+  "note": "Veer-Myn super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "The Technonest",
+  "type": "vehicle",
+  "aliases": [
+   "The Technonest"
+  ],
+  "note": "Veer-Myn super-heavy",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Toxicopheron 'Splatter Bug'",
+  "type": "vehicle",
+  "aliases": [
+   "Toxicopheron 'Splatter Bug'"
+  ],
+  "note": "Nameless vehicle",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Toxin Bombardment Launcher",
+  "type": "vehicle",
+  "aliases": [
+   "Toxin Bombardment Launcher"
+  ],
+  "note": "Veer-Myn vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Toxomite",
+  "type": "vehicle",
+  "aliases": [
+   "Toxomite"
+  ],
+  "note": "Nameless walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Toxotidae 'Gunfish'",
+  "type": "vehicle",
+  "aliases": [
+   "Toxotidae 'Gunfish'"
+  ],
+  "note": "Nameless walker",
+  "status": "check: living creature, not a vehicle",
+  "mentioned_in": []
+ },
+ {
+  "name": "Tunnel Runners",
+  "type": "vehicle",
+  "aliases": [
+   "Tunnel Runners"
+  ],
+  "note": "Veer-Myn bike",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Tunneller (all variants)",
+  "type": "vehicle",
+  "aliases": [
+   "Saturation Tunneller",
+   "Shield Tunneller",
+   "Tunneller"
+  ],
+  "note": "Veer-Myn vehicle; Veer-Myn vehicle; Veer-Myn vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Valiant Heavy Tank",
+  "type": "vehicle",
+  "aliases": [
+   "Valiant Heavy Tank"
+  ],
+  "note": "GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Valkyr",
+  "type": "vehicle",
+  "aliases": [
+   "Valkyr"
+  ],
+  "note": "Forge Fathers bike",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Vanguard Heavy Tank Hunter",
+  "type": "vehicle",
+  "aliases": [
+   "Vanguard Heavy Tank Hunter"
+  ],
+  "note": "GCPS vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Veteran Monocycles",
+  "type": "vehicle",
+  "aliases": [
+   "Veteran Monocycles"
+  ],
+  "note": "GCPS bike",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Victor (MkII, Gatling and Support tanks)",
+  "type": "vehicle",
+  "aliases": [
+   "Victor Gatling Tank",
+   "Victor Support Tank",
+   "Victor-MkII Tank"
+  ],
+  "note": "Enforcers vehicle; Enforcers vehicle; Enforcers vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Virus Bomber",
+  "type": "vehicle",
+  "aliases": [
+   "Virus Bomber"
+  ],
+  "note": "Veer-Myn vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Weapon Platforms",
+  "type": "vehicle",
+  "aliases": [
+   "Weapon Platforms"
+  ],
+  "note": "Asterians walker",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Wight Interceptor",
+  "type": "vehicle",
+  "aliases": [
+   "Wight Interceptor"
+  ],
+  "note": "Asterians vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Wolverine (Tank and APC)",
+  "type": "vehicle",
+  "aliases": [
+   "Plague Wolverine APC",
+   "Plague Wolverine Tank",
+   "Wolverine APC",
+   "Wolverine Tank"
+  ],
+  "note": "GCPS vehicle; Marauders vehicle; Plague vehicle; GCPS vehicle; Plague vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ },
+ {
+  "name": "Wraith",
+  "type": "vehicle",
+  "aliases": [
+   "Wraith"
+  ],
+  "note": "Asterians vehicle",
+  "status": "sure",
+  "mentioned_in": []
+ }
+]

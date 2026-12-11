@@ -1,0 +1,277 @@
+Keep? (Y/N),Type,Name,Other names it goes by,Note,My confidence,Found in wiki articles
+,person,Ka'la Lightstar,Ka’la; Ka-la; Overseer Ka’la,Asterian overseer of Clade Burning Tide who investigated the Nightstalker incursion with her cyphers,sure,matsudan
+,person,Pyraxis of the Burning Tide,Pyraxis,Asterian rescued by the Matsudan who now serves them,sure,matsudan
+,person,"Mahu'Oran (Chief Mahúar, Marshal Tung)",Mahu’Oran; Mahúar; Mauhúar; Marshal Tung; Chief Mahúar; Chief Mauhúar,"Goran leader of the Marauders in the Mandrake Rebellion, also called Chief Mahúar and Marshal Tung",sure,"gcps, marauders"
+,person,Gavriel Mandrake,Gavriel Mandrak,Romasko Holdings CEO whose ambitions began the Mandrake Rebellion (the source text splits it as 'Mandrak e'),check: spelling,marauders
+,person,General Ellen Ekpo,General Ekpo; Ellen Ekpo,GCPS general whose command included Orc Commandos,sure,marauders
+,person,Captain Apaugh,Apaugh,Orc captain of two divisions of Orc Commandos under General Ekpo,sure,marauders
+,person,General Julius Klimt,General Klimt; Julius Klimt; Klimt,GCPS general linked to a sphere expansion,sure,marauders
+,person,General Elias Mannerheim,Mannerheim,Enforcer-related general named in the Enforcers article,check: role,enforcers
+,person,Commander Prakal Mitrandesh,Mitrandesh; Commander Mitrandesh,Commander named in the GCPS lore,check: role,marauders
+,person,Artemis Connor,Artemis Connor; Artemis’,Long-serving CEO of Mazon Labs,sure,"gcps, mazon-labs"
+,person,Rupert Connor,Rupert Connor,"Founder of Mazon Labs, a distant relation of Johnson Mazon",sure,mazon-labs
+,person,Johnson Mazon,Johnson Mazon,Ancestor figure of the Mazon corporations,sure,mazon-labs
+,person,Professor Hiraku Kaneko,Hiraku Kaneko; Hiraku,Mazon Propulsion Systems scientist whose wormhole research led to the Nightstalkers,sure,"matsudan, nightstalkers"
+,person,Alice Kaneko,Alice Kaneko,Present at the Voltex Generator test,sure,nightstalkers
+,person,Professor Mortimer Connolly,Mortimer Connolly; Professor Connolly,Scientist at the Voltex Generator test,sure,nightstalkers
+,person,Ruth Harding,Ruth Harding; Miss Harding,COO at the Voltex Generator test,sure,nightstalkers
+,person,Renaldo Abominava,Renaldo Abominava,Bio-scientist behind Mazon Labs' Reanimation Division,sure,mazon-labs
+,person,Commander Graves,Commander Graves,Mazon Labs commander kept alive by Mazon Life bio-engineering,sure,mazon-labs
+,person,Dr. Koyner,Koyner,Mazon Labs genius kept alive by Mazon Life bio-engineering,sure,mazon-labs
+,person,Severin Roth,Severin Roth,Known member of the Council of Seven,sure,council-of-seven
+,person,Eskander Hurte,Eskander Hurte,Council of Seven member (Tolvit-Hathway),sure,council-of-seven
+,person,Councillor Lang,Councillor Lang,Council of Seven member,sure,council-of-seven
+,person,Wrath,Wrath,"Judwan rogue assassin who killed a Council member in 986 AE. Probably the same Wrath as the Deadzone Mercs unit, so one page covers both",sure,council-of-seven
+,person,Ingulf Krestursson,Ingulf Krestursson; Ingulf,Forge Father clan lord known as 'the Dragon',sure,"forge-fathers, gcps"
+,person,Stik Krestursson,Stik Krestursson,Forge Lord who favoured a less violent path,sure,forge-fathers
+,person,Farangir,Farangir,Figure of Forge Father legend tricked by his brother,sure,forge-fathers
+,person,Murakin,Murakin,Farangir's brother in Forge Father legend,sure,forge-fathers
+,person,Great King Frakkir,Frakkir,First king in Forge Father creation legend,sure,forge-fathers
+,person,Gert Ameenajad III,Gert Ameenajad,Translator of the Legend of Farangir and Murakin for the Exo Counter-Threat Unit,sure,forge-fathers
+,person,Toshiyori,Toshiyori,Champion of the Matsari,"check: may be a rank, not a name",matsudan
+,person,Jesus Ortiz,Jesus Ortiz,Inventor of DreadBall in 896 AE,sure,dreadball
+,person,Corporal Jac Rieger,Rieger; Jac Rieger,Platoon leader in a Plague story,check: minor story character,the-plague
+,person,Sergeant Connelly,Sergeant Connelly,Soldier whose comms recording describes a Nightstalker attack,check: minor story character,nightstalkers
+,person,Lieutenant Jenkins,Lieutenant Jenkins,Soldier in the same recording,check: minor story character,nightstalkers
+,person,Fillon,Fillon,Reb in a short story,check: minor story character,rebs
+,person,Belwin,Belwin,Reb in a short story,check: minor story character,rebs
+,person,Radna,Radna,Reb medic in a short story,check: minor story character,rebs
+,person,Nolan,Nolan,Wounded Reb in a short story,check: minor story character,rebs
+,person,Joruk,Joruk,Reb with an Onslaught Cannon in a short story,check: minor story character,rebs
+,person,Digby,Digby,DreadBall decision-maker in the Rebs lore,check: minor,rebs
+,place,Pluton III,Pluton III; Pluton City; Pluton,"Planet of the Pluton Disaster, where the Nightstalkers first fully broke through",sure,"gcps, mazon-labs, nightstalkers"
+,place,Pluton II,Pluton II,Planet in the Pluton system,sure,"gcps, mazon-labs, nightstalkers"
+,place,Neo Matsudo,Neo Matsudo,New home of the Matsudan,sure,matsudan
+,place,Dojomina,Dojomina,Capital city of Matsudo,sure,matsudan
+,place,Kajima Belt,Kajima Belt,System incorporated by House Kajima,sure,matsudan
+,place,Asteria,Asteria; Asteria Prime,Asterian home and empire,sure,"asterians, enforcers, forge-fathers, gcps, marauders, matsudan, the-plague, warpath"
+,place,Star Realm,Star Realm,"Forge Father space, coreward of the GCPS",sure,"asterians, enforcers, forge-fathers, gcps"
+,place,Death Arc (Silent Lands),Death Arc; Silent Lands; So-var uk-ulash,Region in the Fifth Sphere where the Plague was found; Asterians call it the Silent Lands,sure,"asterians, marauders, the-plague"
+,place,Old Earth,Old Earth,Humanity's origin world,sure,"council-of-seven, forge-fathers, gcps, marauders"
+,place,The Five Spheres,First Sphere; Second Sphere; Third Sphere; Fourth Sphere; Fifth Sphere; Five Spheres,"The expansion zones of the GCPS, First to Fifth Sphere",check: one page or five,"asterians, council-of-seven, gcps, marauders, nightstalkers, rebs, the-plague"
+,place,Gora,Gora,Homeworld of the Gorans (Marauder orcs),sure,"gcps, marauders"
+,place,Exham IV,Exham IV; Exham,World named in the Plague/GCPS lore,check: context,"asterians, forge-fathers, gcps, warpath"
+,place,Spitzenner,Spitzenner,Site of first human contact with the Forge Fathers,sure,forge-fathers
+,place,"Lagann (Capture of Lagann, 687 AE)",Capture of Lagann; Capture of Lagann (687 AE); Lagann,"World seized by Forge Fathers (Capture of Lagann, 687 AE); Forge Fathers held Lagann against Mars Corp",sure,marauders
+,place,TCx87653c,TCx87653c,Insignificant planet at the start of the Mandrake Rebellion,sure,marauders
+,place,Mandrake Sector,Mandrake Sector,Sector where the Orc revolt began,sure,gcps
+,place,Soto Sector,Soto,Sector gripped by Plague panic after Parris,sure,the-plague
+,place,Parris,Parris,World lost to the Plague,sure,the-plague
+,place,Adriana,Adriana,First artefact-related Plague outbreak,sure,containment-protocol
+,place,Research Station Gorgon,Research Station; Gorgon,Station on a former logging planet,check: Gorgons are also a Nameless unit,matsudan
+,place,Craxis III,Craxis III; Craxis,World where Ka'la fought a Craxis lurcher,sure,matsudan
+,place,Cavlax III,Cavlax III,World where Mazon Labs tested vaccines on the natives,sure,mazon-labs
+,place,Eiras,Eiras,Site of a Mazon facility (Vector-P),check: also Eiras Contract Mercenaries,"gcps, mazon-labs, star-saga, the-nameless"
+,place,Perestia,Perestia,Prison planet,sure,mazon-labs
+,place,Niobe Prime,Niobe Prime; Niobe,Site of the Niobe Prime Correctional Complex,sure,rebs
+,place,Triton,Triton,World besieged by the Steel Warriors,sure,forge-fathers
+,place,Kappa Nu,Kappa Nu,Where Halvorakken Clan Forge Fathers emerged,sure,asterians
+,place,Tersia Prime,Tersia Prime,World of recent Asterian involvement,sure,asterians
+,place,Eagle Nebula,Eagle Nebula,Emission clouds where Asterians fought,sure,asterians
+,place,Yukatrin Sector,Yukatrin,Sector of the Ewan-Io waypoint battle,sure,asterians
+,place,Mariana Curtain,Mariana Curtain,Nebula that separated the GCPS from the Nameless,sure,the-nameless
+,place,Midnight VII,Midnight VII,Most core-distant GCPS outpost,sure,gcps
+,place,Acreon,Acreon,Colony world that sparked a war,sure,gcps
+,place,"Argolis, Fergal and Colema",Argolis; Fergal; Colema,Systems attacked by the Nameless,check: one page each,gcps
+,place,Barker's World,Barker's World,Site of an incident,sure,gcps
+,place,Upphämer,Upphämer,Planet held by Forge Fathers by force,sure,gcps
+,place,Orion Arm,Orion Arm; Orion Spur,Galactic arm where humanity began,sure,"enforcers, gcps"
+,place,Blackstar Station,Blackstar Station,Star Saga location,check: Star Saga mission name,star-saga
+,species,Humans,Humans; Humanity,,sure,"asterians, marauders, rebs"
+,species,Orcs (Gorans),Goran; Gorans; Orc; Orcs,Marauder species; Gorans are the Gora-born orcs; Orcs native to Gora,sure,"containment-protocol, gcps, marauders, rebs"
+,species,Goblins,Goblins; Hobgoblins,Marauder species,sure,marauders
+,species,Teratons,Teratons; Teraton,Alien species in the Rebs and GCPS lore,sure,"gcps, rebs"
+,species,Yndij,Yndij,Hunter species in the Rebellion,sure,rebs
+,species,Grogan,Grogan,Mercenary species in the Rebellion,sure,rebs
+,species,Judwan,Judwan,Species of the assassin Wrath,sure,"council-of-seven, rebs"
+,species,Chovar,Chovar,Species incorporated into the GCPS,sure,gcps
+,species,Mojat,Mojat,Species made extinct in a war before the GCPS,sure,"council-of-seven, gcps"
+,species,Sphyr,Sphyr,Species in the Rebellion,sure,rebs
+,species,Sorak,Sorak,Species in the Rebellion,sure,rebs
+,species,Rin,Rin nomads,Nomads in the Rebellion,sure,rebs
+,species,Kraaw,Kraaw,Primitive species harmed by corporate miners,sure,rebs
+,species,Crystallans,Crystallans,Species hostile to the Forge Fathers,sure,forge-fathers
+,species,Tsudoshans,Tsudoshans,Civilisation that woke up to the Orc threat,sure,marauders
+,species,Z'zor,Z'zor,Biohazard species with its own Containment Protocol,sure,containment-protocol
+,species,Orthocs,Orthocs,"Large Nameless species, DreadBall stars",sure,the-nameless
+,species,Undulans,Undulans,Smaller Nameless species,sure,the-nameless
+,species,Caratids,Caratids,Smaller Nameless species,sure,the-nameless
+,species,Argoleans,Argolean,Species who helped communication with the Nameless,sure,the-nameless
+,species,Krastavor,Krastavor,Extra-dimensional arachnid aliens used by Mazon Labs,sure,mazon-labs
+,species,Plague stages,Stage 1; Stage 2; Stage 3; Stage 3Z,"Stage 1, 2, 3 and 3Z infected",check: one page or part of The Plague,"mazon-labs, the-plague"
+,species,Sheba,Sheba,Beast whose hide is mentioned in an Asterian saying,check: minor,asterians
+,species,Craxis lurcher,Craxis lurcher,Beast of Craxis III,check: minor,matsudan
+,event,Mandrake Rebellion,Mandrake Rebellion,Orc revolt that ended the Marauders' service to the Council,sure,"council-of-seven, enforcers, gcps, marauders"
+,event,Pluton Disaster,Pluton Disaster,First full incursion of the Nightstalkers,sure,nightstalkers
+,event,Pollux Betrayal,Pollux Betrayal,Event before the New World Wars,sure,council-of-seven
+,event,New World Wars,New World Wars,Wars after the Mojat extinction that led to the Council,sure,council-of-seven
+,event,War with the Mojat (73 BE),war with the Mojat,War that made the Mojat extinct,sure,gcps
+,event,War of the Short Front,War of the Short Front; Short Front,War that began with the extermination of Spitzenner colonists,sure,forge-fathers
+,event,Operation Heracles,Operation Heracles,Conflict between the Forge Fathers and the GCPS (also a Firefight starter set),check: two meanings,"firefight, forge-fathers, warpath"
+,event,Aizu (Battle of Aizu),Aizu; Battle of Aizu,"Early Rebel defeat, two thirds of the fleet lost; Site of the Battle of Aizu",sure,rebs
+,event,Deneb (Battle of Deneb),Battle of Deneb; Deneb,Rebel navy defeat about thirty years ago; Star where the Rebel navy was defeated,sure,rebs
+,event,Nihil Rex (Battle for Nihil Rex),Nihil Rex,Wiped out over 80% of Marauders; Battle that wiped out most Marauders,sure,marauders
+,event,Battle of Ewan-Io,Ewan-Io,Ambush of the McAlpine colonisation fleet,sure,asterians
+,event,Nexus Psi (and its Plague outbreak),Nexus Psi,Plague outbreak that drew in the Asterians; Site of the Plague outbreak that drew in the Asterians,sure,"asterians, warpath"
+,event,Matsudo (and its destruction),Destruction of Matsudo; Matsudo,"Loss of the Matsudan homeworld; Original Matsudan home, destroyed",sure,matsudan
+,event,Council assassination (986 AE),986 AE,Wrath killed a Council member,sure,council-of-seven
+,event,Invention of DreadBall (896 AE),896 AE,,check: could stay on the DreadBall page,dreadball
+,event,Sphere expansions,Sphere Expansion,First to Fifth Sphere expansions of the GCPS,check: one page or part of GCPS,gcps
+,event,Project Ichiban,Project Ichiban,Council programme that created the Enforcers,sure,enforcers
+,organisation,Corporation Central,Corporation Central,Enforcer command body,sure,"enforcers, gcps, rebs, the-plague"
+,organisation,House Kajima,House Kajima; House Kajimia,Matsudan house,sure,matsudan
+,organisation,Houses of Neo Matsudo,House Daida; House Grace; House Varll,"Daida, Grace, Varll and others",check,"asterians, matsudan, the-plague"
+,organisation,Clade Burning Tide,Clade Burning Tide; Burning Tide,Asterian clade,sure,matsudan
+,organisation,Clade Sleek Moon Rising,Sleek Moon Rising,Asterian clade,sure,asterians
+,organisation,The Tesseract,Tesseract,Ruling council of the Asterians,sure,"asterians, matsudan"
+,organisation,Sho'senn,Sho’senn,Professional Asterian military,sure,asterians
+,organisation,Kalyshi,Kalyshi,Asterian warbands,sure,asterians
+,organisation,Forge Lords,Forge Lords; Forge Lord,Forge Father clan lords,sure,"forge-fathers, the-plague"
+,organisation,Brokkrs,Brokkrs; Brokkr,Forge Father engineer-prospector caste,sure,"forge-fathers, marauders"
+,organisation,Huscarls,Huscarl,Forge Lord's trusted warriors,sure,"forge-fathers, the-plague"
+,organisation,Forge Father clans,Krestursson; Strikkhamr; Bitasverd; Halvorakken; Steel Warriors,"Krestursson, Strikkhamr, Bitasverd, Halvorakken, Steel Warriors",check: one page or one each,"asterians, forge-fathers, gcps, marauders"
+,organisation,Mazon Holdings,Mazon Holdings,Parent of the Mazon companies,sure,"matsudan, mazon-labs, nightstalkers"
+,organisation,Mazon Propulsion Systems,Mazon Propulsion Systems; MPS,Mazon company behind the Voltex wormhole work,sure,"matsudan, mazon-labs, nightstalkers"
+,organisation,Mazon Life,Mazon Life,Mazon bio-engineering arm,sure,mazon-labs
+,organisation,Reanimation Division,Reanimation Division,Mazon Labs division,sure,mazon-labs
+,organisation,Vector-P Experimental Division,Vector-P,Mazon experiment,sure,mazon-labs
+,organisation,Romasko Holdings,Romasko Holdings,Company of Gavriel Mandrake,sure,marauders
+,organisation,Klandax Corp,Klandax,Corporation whose expedition landed on Gora in 644 AE,sure,marauders
+,organisation,Mars Corp,Mars Corp,Corporation that bought rights to Lagann,sure,marauders
+,organisation,Genling Corporation,Genling Corporation,Sole supplier of Enforcer weapons,sure,enforcers
+,organisation,Kamono Tech,Kamono Tech,Corporation,sure,matsudan
+,organisation,BioMed Industrial,BioMed,Corporation,sure,mazon-labs
+,organisation,McAlpine,McAlpine,Corporation whose fleet was ambushed at Ewan-Io,sure,asterians
+,organisation,Other corporations,Dionetik; Xian Seng; Carver Inc; Recoil Industries; NaviCorp; Matsudo Tectonics; Tolvit-Hathway,"Dionetik, Xian Seng, Carver Inc, Recoil Industries, NaviCorp, Matsudo Tectonics, Tolvit-Hathway",check: one page or one each,"council-of-seven, enforcers, gcps, marauders, matsudan"
+,organisation,ETCU (Exo-Threat Counteraction Unit),ETCU; Exo-Threat Counteraction Unit; Exo Counter-Threat Unit,GCPS unit,sure,"forge-fathers, gcps, nightstalkers, the-nameless, the-plague"
+,organisation,Enforcer Black Company,Black Company,Enforcer formation,sure,marauders
+,organisation,Urbana Black Wing,Black Wing,"Black Wing Marines, Rangers and Security Services",sure,mazon-labs
+,organisation,Eiras Contract Mercenaries,Eiras Contract,Private mercenary group,sure,"gcps, star-saga, the-nameless"
+,organisation,Ul-Ug,Ul-Ug,Violent Nameless group,sure,the-nameless
+,organisation,Nameless Federation,Nameless Federation,Nameless government,sure,the-nameless
+,organisation,DreadBall Governing Body (DGB),DGB; Dreadball Governing Body,,check: could stay on DreadBall page,"dreadball, rebs"
+,organisation,Marauder groups,Skyscrapers; Howling Skulls; Red Maws; Red Hand; Blackbands,"Skyscrapers, Howling Skulls, Red Maws, Red Hand, Blackbands",check,"enforcers, marauders"
+,technology,McKinley Gravitic Well Drive,McKinley,FTL drive that let humanity spread out,sure,"gcps, marauders, mazon-labs, nightstalkers"
+,technology,Voltex Generator,Voltex,Wormhole device tested by Mazon Propulsion Systems,sure,nightstalkers
+,technology,Primordial Metal,Primordial Metal,Forge Father legendary metal,sure,forge-fathers
+,technology,Peacekeeper Armour,Peacekeeper Armour,Enforcer Veteran armour built on Forge Father tech,sure,enforcers
+,technology,Plague Artefacts,artefact; Artefact,Ancient alien artefacts linked to the Plague,sure,"asterians, containment-protocol, gcps, mazon-labs, the-plague"
+,technology,Cyphers,Cypher,Asterian remote drones piloted from orbit,sure,"asterians, matsudan"
+,technology,SubNet,SubNet; Reb-Net,Rebel communication network,check,"mazon-labs, rebs"
+,technology,MercNet,MercNet,Mercenary network,check,gcps
+,technology,NavComp,NavComp,Navigation records,check,containment-protocol
+,weapon,Accutek weapons,,"Named weapon family: Accutek Id-kfb Peacemaker, Accutek Lw-awp, Accutek Shotgun",sure,
+,weapon,Genling weapons,,"Named weapon family: Genling 45 Laser Rifles, Genling Bullpup, Genling G60 Gatling Array, Genling Laser Pistols",sure,"enforcers, marauders"
+,weapon,Hailstorm weapons,,"Named weapon family: Dual Hailstorm Pistols, Hailstorm Autocannon, Hailstorm Autocannons, Hailstorm Pistol, Hailstorm Pistols, Hailstorm Point Defence, Mk1 Hailstorm Rifle, Mk2 Hailstorm Rifle, Mk2 Hailstorm Rifles, Mk3 Hailstorm Rifles, Quad Heavy Hailstorm Cannons, Twin Hailstorm Autocannon, Twin Hailstorm Autocannons, Twin Hailstorm Rifles",sure,
+,weapon,Noh weapons,,"Named weapon family: Noh Blasters, Noh Pistol, Noh Rifle, Noh Rifles, Talon Noh Rifles, Twin Noh Rifles",sure,asterians
+,weapon,H.E.W. weapons,,"Named weapon family: HEW Beamer, HEW Beamer Targeter, HEW Beamers, HEW Cannon, HEW Cannons, Hew Beamer, Hew Cannon, Kymera HEW Cannon, Stabilised Hew Cannon",sure,
+,weapon,TAG weapons,,"Named weapon family: TAG Pistol, TAG Rifle, TAG Rifles",sure,nightstalkers
+,weapon,TAC weapons,,"Named weapon family: TAC Autocannons, TAC Missile Launchers",sure,mazon-labs
+,weapon,Polaris weapons,,"Named weapon family: Polaris Cannon, Polaris Railgun",sure,
+,weapon,Fission Beamers,,"Named weapon family: Fission Beamer, Heavy Fission Beamer, Micro Fission Beamer, Twin Fission Beamers",sure,matsudan
+,weapon,Phlogistor,,"Named weapon family: Phlogisters, Phlogistor",sure,
+,weapon,Iron Ancestor weapons,,"Named weapon family: I.A. Heavy Heat Hammer, I.A. Heavy Heat Hammer and Shield, I.A. Power Claw",sure,
+,weapon,Matsudan blades and shields,,"Named weapon family: Chain Linked Kusarigama, Gunbai, Katana, Kusarigama, Light Blade and Tedate, One-Hander and Tedate, Shirudo Shield, Surido Shield Smash, Wakizashi",sure,
+,weapon,Onslaught Cannon,,Named weapon family: Onslaught Cannon,sure,rebs
+,weapon,Mjolnir Missile Launcher,,Named weapon family: Mjolnir Missile Launchers,sure,
+,weapon,Nastanza Sniper Rifle,,Named weapon family: Nastanza Sniper Rifle,sure,
+,weapon,Neptune-1 Heavy Turret Gun,,Named weapon family: Neptune-1 Heavy Turret Gun,sure,
+,weapon,Raskan Executioner Sword,,Named weapon family: Raskan Executioner Sword,sure,
+,weapon,Xerxes Cannon,,Named weapon family: Xerxes Cannon,sure,
+,weapon,Zeus HE,,Named weapon family: Zeus HE,sure,
+,weapon,Ajax Assault Weapons,,Named weapon family: Ajax Assault Weapons,sure,
+,weapon,Drakkar Rifles,,Named weapon family: Drakkar Rifles,sure,
+,weapon,Dominator Rifle,,"Named weapon family: Dominator Rifle, Dominator Rifles",sure,
+,weapon,Desolator,,Named weapon family: Desolator,sure,
+,weapon,JV4 Light Cannon,,Named weapon family: JV4 Light Cannons,sure,
+,weapon,HMX-32 Missile Launcher,,Named weapon family: HMX-32 Missile Launchers,sure,
+,weapon,XR-2 Flamer,,Named weapon family: XR-2 Flamer,sure,
+,weapon,Db Laser Rifle,,Named weapon family: Db Laser Rifle,sure,
+,weapon,Mata Magma Lance,,Named weapon family: Mata Magma Lance,sure,
+,weapon,Killswitch Pistol,,Named weapon family: Killswitch Pistol,sure,
+,weapon,Weapons index,,"One table page for the 394 generic weapon names (Blades, Laser Rifle, Claws...) with stats and who carries them",sure,
+,vehicle,Aberration,Aberration,Plague walker,"check: living creature, not a vehicle","mazon-labs, the-plague"
+,vehicle,Accuser Interceptor,Accuser Interceptor,Enforcers vehicle,sure,
+,vehicle,Aedis Clade Warden,Aedis Clade Warden,Asterians super-heavy,sure,
+,vehicle,Ajax Siege Strider,Ajax Siege Strider,Enforcers walker,sure,
+,vehicle,Artillery,Plague Artillery,Plague vehicle,sure,
+,vehicle,Assassin,Assassin,Asterians vehicle,sure,
+,vehicle,Bargocysts,Bargocysts,Nameless vehicle,"check: living creature, not a vehicle",
+,vehicle,Bathomites,Bathomites,Nameless walker,"check: living creature, not a vehicle",
+,vehicle,Battle Mech,GCPS Battle Mech; Plague Battle Mech,GCPS super-heavy; Plague super-heavy,sure,
+,vehicle,Brandr Urban Assault Vehicles,Brandr Urban Assault Vehicles,Forge Fathers vehicle,sure,
+,vehicle,Brokkyr Land Hauler,Brokkyr Land Hauler,Forge Fathers vehicle,sure,
+,vehicle,Bronco Armoured Car,Bronco Armoured Car,GCPS vehicle,sure,
+,vehicle,Chira Transporter,Chira Transporter; Chira,Asterians vehicle; Ka'la's ship the Chira is probably one of these,sure,
+,vehicle,Chroma Force Platform,Chroma Force Platform,Asterians vehicle,sure,
+,vehicle,Daidarabotchi,Daidarabotchi,Asterians walker,sure,matsudan
+,vehicle,Damantor Sniper Platform,Damantor Sniper Platform,Enforcers vehicle,sure,
+,vehicle,Death Engines,Death Engines,Veer-Myn vehicle,sure,
+,vehicle,Drakkar APC,Drakkar APC,Forge Fathers vehicle,sure,
+,vehicle,Drakon Light Cruiser,Drakon Light Cruiser,Enforcers super-heavy,sure,
+,vehicle,Exocites,Exocites,Nameless bike,"check: living creature, not a vehicle",
+,vehicle,GCPS Ajax Strider,GCPS Ajax Strider,GCPS walker,sure,
+,vehicle,Goblin Raptors,Goblin Raptors,Marauders bike,sure,
+,vehicle,Goliath,Goliath,Nameless vehicle,"check: living creature, not a vehicle",
+,vehicle,Gorgons,Gorgons,Nameless vehicle,"check: living creature, not a vehicle",
+,vehicle,Gruntbots,Gruntbots,Marauders walker,sure,
+,vehicle,Gungnir Artillery,Gungnir Artillery,Forge Fathers vehicle,sure,
+,vehicle,Hammer Assault Tanks,Hammer Assault Tanks,Marauders vehicle,sure,
+,vehicle,Heavy Inferno Drills,Heavy Inferno Drills,Forge Fathers vehicle,sure,
+,vehicle,Hlokk Atmospheric Fighter,Hlokk Atmospheric Fighter,Forge Fathers vehicle,sure,
+,vehicle,Hornet (Hornets and Hornet Gunships),GCPS Hornet Gunships; GCPS Hornets; Hornet Gunships; Marauder Hornet Gunships; Marauder Hornets; Plague Hornet Gunships; Plague Hornets,GCPS vehicle; Marauders vehicle; Plague vehicle; GCPS vehicle; Marauders vehicle; Plague vehicle,sure,mazon-labs
+,vehicle,Hrungnir Magma Destroyer,Hrungnir Magma Destroyer,Forge Fathers super-heavy,sure,
+,vehicle,Hrunka Jet Fighter,Hrunka Jet Fighter,Marauders vehicle,sure,
+,vehicle,Hultr Halftrack,Hultr Halftrack,Forge Fathers vehicle,sure,
+,vehicle,Iron Ancestors,Iron Ancestors,Forge Fathers walker,sure,
+,vehicle,Jet Bikes,Jet Bikes,Enforcers bike,sure,
+,vehicle,Jotunn Weapon Platform,Jotunn Weapon Platform,Forge Fathers vehicle,sure,
+,vehicle,Jouster Tank Hunter,Jouster Tank Hunter,GCPS vehicle,sure,
+,vehicle,Juggernaut,Juggernaut,Forge Fathers walker,sure,
+,vehicle,Kalyshi Rai-Mega,Kalyshi Rai-Mega,Asterians vehicle,sure,
+,vehicle,Kymera Gunship,Kymera Gunship,Marauders super-heavy,sure,
+,vehicle,Lancer (Tank and APC),Lancer APC; Lancer Tank,GCPS vehicle; GCPS vehicle,sure,
+,vehicle,Latropod,Latropod,Nameless super-heavy,"check: living creature, not a vehicle",
+,vehicle,Light Recon Drone,Light Recon Drone,GCPS vehicle,sure,
+,vehicle,Lophitidae 'Angler Beast',Lophitidae 'Angler Beast',Nameless vehicle,"check: living creature, not a vehicle",
+,vehicle,Marauder Thumper,Marauder Thumper,Marauders vehicle,sure,
+,vehicle,Maul Battleship,Maul Battleship,GCPS super-heavy,sure,
+,vehicle,Mule,GCPS Mule; Marauder Mule; Plague Mule,GCPS vehicle; Marauders vehicle; Plague vehicle,sure,"mazon-labs, the-plague"
+,vehicle,Mutant Rat Fiends,Mutant Rat Fiends,Veer-Myn walker,"check: living creature, not a vehicle",
+,vehicle,Night Terrors,Night Terrors,Veer-Myn walker,"check: living creature, not a vehicle",
+,vehicle,Onager Artillery Vehicle,Onager Artillery Vehicle,GCPS vehicle,sure,
+,vehicle,"Panther (Grav Tank, Missile Tank, Punisher, APC)",Panther APC; Panther Grav Tank; Panther Missile Tank; Panther Punisher,Enforcers vehicle; Enforcers vehicle; Enforcers vehicle; Enforcers vehicle,sure,
+,vehicle,Persecutor Bomber,Persecutor Bomber,Enforcers vehicle,sure,
+,vehicle,Phrakatid,Phrakatid,Nameless walker,"check: living creature, not a vehicle",
+,vehicle,Plague Colossus,Plague Colossus,Plague super-heavy,sure,
+,vehicle,Plague Tankbuster Strider,Plague Tankbuster Strider,Plague walker,sure,
+,vehicle,Psychomolsc,Psychomolsc,Nameless super-heavy,"check: living creature, not a vehicle",
+,vehicle,Rumbler,Rumbler,Veer-Myn vehicle,sure,
+,vehicle,Shade Escort Gunship,Shade Escort Gunship,Asterians vehicle,sure,
+,vehicle,Sigrúnn Pattern Dropship,Sigrúnn Pattern Dropship,Forge Fathers vehicle,sure,
+,vehicle,Sky Razors,Sky Razors,Asterians bike,sure,
+,vehicle,Skyhammer,Skyhammer,Marauders vehicle,sure,
+,vehicle,Slaughter Bird,Slaughter Bird,Plague vehicle,sure,
+,vehicle,Slugs,Slugs,Nameless vehicle,"check: living creature, not a vehicle",
+,vehicle,Spectra Blademaster,Spectra Blademaster; Spectra,Asterians walker; the Spectra mech in the lore,sure,
+,vehicle,Strider,Enforcer Strider; GCPS Strider; Plague Strider,GCPS walker; Plague walker; Enforcers walker,sure,"asterians, marauders, matsudan, mazon-labs"
+,vehicle,Stuntbots,Stuntbots,Marauders walker,sure,
+,vehicle,Sturnhammer Battle Tank,Sturnhammer Battle Tank,Forge Fathers vehicle,sure,
+,vehicle,The Great Underminer,The Great Underminer,Veer-Myn super-heavy,sure,
+,vehicle,The Technonest,The Technonest,Veer-Myn super-heavy,sure,
+,vehicle,Toxicopheron 'Splatter Bug',Toxicopheron 'Splatter Bug',Nameless vehicle,"check: living creature, not a vehicle",
+,vehicle,Toxin Bombardment Launcher,Toxin Bombardment Launcher,Veer-Myn vehicle,sure,
+,vehicle,Toxomite,Toxomite,Nameless walker,"check: living creature, not a vehicle",
+,vehicle,Toxotidae 'Gunfish',Toxotidae 'Gunfish',Nameless walker,"check: living creature, not a vehicle",
+,vehicle,Tunnel Runners,Tunnel Runners,Veer-Myn bike,sure,
+,vehicle,Tunneller (all variants),Saturation Tunneller; Shield Tunneller; Tunneller,Veer-Myn vehicle; Veer-Myn vehicle; Veer-Myn vehicle,sure,
+,vehicle,Valiant Heavy Tank,Valiant Heavy Tank,GCPS vehicle,sure,
+,vehicle,Valkyr,Valkyr,Forge Fathers bike,sure,
+,vehicle,Vanguard Heavy Tank Hunter,Vanguard Heavy Tank Hunter,GCPS vehicle,sure,
+,vehicle,Veteran Monocycles,Veteran Monocycles,GCPS bike,sure,
+,vehicle,"Victor (MkII, Gatling and Support tanks)",Victor Gatling Tank; Victor Support Tank; Victor-MkII Tank,Enforcers vehicle; Enforcers vehicle; Enforcers vehicle,sure,
+,vehicle,Virus Bomber,Virus Bomber,Veer-Myn vehicle,sure,
+,vehicle,Weapon Platforms,Weapon Platforms,Asterians walker,sure,
+,vehicle,Wight Interceptor,Wight Interceptor,Asterians vehicle,sure,
+,vehicle,Wolverine (Tank and APC),Plague Wolverine APC; Plague Wolverine Tank; Wolverine APC; Wolverine Tank,GCPS vehicle; Marauders vehicle; Plague vehicle; GCPS vehicle; Plague vehicle,sure,
+,vehicle,Wraith,Wraith,Asterians vehicle,sure,

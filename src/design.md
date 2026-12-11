@@ -86,3 +86,9 @@
 - Run: `python3 src/blackbg.py <out dir> <files>` (needs numpy, scipy, Pillow).
 - Store-linked pictures in `src/dz_images.json` (about 70 URLs on manticgames.com, myminifactory, deathwatchstudios, geekdo) still have white backgrounds: the build environment cannot download from those hosts. Doing them needs those hosts allowed, then download into `images/units/`, run the script, and point the JSON at the local files.
 - Trial before/after (8 pictures, method A edited files vs B display-only SVG filter) chosen by Ian on 11 Dec 2026: A, uploaded pictures only.
+
+## Wiki entity list (phase 4, not built yet)
+
+- src/wiki_entities.json is the draft list of entity pages (people, places, species, events, organisations, technology, named weapon families, vehicles) with name, type, aliases, note, status and mentioned_in. It is not read by build.py yet.
+- plans/wiki-entity-review.csv is the same list for Ian to mark Y/N; plans/wiki-entity-review.md explains it; plans/wiki-and-missions-plan.md is the phased plan.
+- Rule from Ian: if two names sound like the same person or thing, they are one entry with aliases.
