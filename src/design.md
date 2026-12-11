@@ -67,3 +67,12 @@
 - dzLoadSel remembers the loadout picked in each Add Units card (by base name). The card keeps that loadout, its + button adds it and the row shows its points after the list re-renders.
 - A thumbnail that fails to load is swapped for the hatched empty box instead of leaving a gap.
 - The printout drops empty weapon keywords (some catalogue entries have ", ," in their keyword text). Print check v1.5: a 5-unit Enforcers list prints on one Letter page with no pictures.
+
+## Deadzone black picture backgrounds (v1.6)
+
+- The 111 white-background photos in `images/units/` were turned to black backgrounds with `src/blackbg.py` (stage-1a was already dark and was left alone). Originals are kept unchanged in `images/units-original/`; to revert, copy them back over `images/units/`.
+- Method: take the median border colour as the background, flood fill from the image edges over light, low-colour, low-edge pixels close to that colour, also clear large enclosed background patches (gaps between legs and arms), set them to black, then subtract the white tint from a 2-pixel ring around the model so no white halo is left.
+- Default settings: tol 34, gmax 22, lmin 170, cmax 32. stage-3a-loader has a pale blue gradient backdrop and used tol 45, gmax 26, lmin 150, cmax 50.
+- Run: `python3 src/blackbg.py <out dir> <files>` (needs numpy, scipy, Pillow).
+- Store-linked pictures in `src/dz_images.json` (about 70 URLs on manticgames.com, myminifactory, deathwatchstudios, geekdo) still have white backgrounds: the build environment cannot download from those hosts. Doing them needs those hosts allowed, then download into `images/units/`, run the script, and point the JSON at the local files.
+- Trial before/after (8 pictures, method A edited files vs B display-only SVG filter) chosen by Ian on 11 Dec 2026: A, uploaded pictures only.
