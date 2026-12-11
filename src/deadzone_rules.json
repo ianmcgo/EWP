@@ -839,6 +839,127 @@
    ]
   },
   {
+   "m": "",
+   "t": "Optional Missions (classic)",
+   "s": [
+    {
+     "m": "",
+     "t": "About these missions",
+     "p": "P40",
+     "l": 1,
+     "o": 1,
+     "h": "<p>These optional missions come from an earlier edition of the Deadzone rulebook. They use that edition's mission roll and a target score of 12 VP, so they are not part of the current Scenarios chapter. Agree with your opponent before using any of them.</p><p>In a Deadzone each faction has its own reasons for being there. Enforcers want to secure information and contain the threat, the Plague wants to infect as many people as possible and escape the quarantine, and others loot the abandoned riches of the planet's Corporations or simply survive. The core missions abstract these goals.</p>"
+    },
+    {
+     "m": "",
+     "t": "Selecting a mission",
+     "p": "P40",
+     "l": 1,
+     "o": 1,
+     "h": "<p>For standard games of Deadzone, it is recommended that a random mission is selected. Roll a single dice to determine the mission that will be played:</p><table><thead><tr><th>Dice roll</th><th>Mission</th></tr></thead><tbody><tr><td>1-2</td><td>Patrol</td></tr><tr><td>3-4</td><td>Scour</td></tr><tr><td>5-6</td><td>Breakthrough</td></tr><tr><td>7-8</td><td>Search &amp; Destroy</td></tr></tbody></table><p>This makes for interesting gameplay and encourages players to make more balanced army list choices, as certain models will naturally be better at different missions. Alternatively, if both players agree, a specific mission may be chosen.</p><p>Unless you are playing games larger than 100 points or it is otherwise stated, the target score to win is 12 VPs.</p><h4>Patrol</h4><p>The default scenario. Use Scenario 1: Patrol from the Scenarios chapter.</p>"
+    },
+    {
+     "m": "",
+     "t": "Search and Destroy",
+     "p": "P41",
+     "l": 1,
+     "o": 1,
+     "h": "<p>One of the Strike Teams has discovered intel about the location of a nearby threat, and is seeking to eliminate it. The other Strike Team has not been caught off-guard, however, and prepares for a brutal fight to the death.</p><p>The numbers on the map indicate where objectives are placed during this mission. These numbers also indicate the VPs gained for controlling that objective at the end of a Round.</p><h4>VPs in this mission are gained by</h4><ul><li>Killing enemy models.</li><li>Controlling objectives.</li></ul>",
+     "img": "c01-search-destroy.jpg"
+    },
+    {
+     "m": "",
+     "t": "Classic Scour",
+     "p": "P40",
+     "l": 1,
+     "o": 1,
+     "h": "<p>This sector of the Deadzone contains highly valuable equipment and information, which everyone stands to gain from. Both Strike Teams attempt to retrieve as many resources as possible before disengaging. Red and Blue deploy in opposite corners, as shown on the map.</p><h4>VPs in this mission are gained by</h4><ul><li>Killing enemy models.</li><li>Retrieving items (1 VP per item retrieved).</li><li>Finding Intel (2 VPs per Intel item discovered).</li></ul><p>To retrieve an item, you must first pick up an item counter placed during set-up, and then the model carrying this item must move off the board via its own deployment zone. If an item counter is an Intel item, immediately gain 2 VP rather than the normal 1 VP.</p><p>Note: use 12 item counters in this game, rather than 8. Ensure that Intel is one of the counters selected.</p><p>During campaign games, each player gains additional bonus Resource Points (RP) equal to the number of items they retrieved during this mission.</p>",
+     "img": "c02-scour.jpg"
+    },
+    {
+     "m": "",
+     "t": "Classic Breakthrough",
+     "p": "P41",
+     "l": 1,
+     "o": 1,
+     "h": "<p>Both Strike Teams are attempting to keep moving, past the enemy and into the territory beyond, perhaps as a flanking manoeuvre for a larger strike, or simply due to being cut off behind enemy lines with their only route back blocked by the enemy.</p><h4>VPs in this mission are gained by</h4><ul><li>Killing enemy models.</li><li>Moving off the mat through your opponent's deployment zone (VPs gained = the amount the model is normally worth if killed).</li></ul><p>To leave the board a model must move directly off the board edge through the opponent's deployment zone. Immediately gain VPs equal to the number of VPs that would be gained if that model was killed by the enemy.</p><p>Unlike Scenario 3: Breakthrough in the current rules, there is no +1 VP bonus for leaving the board and no Intel.</p>",
+     "img": "c03-breakthrough.jpg"
+    },
+    {
+     "m": "",
+     "t": "Alternative missions",
+     "p": "P42",
+     "l": 1,
+     "o": 1,
+     "h": "<p>After you have played several games using the core missions, you may want to spice things up. You can try each approach on its own or use several at once:</p><ul><li>Play a larger game.</li><li>Add more Recon effects.</li><li>Play a different mission (Secret Missions).</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "Larger Games",
+     "p": "P42",
+     "l": 1,
+     "o": 1,
+     "h": "<p>Basic Strike Teams are 100 points. This points level gives a fast and brutal game. If you want to play a slightly longer game, you can increase the size of your Strike Teams to 150 or even 200 points. Before you start, agree with your opponent how large a game you want to play. The increase in points will change the number of VPs required for victory in any mission you play.</p><table><thead><tr><th>Strike Team points</th><th>Mission (as printed)</th></tr></thead><tbody><tr><td>100</td><td>Patrol</td></tr><tr><td>150</td><td>Scour</td></tr><tr><td>200, 250, 300</td><td>Scour</td></tr></tbody></table><p class=\"srcnote\"><b>Source error:</b> this table is printed this way in the rulebook. The second column was probably meant to give the VP target for each points level, but the values are not given, so agree a VP target with your opponent.</p>"
+    },
+    {
+     "m": "",
+     "t": "New Recon Effects",
+     "p": "P42",
+     "l": 1,
+     "o": 1,
+     "h": "<p>When making the Recon test at the start of each game, instead of just noting who wins the roll, also note the difference in the number of successes rolled by each player. The winner of the Recon test then rolls that many dice, consulting the Recon Effect table. Each dice roll and result is dealt with separately, and resolved entirely, before the next one begins. The player that rolled the dice may choose the order they are resolved.</p><p>Unless otherwise stated, apply these effects before the first Turn begins.</p><table><thead><tr><th>Roll</th><th>Recon effect</th></tr></thead><tbody><tr><td>1</td><td>Look at 1 item counter, then replace it, face down, in the cube it came from.</td></tr><tr><td>2</td><td>Look at up to 3 item counters, then replace them, face down, in the cube they came from.</td></tr><tr><td>3</td><td>Choose an item counter and discard it without looking at it (even if you already have) or showing it to your opponent.</td></tr><tr><td>4</td><td>Move one model in your Strike Team up to one cube. Do not mark it as activated. The model may not move into a cube that is occupied by the enemy.</td></tr><tr><td>5</td><td>Move two different models in your Strike Team up to one cube each. Do not mark them as activated. Models may not move into a cube that is occupied by the enemy.</td></tr><tr><td>6</td><td>Move three different models in your Strike Team up to one cube each. Do not mark them as activated. Models may not move into a cube that is occupied by the enemy.</td></tr><tr><td>7</td><td>Remove one of your models from the battlefield - it is on a flanking manoeuvre. At the end of the first Round, place the model in any empty cube along the left or right hand side of the battlefield, adjacent to the board edge. The model can act as normal from the second Round.</td></tr><tr><td>8</td><td>Choose any one result.</td></tr></tbody></table>"
+    },
+    {
+     "m": "",
+     "t": "Secret Missions",
+     "p": "P42",
+     "l": 1,
+     "o": 1,
+     "h": "<p>If both players agree to use Secret Missions, each player rolls a single dice on the Secret Mission table for the core mission that they are playing to see what their secret objectives are. As the name implies, the Secret Missions are more fun if they are kept secret. VPs earned by each secret mission are in addition to (or may modify) the ones normally scored for the core mission they are playing.</p>"
+    },
+    {
+     "m": "",
+     "t": "Secret Missions: Patrol",
+     "p": "P43",
+     "l": 2,
+     "o": 1,
+     "h": "<table><thead><tr><th>Roll</th><th>Secret mission</th></tr></thead><tbody><tr><td>1-2</td><td><b>Standard Patrol.</b></td></tr><tr><td>3-4</td><td><b>Staking a Claim:</b> Objectives earn double VPs. Model kills are worth half the normal VPs, rounding down.</td></tr><tr><td>5-6</td><td><b>Assassination:</b> Earn double VPs for killing enemy Leaders. Objectives earn 0 VPs.</td></tr><tr><td>7-8</td><td><b>Lie of the Land:</b> Each friendly model that moves off the board through the enemy deployment zone earns twice their own value in VPs.</td></tr></tbody></table>"
+    },
+    {
+     "m": "",
+     "t": "Secret Missions: Scour",
+     "p": "P43",
+     "l": 2,
+     "o": 1,
+     "h": "<table><thead><tr><th>Roll</th><th>Secret mission</th></tr></thead><tbody><tr><td>1-2</td><td><b>Standard Scour.</b></td></tr><tr><td>3-4</td><td><b>Push Through:</b> Each model in your Strike Team that moves off the mat through the enemy deployment zone earns twice their own value in VPs. Items carried off the board in this manner earn 1 VP.</td></tr><tr><td>5-6</td><td><b>Motherload:</b> Intel is worth 5 VPs, retrieving items is worth 0 VPs.</td></tr><tr><td>7-8</td><td><b>Disrupt:</b> Gain an additional 1 VP for killing an enemy model carrying an item that was placed during set-up.</td></tr></tbody></table>"
+    },
+    {
+     "m": "",
+     "t": "Secret Missions: Breakthrough",
+     "p": "P43",
+     "l": 2,
+     "o": 1,
+     "h": "<table><thead><tr><th>Roll</th><th>Secret mission</th></tr></thead><tbody><tr><td>1-2</td><td><b>Standard Breakthrough.</b></td></tr><tr><td>3-4</td><td><b>Thin the Ranks:</b> Enemy Specialists are worth double the normal number of VPs.</td></tr><tr><td>4-6 (as printed)</td><td><b>Assassinate:</b> Enemy Leader is worth double the normal number of VPs.</td></tr><tr><td>7-8</td><td><b>Headhunter:</b> The enemy model with the largest Size is worth double the normal number of VPs. If two or more models are tied for largest Size, the one that is worth the most points counts for this objective. If two or more models are tied for largest Size and most points cost, the first such model killed counts for this objective.</td></tr></tbody></table><p class=\"srcnote\"><b>Source error:</b> the rulebook prints Assassinate as 4-6, which overlaps Thin the Ranks on a 4. It is probably meant to be 5-6, but this is not confirmed.</p>"
+    },
+    {
+     "m": "",
+     "t": "Secret Missions: Search and Destroy",
+     "p": "P43",
+     "l": 2,
+     "o": 1,
+     "h": "<table><thead><tr><th>Roll</th><th>Secret mission</th></tr></thead><tbody><tr><td>1-2</td><td><b>Standard Search &amp; Destroy.</b></td></tr><tr><td>3-4</td><td><b>Terminate:</b> Enemy Leader is worth double the normal number of VPs. 1 VP objectives are worth 0 VPs. 2 VP objective is worth 2 VPs.</td></tr><tr><td>5-6</td><td><b>Take and Hold:</b> All objectives are worth 2 VPs. All kills are worth 1 VP.</td></tr><tr><td>7-8</td><td><b>Eradicate:</b> All objectives are worth 0 VPs. Enemy Leaders and Specialists are worth double the normal number of VPs.</td></tr></tbody></table>"
+    },
+    {
+     "m": "",
+     "t": "Keeping missions secret",
+     "p": "P43",
+     "l": 2,
+     "o": 1,
+     "h": "<p>Missions are much more fun if you can keep them secret from your opponent until the end. There are a number of simple ways to do this:</p><ul><li>Write down the mission name.</li><li>Leave a dice under a cup.</li><li>Tell a friend who's not taking part in the battle.</li></ul><p>As long as you can track which secret mission you are really on, the exact means of doing so is unimportant.</p><p>Keep track of your VPs on a piece of scrap paper rather than using counters. At the end of each Round, tell each other what your VP total is, but not how it was calculated. At the end of the game (such as when one player wipes out the other or achieves the VP target), reveal your secret mission and explain how your VP total was reached.</p>"
+    }
+   ]
+  },
+  {
    "n": 15,
    "t": "Keywords",
    "s": [

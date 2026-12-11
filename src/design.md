@@ -5,6 +5,14 @@
 - src/build.py embeds each map as a base64 JPEG data URI and prepends it to the section body as a figure.dzmap, so index.html stays a single file.
 - Maps are cropped from the rulebook photos. The s01 to s20 maps were straightened using an automatic tilt estimate and checked by eye; crop boxes are not recorded in the repo.
 
+## Deadzone optional missions
+
+- Chapter "Optional Missions (classic)" sits right after Scenarios in src/deadzone_rules.json. Source: Ian's upload Deadzone-Rulebook-15-06-edited-edited.pdf, pages 40-43 of an older Deadzone edition (d8 mission roll, 12 VP target). Page refs (p.40-43) are that book's pages, not the 3rd edition book.
+- Content: About, Selecting a mission, Search and Destroy, Classic Scour, Classic Breakthrough, Alternative missions, Larger Games, New Recon Effects, Secret Missions plus one table per mission (level 2), Keeping missions secret. Rules text follows the printed wording; flavour is lightly trimmed.
+- Sections carry "o": 1. secHead() shows an OPTIONAL badge (.o-badge) for them. Source errors are flagged in a p.srcnote box rather than corrected: the Larger Games table (second column prints mission names, VP targets missing) and Secret Missions: Breakthrough (Assassinate printed as 4-6, overlapping 3-4).
+- Maps c01-search-destroy.jpg, c02-scour.jpg, c03-breakthrough.jpg in src/maps/ were cropped from 200 dpi page renders, trimmed to the red and blue deployment bars.
+- The Deadzone scenario panel has a second link, "Optional classic missions", that opens this chapter by title (data-openrules is matched against the lower-cased chapter title).
+
 ## Deadzone pre-constructed teams
 
 - src/dz_teams.json holds the printed 200-point Deadzone lists (eight unique teams). build.py injects it as DZ_TEAMS.
