@@ -36,11 +36,15 @@ n_dz = 0
 for fid, units in dz_teams.get('catalogue', {}).items():
     for u in units:
         url = dz_imgs.get(fid, {}).get(u['name'].split(' (')[0])
-        if url and url.startswith('https://'):
+        if url and url.startswith(('https://', 'images/')):
             u['img'] = url
             n_dz += 1
 print('deadzone images attached:', n_dz)
 html = html.replace('__DZTEAMS__', json.dumps(dz_teams, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+import datetime
+ver = json.load(open(os.path.join(base_dir, 'version.json')))
+stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%d %b %Y %H:%M UTC')
+html = html.replace('__VERSION__', 'v' + ver['v'] + ' · ' + stamp)
 out = sys.argv[1] if len(sys.argv) > 1 else 'index.html'
 open(out, 'w', encoding='utf-8').write(html)
 print(out, len(html), 'bytes')

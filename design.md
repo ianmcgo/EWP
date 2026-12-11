@@ -205,3 +205,9 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - Fandom has no Veer-Myn page (404), so that article shows army data only. Epic Warpath and Firefight have no Fandom body text.
 - The shell cannot reach fandom.com; pages were fetched with Firecrawl. To refresh an article, scrape the page, clean it the same way and replace its `text`.
 - The old in-app wiki view (`__WIKI__` flag inside `app.html`) was removed.
+
+## Version stamp
+
+- `src/version.json` holds the version number (`{"v": "1.1"}`); bump it with every update.
+- build.py replaces `__VERSION__` in app.html with "v<number> · <build date and time in UTC>". It shows under the title in the header (brand, `.ver`) and at the top of the footer (`.ver-foot`). The header brand is rewritten on game switch, so the JS constant `APP_VERSION` carries the text.
+- v1.1 (11 Dec 2026): first version stamp; Deadzone single-model pictures from Ian's zip (see src/design.md, Deadzone unit pictures).

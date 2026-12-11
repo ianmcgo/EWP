@@ -26,3 +26,12 @@
 - Each entry is one unit with one weapon option, so a model with several weapon options has one entry per option (for example MARIONETTE (Sniper Rifle) and MARIONETTE (Phlogistor)). Entries that share one printed datasheet use its shared stat line.
 - A list page shows "Add units" for its faction. Adding copies the entry into the list, so a list unit can later differ from the catalogue without affecting it.
 - The printed builder uses a 150-point list limit. Lists use the 200-point limit of the pre-constructed teams.
+
+## Deadzone unit pictures (local files)
+
+- `images/units/` holds single-model photos Ian supplied in Deadzone-Unit-Images.zip (Dec 2026, 112 photos, mostly Firefight unit shots). Each was trimmed of white border, flattened onto white and saved as WebP (quality 88); file names are the zip name slugged (lower case, hyphens).
+- `src/dz_images.json` values may be `https://` URLs or repo-relative paths starting `images/`. build.py attaches both. Relative paths only work when `index.html` sits at the repo root next to `images/` (GitHub Pages).
+- Matching is by catalogue base name (text before " ("), so one photo covers every loadout of that unit. A supplied single-model photo replaces any store or pack photo for the same unit (47 replaced, 45 added in v1.1).
+- Warmonger Blaine uses `blaine.webp` in all 12 factions. Loose matches: Boomer = "Boomer, Grenadier", Commando Skyscraper = "Sky Scraper", Heavy Inferno Drill = "Inferno Drill", Malignus = "Malignus Chem Thrower" (all Malignus loadouts), Stage 3a 'ghoul' = "Stage 3A", Stage 1a 'plaguelord' = "Stage 1A", Enforcer Strider = Enforcers "Strider", Aberration covers both The Plague Aberration and Mazon Labs Aberration Specimen.
+- Not used yet (no matching Deadzone unit, or the match was unclear): Aqissiaq, Blaine on Jetbike, Brokkr Bike/Engineer/Specialist, Chief Radgrad, Chovar Psychic, Commando Specialist, Cypher Specialist, Drone, Enforcer, Enforcer Engineer/Medic/Specialist, Enforcer with Burst Laser, the "(Strike Team)" variants, Pathfinder Specialist, Rebel Commander, Rebel Specialist, Sphyr Loader, Stage 2A, Stage 3A Loader, Stage 3A Specialist, Steel Warrior variants, The Survivor, Wrath. They stay in `images/units/` for Firefight unit data later.
+- Pictures never appear in the Deadzone printout.

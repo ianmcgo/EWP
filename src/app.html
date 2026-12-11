@@ -225,6 +225,8 @@ textarea.out{width:100%;min-height:260px;background:#0d1014;border:1px solid var
 .facbtn:hover{border-color:var(--c)}
 .facbtn b{display:block;font-family:var(--head);font-size:19px;color:var(--c);letter-spacing:.03em}
 .facbtn small{color:var(--muted)}
+.brand .ver{display:block;font-size:10px;font-weight:400;letter-spacing:0;color:var(--muted);text-transform:none;line-height:1.1}
+.ver-foot{color:var(--muted)}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#20262f;border:1px solid var(--fac);padding:9px 16px;border-radius:8px;z-index:120;font-weight:600}
 .thumb{width:44px;height:44px;border-radius:7px;object-fit:cover;background:#0d1014;border:1px solid var(--line);flex:none;cursor:pointer}
 .thumb.none{display:inline-block;background:repeating-linear-gradient(45deg,#14181d,#14181d 4px,#181d23 4px,#181d23 8px)}
@@ -590,7 +592,7 @@ a.tbtn{text-decoration:none;display:inline-flex;align-items:center;color:inherit
 <body>
 <div class="app" id="app">
   <header class="top">
-    <div class="brand" id="brand">Epic Warpath <span>Army Builder</span></div>
+    <div class="brand" id="brand">Epic Warpath <span>Army Builder</span><small class="ver" id="ver"></small></div>
     <select class="tbtn gamesel" id="gameSel" aria-label="Game system">
       <option value="ew">Epic Warpath</option>
       <option value="ff">Firefight</option>
@@ -612,6 +614,7 @@ a.tbtn{text-decoration:none;display:inline-flex;align-items:center;color:inherit
     <section class="col" data-tab="info" id="colInfo"></section>
   </main>
   <footer>
+    <span class="ver-foot">__VERSION__</span><br>
     Created by Ian McGonigal · <a href="https://ianmcgo.github.io/website/" target="_blank" rel="noopener">Website</a> · <a href="https://www.patreon.com/cw/ianmcg" target="_blank" rel="noopener">Patreon</a><br>
     <a href="https://www.manticgames.com/wp-content/uploads/2025/07/MGEWM101-Epic-Warpath-Rulebook-EN.pdf" target="_blank" rel="noopener">Rulebook PDF</a> · <a href="https://www.manticgames.com/epic-warpath/getting-started/latest-faq-errata/" target="_blank" rel="noopener">FAQ &amp; Errata</a> · <a href="https://companion.manticgames.com/epic-warpath-rules/" target="_blank" rel="noopener">Free online rules</a><br>
     Unofficial fan tool. Epic Warpath and all related content © Mantic Games. Data from the Epic Warpath Rulebook (1st Edition).
@@ -653,6 +656,7 @@ let lists = [];
 let cur = null;
 let activeCompany = 0;
 let openCards = new Set();
+const APP_VERSION = "__VERSION__";
 let pickerQuery = "";
 let tab = "list";
 
@@ -676,7 +680,7 @@ let game = GAMES[store(true, "ewp.game")] ? store(true, "ewp.game") : "ew";
 
 function renderGame() {
   const g = GAMES[game];
-  $("#brand").innerHTML = `${esc(g.name)} <span>Army Builder</span>`;
+  $("#brand").innerHTML = `${esc(g.name)} <span>Army Builder</span><small class="ver">${esc(APP_VERSION)}</small>`;
   document.title = `${g.name} Army Builder`;
   $("#gameSel").value = game;
   $("#app").classList.toggle("nogame", !g.ready && !g.teams);
