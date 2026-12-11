@@ -2464,20 +2464,6 @@
   ]
  },
  {
-  "title": "Digby",
-  "slug": "digby",
-  "kind": "person",
-  "aliases": [
-   "Digby"
-  ],
-  "text": "Digby is the DreadBall official behind the risky decision to let a Rebellion team play in officially sanctioned leagues.",
-  "ew": null,
-  "dz": null,
-  "src": [
-   "Warpath Universe Wiki lore"
-  ]
- },
- {
   "title": "Corporal Jac Rieger",
   "slug": "corporal-jac-rieger",
   "kind": "person",
@@ -3423,13 +3409,15 @@
   "slug": "orion-arm",
   "kind": "place",
   "aliases": [
-   "Orion Arm"
+   "Orion Arm",
+   "Orion Spur"
   ],
-  "text": "The Orion Arm of the galaxy is where humanity and the GCPS began.",
+  "text": "The Orion Arm of the galaxy is where humanity and the GCPS began.\n\nWarpath sourcebook: also called the Orion Spur. Beyond Sol the GCPS covers most of it, and its battalion, the Orion Guard, protects the Council.",
   "ew": null,
   "dz": null,
   "src": [
-   "Warpath Universe Wiki lore"
+   "Warpath Universe Wiki lore",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
   ]
  },
  {
@@ -5159,9 +5147,7 @@
   "title": "House Grace expedition",
   "slug": "house-grace-expedition",
   "kind": "event",
-  "aliases": [
-   "House Grace"
-  ],
+  "aliases": [],
   "text": "In 845 AE House Grace sent three fleets into the forbidden Death Arc. In 891 AE they came back infected and attacked the Long Patrol, the first Plague assault.",
   "ew": null,
   "dz": null,
@@ -5766,9 +5752,7 @@
   "title": "Selmer & Frin blockade run",
   "slug": "selmer-frin-blockade-run",
   "kind": "event",
-  "aliases": [
-   "Selmer & Frin"
-  ],
+  "aliases": [],
   "text": "Months after the Death Arc blockade began, the nomad company Selmer & Frin tried to slip through near the Burges asteroid field to reach its leases. Orcs destroyed the fleet and the company was dissolved.",
   "ew": null,
   "dz": null,
@@ -5780,9 +5764,7 @@
   "title": "Blaine's offer to Romasko",
   "slug": "blaine-s-offer-to-romasko",
   "kind": "event",
-  "aliases": [
-   "Romasko Holdings"
-  ],
+  "aliases": [],
   "text": "Before the Mandrake Rebellion the alien agent Blaine walked into a Romasko board meeting past every alarm and offered unlimited funds. Romasko spent the money on Orc contracts, and when it stopped, the Orcs rebelled.",
   "ew": null,
   "dz": null,
@@ -6255,6 +6237,2278 @@
   "dz": null,
   "src": [
    "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Corporation Central",
+  "slug": "corporation-central",
+  "kind": "group",
+  "aliases": [
+   "Corporation Central"
+  ],
+  "text": "The formal coordinating body the largest corporations set up to agree loose rules and standards for humanity's expansion. It is run by the Council of Seven. Every new company registers with it, bounty hunters must be licensed by it, and its Xeno-Relations Division deals with alien races.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Xeno-Relations Division",
+  "slug": "xeno-relations-division",
+  "kind": "group",
+  "aliases": [
+   "Xeno-Relations Division"
+  ],
+  "text": "The part of Corporation Central that handles contact with alien races. It could find no cause for the sudden mobilisation of the Marauder companies before the Mandrake Rebellion.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Exo-Threat Counteraction Unit",
+  "slug": "exo-threat-counteraction-unit",
+  "kind": "group",
+  "aliases": [
+   "ETCU",
+   "Exo-Threat Counteraction Unit"
+  ],
+  "text": "One of the oldest and largest state bodies of the GCPS. It researches the biology and culture of alien races and monitors other civilisations, including the Forge Fathers and Asterians. The Plague is its greatest challenge, and it runs black sites such as The Rock in the Stratford Sector and the institute on Torstar IV.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Council Protection Agency",
+  "slug": "council-protection-agency",
+  "kind": "group",
+  "aliases": [
+   "Council Protection Agency",
+   "CPA"
+  ],
+  "text": "Usually just called the Agency, the covert branch of the Council's military arm. Its head is a limited-term post reconfirmed every election. It works through tech savants wired into the G-Net, turncoat Rebels, news anchors trained in its misinformation schools and its near-mythical Agents.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Enforcer High Command",
+  "slug": "enforcer-high-command",
+  "kind": "group",
+  "aliases": [
+   "Enforcer High Command"
+  ],
+  "text": "The command the battalion commanders of the Enforcers report to. It is headed by General Elias Mannerheim, the only Enforcer of that rank. Forward Observers report to it and the Council of Seven directly.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Mars Corp",
+  "slug": "mars-corp",
+  "kind": "group",
+  "aliases": [
+   "Mars Corp"
+  ],
+  "text": "One of the largest corporations. It runs more than one army and will hire tens of thousands of Marines to enforce a single planetary lease. Its expedition under General Ellen Ekpo, with Captain Apaugh's Orc Commandos, fought the Forge Fathers. A ship named Mars Corp made the first test run of the McKinley drive.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Accutek",
+  "slug": "accutek",
+  "kind": "group",
+  "aliases": [
+   "Accutek"
+  ],
+  "text": "A major arms maker and corporation. Its 12th Mechanised light infantry was the first Marine battalion to reach TCx87653c in the Mandrake Rebellion, and it pulled its forces out after the Mi-Gan ambush. Its mass-produced Backworlder rifles and spreadcannons arm Marines and fringe-world security forces everywhere.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)",
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Xian Seng",
+  "slug": "xian-seng",
+  "kind": "group",
+  "aliases": [
+   "Xian Seng"
+  ],
+  "text": "A corporation registered with Corporation Central in the early expansion. It makes the gravitational engines used in the Enforcer Jet Bike.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Trontek",
+  "slug": "trontek",
+  "kind": "group",
+  "aliases": [
+   "Trontek"
+  ],
+  "text": "A corporation founded in the early expansion. Trontek has cornered the market in cheap, reliable, mass-produced military transport, such as the Mule.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Reiker Corporation",
+  "slug": "reiker-corporation",
+  "kind": "group",
+  "aliases": [
+   "Reiker Corporation",
+   "Reiker"
+  ],
+  "text": "The GCPS's main licensee of Fourth and Fifth Sphere planets, formed from several early companies. It has the most contact with other races and employs more non-human soldiers than any other military, such as Teraton Commandos fighting beside Marines.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Shadow Group",
+  "slug": "shadow-group",
+  "kind": "group",
+  "aliases": [
+   "Shadow Group"
+  ],
+  "text": "The largest mercenary contractor in the GCPS, born from Old Earth private militaries. It controls one planet, buys out veteran Marines from other corporations and hires them out to anyone without asking questions.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "House Kajima",
+  "slug": "house-kajima",
+  "kind": "group",
+  "aliases": [
+   "House Kajima"
+  ],
+  "text": "A corporation run through a web of family ties. Each branch sends its favoured sons and daughters to the most dangerous theatres so that glory lifts them up the House's hierarchy.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Carver Inc.",
+  "slug": "carver-inc",
+  "kind": "group",
+  "aliases": [
+   "Carver Inc.",
+   "Carver Inc"
+  ],
+  "text": "A corporation that builds colonies in extreme climates and recruits soldiers from the harshest worlds, with armies for deserts, steppes and zero gravity. Carver annexed Gora and blockaded it.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Klandax Corporation",
+  "slug": "klandax-corporation",
+  "kind": "group",
+  "aliases": [
+   "Klandax Corporation",
+   "Klandax"
+  ],
+  "text": "The corporation whose fleet under General Klimt found Gora and the Marauders. It sent a strike force under Commander Prakal Mitrandesh to claim the planet, and first used Marauder regiments, notably in the New Lagos massacre. Soon every corporation wanted Marauders.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Romasko Holdings",
+  "slug": "romasko-holdings",
+  "kind": "group",
+  "aliases": [
+   "Romasko",
+   "Romasko Holdings"
+  ],
+  "text": "A young corporation born of the Tender Wars at the end of the Third Sphere expansion. It took the alien agent Blaine's money to hire Orcs, and when the money stopped, the Mandrake Rebellion began on its world TCx87653c. Romasko is now defunct.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "GasPro Industries",
+  "slug": "gaspro-industries",
+  "kind": "group",
+  "aliases": [
+   "GasPro",
+   "GasPro Industries"
+  ],
+  "text": "A gas-mining corporation. Orcs stationed on its world Bovan rose during the Mandrake Rebellion and butchered the population. By the time GasPro could raise an army there was nothing left to save.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)"
+  ]
+ },
+ {
+  "title": "Mi-Gan",
+  "slug": "mi-gan",
+  "kind": "group",
+  "aliases": [
+   "Mi-Gan"
+  ],
+  "text": "A corporation whose 4th Heavy Division was ambushed by Orcs in captured Romasko ships during the Mandrake Rebellion. It then withdrew its aid. Mac Rees Mining is one of its subsidiaries.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)",
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)"
+  ]
+ },
+ {
+  "title": "Habcorp",
+  "slug": "habcorp",
+  "kind": "group",
+  "aliases": [
+   "Habcorp"
+  ],
+  "text": "A corporation that sent the third relief navy to Romasko and cancelled its contract and left the sector on hearing of the Mi-Gan ambush.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)"
+  ]
+ },
+ {
+  "title": "Lu-Fan Conglomerate",
+  "slug": "lu-fan-conglomerate",
+  "kind": "group",
+  "aliases": [
+   "Lu-Fan"
+  ],
+  "text": "The company the Council secretly hired to survey the abandoned worlds of the Death Arc. It found signs of atomic warfare and energy it could not explain. Its data helped close the Arc, and its scientists were moved to a black site.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Canco Ltd.",
+  "slug": "canco-ltd",
+  "kind": "group",
+  "aliases": [
+   "Canco Ltd.",
+   "Canco"
+  ],
+  "text": "A stellar exploration and mapping company. Its scouts first reached the worlds later called the Death Arc, first known as the Canco worlds.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Almar Incorporated",
+  "slug": "almar-incorporated",
+  "kind": "group",
+  "aliases": [
+   "Almar",
+   "Almar Incorporated",
+   "Triple-R"
+  ],
+  "text": "A trade corporation with record applications for new trade hubs. Its Rapid Resource Relocation division (Triple-R) evacuated about 3,000 survivors from Spitzenner.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Gersher Peace Inc.",
+  "slug": "gersher-peace-inc",
+  "kind": "group",
+  "aliases": [
+   "Gersher Peace Inc.",
+   "Gersher"
+  ],
+  "text": "A munitions company bought by Holt Starmaker's Starmaker Corporation. Its weapons, such as Gersher mortars, helped Starmaker take the worlds around Harmony IV.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Starmaker Corporation",
+  "slug": "starmaker-corporation",
+  "kind": "group",
+  "aliases": [
+   "Starmaker Corporation",
+   "Starmaker Corp"
+  ],
+  "text": "Holt Starmaker's corporation, based on Harmony IV. He has grown it aggressively, first into munitions by buying Gersher Peace Inc.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Tolvit-Hathway",
+  "slug": "tolvit-hathway",
+  "kind": "group",
+  "aliases": [
+   "Tolvit-Hathway"
+  ],
+  "text": "A corporation headquartered on Vardar Prime, home of its CEO and Councillor Eskander Hurte. A mutinous force attacked Vardar Prime, and its subsidiary Toll Partner Holdings bought what was left of House Grace.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Toll Partner Holdings",
+  "slug": "toll-partner-holdings",
+  "kind": "group",
+  "aliases": [
+   "Toll Partner Holdings"
+  ],
+  "text": "A minor subsidiary of Tolvit-Hathway directed to buy out what remained of House Grace after its liquidation, possibly at Councillor Hurte's wish.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "House Grace",
+  "slug": "house-grace",
+  "kind": "group",
+  "aliases": [
+   "House Grace"
+  ],
+  "text": "A corporation that sent three fleets into the forbidden Death Arc. They returned infected with the Plague. Its head Cadmeyer Grace was executed for treason and the corporation was liquidated, the remains going to Toll Partner Holdings.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Selmer & Frin",
+  "slug": "selmer-frin",
+  "kind": "group",
+  "aliases": [
+   "Selmer & Frin"
+  ],
+  "text": "A nomad company that tried to run the Death Arc blockade near the Burges asteroid field. Orcs destroyed its fleet and the company was dissolved.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Dionetik Corp.",
+  "slug": "dionetik-corp",
+  "kind": "group",
+  "aliases": [
+   "Dionetik"
+  ],
+  "text": "An arms maker best known for the Dionetik blades used by Enforcers.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Zaturnis Industries",
+  "slug": "zaturnis-industries",
+  "kind": "group",
+  "aliases": [
+   "Zaturnis Industries",
+   "Zaturnis"
+  ],
+  "text": "An engine maker. Its Seebeck-style VC-60 drive core lifts the Lancer battle tank, and the scaled-down VC-30 drives the Enforcer Jet Bike.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Mac Rees Mining",
+  "slug": "mac-rees-mining",
+  "kind": "group",
+  "aliases": [
+   "Mac Rees Mining",
+   "Mac Rees"
+  ],
+  "text": "A small Mi-Gan subsidiary that mines dust from the upper atmospheres of gas giants. Its pilots' asteroid-field skills led it to hire out the Striking Atuas Hornet squadron.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Singh Corporation",
+  "slug": "singh-corporation",
+  "kind": "group",
+  "aliases": [
+   "Singh Corporation"
+  ],
+  "text": "The corporation whose chemical tanker, the Manjula, carried its cargo across the GCPS.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "ADP Power",
+  "slug": "adp-power",
+  "kind": "group",
+  "aliases": [
+   "ADP Power",
+   "ADP"
+  ],
+  "text": "A power company on Terrus. It blamed its partner for sabotage of its hydro-electric plants, which a Veer-myn nest was secretly draining. It was ruined in the Terrus War.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Samarand Ventures",
+  "slug": "samarand-ventures",
+  "kind": "group",
+  "aliases": [
+   "Samarand Ventures",
+   "Samarand"
+  ],
+  "text": "ADP Power's partner on Terrus. It accused ADP of stealing supplies that Veer-myn Stalkers had taken, and was ruined in the Terrus War.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Stiegmeyer Group",
+  "slug": "stiegmeyer-group",
+  "kind": "group",
+  "aliases": [
+   "Stiegmeyer Group"
+  ],
+  "text": "One of the largest bounty hunting firms, best known for executing the Rogan Gang.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "PPI",
+  "slug": "ppi",
+  "kind": "group",
+  "aliases": [
+   "PPI",
+   "Progger, Pieters, and Indigo Company"
+  ],
+  "text": "The Progger, Pieters, and Indigo Company, a large bounty hunting firm with bases across the Third and Fourth Spheres.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "NaviCorp",
+  "slug": "navicorp",
+  "kind": "group",
+  "aliases": [
+   "NaviCorp"
+  ],
+  "text": "The company whose star maps define the edge of GCPS space. The outpost Midnight is currently the most distant one on them.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Corporation Syndicated News Network",
+  "slug": "corporation-syndicated-news-network",
+  "kind": "group",
+  "aliases": [
+   "Corporation Syndicated News Network",
+   "CorpsNet"
+  ],
+  "text": "CorpsNet, the always-on broadcast network of officially approved news and entertainment across the GCPS. Smaller local feeds also exist, and data-activists hijack bandwidth to tell their side.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)"
+  ]
+ },
+ {
+  "title": "Sportline 888",
+  "slug": "sportline-888",
+  "kind": "group",
+  "aliases": [
+   "Sportline 888"
+  ],
+  "text": "A news outlet that investigated corruption in DreadBall. It was owned by one of Jesus Ortiz's wives at the time.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "DreadBall Governing Body",
+  "slug": "digby",
+  "kind": "group",
+  "aliases": [
+   "DreadBall Governing Body",
+   "DGB",
+   "Digby"
+  ],
+  "text": "The DGB, nicknamed Digby, runs DreadBall and is headed by its inventor Jesus Ortiz. It spends heavily to keep the sport's clean image. It took the risky decision to let a Rebellion team play in official leagues.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Universe Wiki lore"
+  ]
+ },
+ {
+  "title": "Kalimarin Ancients",
+  "slug": "kalimarin-ancients",
+  "kind": "group",
+  "aliases": [
+   "Kalimarin Ancients"
+  ],
+  "text": "A DreadBall team whose fans chant a phrase that Argolian experts translate as a call for an Ancient God to destroy everyone. The team says it is just a friendly cheer.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Ada-Lorana GCPS Taskforce",
+  "slug": "ada-lorana-gcps-taskforce",
+  "kind": "group",
+  "aliases": [
+   "Ada-Lorana GCPS Taskforce"
+  ],
+  "text": "An Ada-Lorana group that quietly uses the access the race's fame gives it inside the GCPS.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)"
+  ]
+ },
+ {
+  "title": "Jupiter Technical University",
+  "slug": "jupiter-technical-university",
+  "kind": "group",
+  "aliases": [
+   "Jupiter Technical University"
+  ],
+  "text": "A university that almost gave Isla McKinley a scholarship, until an examiner failed her for correcting his questions.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)"
+  ]
+ },
+ {
+  "title": "Marine Corps",
+  "slug": "marine-corps",
+  "kind": "group",
+  "aliases": [
+   "Marine Corps",
+   "Marines"
+  ],
+  "text": "The largest corps of the corporate armies, below the Command. Marines are drawn from every sphere, and those from the hard outer worlds are the toughest. Corporations hire them in vast numbers.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Special Operations Corps",
+  "slug": "special-operations-corps",
+  "kind": "group",
+  "aliases": [
+   "Special Operations Corps"
+  ],
+  "text": "Smaller than the Marine Corps but just as dangerous. It includes the Rangers, soldiers with exceptional skill trained for specialised roles and given the best armour.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Rangers",
+  "slug": "rangers",
+  "kind": "group",
+  "aliases": [
+   "Rangers"
+  ],
+  "text": "Specialist soldiers of the Special Operations Corps, picked for exceptional skill and given expensive armour to protect the corporation's investment.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Support Corps",
+  "slug": "support-corps",
+  "kind": "group",
+  "aliases": [
+   "Support Corps"
+  ],
+  "text": "The corps for massed armour and orbital war. It usually lends part of its strength to the infantry corps and commits in full only when a whole planet must be taken.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Ichiban Troopers",
+  "slug": "ichiban-troopers",
+  "kind": "group",
+  "aliases": [
+   "Ichiban Troopers",
+   "Ichiban Trooper"
+  ],
+  "text": "The human super-soldiers of Project Ichiban, made with nanites. They first fought at Sushima Night, boarding black hulks. Too few could be made, and many were turned into killers by gas at Tranquillity. The Enforcers grew out of them.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Enforcer Pathfinders",
+  "slug": "enforcer-pathfinders",
+  "kind": "group",
+  "aliases": [
+   "Pathfinders"
+  ],
+  "text": "Enforcer scouts who sit outside the normal strike force structure. They act alone as eyes and ears, confirm threats that call for a Containment Protocol, and serve as snipers, saboteurs and spotters, in stripped-down armour.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Enforcer Peacekeepers",
+  "slug": "enforcer-peacekeepers",
+  "kind": "group",
+  "aliases": [
+   "Peacekeepers"
+  ],
+  "text": "Enforcers in the Peacekeeper armoured battle suit, the ultimate deterrent, used only by Enforcers who have proved themselves many times. The Orion Guard sometimes sends whole strike forces of them into battle.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Enforcer Defenders",
+  "slug": "enforcer-defenders",
+  "kind": "group",
+  "aliases": [
+   "Defenders"
+  ],
+  "text": "A recent addition to the strike force. Defenders with assault shields and shotguns excel at ship boarding and at holding choke points in city fighting against the Plague and Veer-myn.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Forward Observer Corps",
+  "slug": "forward-observer-corps",
+  "kind": "group",
+  "aliases": [
+   "Forward Observers",
+   "Forward Observer"
+  ],
+  "text": "Enforcers who work alone inside strike forces and report not to the Force Commander but to Enforcer High Command and the Council of Seven.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Perseus Battalions",
+  "slug": "perseus-battalions",
+  "kind": "group",
+  "aliases": [
+   "Perseus Battalions",
+   "Perseus North",
+   "Perseus South"
+  ],
+  "text": "The oldest Enforcer force. It covers the whole Perseus Arm inside GCPS space, so large it is split into Perseus North and Perseus South. The Perseus South 10th stormed Spire 60.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Orion Guard",
+  "slug": "orion-guard",
+  "kind": "group",
+  "aliases": [
+   "Orion Guard",
+   "Orion Spur Battalion"
+  ],
+  "text": "The Orion Spur Battalion, one of the smallest but home to the most crack troops. It guards the Council of Seven and Corporation Central.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Cygnus Battalion",
+  "slug": "cygnus-battalion",
+  "kind": "group",
+  "aliases": [
+   "Cygnus Battalion"
+  ],
+  "text": "A small but fierce Enforcer battalion that patrols the space between the Orion Spur and the galactic edge.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Sagittarius Second",
+  "slug": "sagittarius-second",
+  "kind": "group",
+  "aliases": [
+   "Sagittarius Second",
+   "Second Sagittarius Battalion"
+  ],
+  "text": "The Enforcer battalion facing the galactic core and the Forge Father Star Realm. It replaced the first Sagittarius Battalion, which was lost, and wears heavier armour. General Mannerheim commanded it before High Command.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Carina-Sagittarius Battalion",
+  "slug": "carina-sagittarius-battalion",
+  "kind": "group",
+  "aliases": [
+   "Carina-Sagittarius"
+  ],
+  "text": "The Enforcer battalion along the long, thin Carina-Sagittarius streamer of stars. It has developed combat theory for every kind of ship-to-ship boarding action.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Scutum Battalion",
+  "slug": "scutum-battalion",
+  "kind": "group",
+  "aliases": [
+   "Scutum Battalion"
+  ],
+  "text": "The Enforcer battalion along the border with the Asterian Empire and the Death Arc. It is almost always in action and always needs recruits.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Scutum-Centaurus Battalion",
+  "slug": "scutum-centaurus-battalion",
+  "kind": "group",
+  "aliases": [
+   "Scutum-Centaurus",
+   "Scutum Centaurus"
+  ],
+  "text": "The Enforcer battalion of the outermost and most thinly settled arm of the galaxy.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "The Long Patrol",
+  "slug": "the-long-patrol",
+  "kind": "group",
+  "aliases": [
+   "Long Patrol"
+  ],
+  "text": "The Enforcer strike force guarding the human worlds next to the Death Arc, a wall of firepower set up after first contact with the Asterians. The returning House Grace fleets attacked it in 891 AE.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Black Company",
+  "slug": "black-company",
+  "kind": "group",
+  "aliases": [
+   "Black Company"
+  ],
+  "text": "The elite Enforcer strike force led by Captain Tlaa that hunts Marauder warbands. After the Mandrake Rebellion no Marauder band may grow too big for one strike force to destroy, and the Black Company is that force.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Striking Atuas",
+  "slug": "striking-atuas",
+  "kind": "group",
+  "aliases": [
+   "Striking Atuas",
+   "Atuas"
+  ],
+  "text": "Mac Rees Mining's Hornet squadron, hired out for air support and combat drops. It is led by Flight Lieutenant Manu Tuuta.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Tesseract",
+  "slug": "tesseract",
+  "kind": "group",
+  "aliases": [
+   "Tesseract",
+   "Halls of the Tesseract"
+  ],
+  "text": "The ruling body of Asteria. Its members' minds are fully and permanently transmitted into a shared space between the many Halls of the Tesseract. It led Asteria after the Scourge and guides Asterians through its Counsels.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Counsels",
+  "slug": "counsels",
+  "kind": "group",
+  "aliases": [],
+  "text": "Asterian diplomats who pass on the judgments of the Tesseract. Three neuter-male Counsels met the Council of Seven at first contact.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Asterian High Command",
+  "slug": "asterian-high-command",
+  "kind": "group",
+  "aliases": [
+   "Asterian High Command"
+  ],
+  "text": "The body linking the Clades and the Tesseract. It has ordered most Clades to take on Watchers.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Cypher Clades",
+  "slug": "cypher-clades",
+  "kind": "group",
+  "aliases": [
+   "Cypher Clades",
+   "Clades"
+  ],
+  "text": "The warrior-monk orders of Asteria, almost all true-males, who pilot Cyphers. Clades include the Golden Rose, the Five Daggers, the Wailing Song and Three Rivers Bend.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Clade of the Golden Rose",
+  "slug": "clade-of-the-golden-rose",
+  "kind": "group",
+  "aliases": [
+   "Golden Rose"
+  ],
+  "text": "A Clade that watches the Silent Lands. As the Plague spreads, its leaders, such as Tui Hu Shu'u'ulak, believe it is time to leave and push the Empire's borders out to hunt its enemies.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Five Daggers Clade",
+  "slug": "five-daggers-clade",
+  "kind": "group",
+  "aliases": [
+   "Five Daggers"
+  ],
+  "text": "A Clade whose senior Overseers believe the current strategy is not enough to restore balance.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Wailing Song Clade",
+  "slug": "wailing-song-clade",
+  "kind": "group",
+  "aliases": [
+   "Wailing Song"
+  ],
+  "text": "A Clade fighting campaigns against Forge Father clans.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Three Rivers Bend Clade",
+  "slug": "three-rivers-bend-clade",
+  "kind": "group",
+  "aliases": [
+   "Three Rivers Bend"
+  ],
+  "text": "A Clade fighting campaigns against Forge Father clans.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Sho'senn",
+  "slug": "sho-senn",
+  "kind": "group",
+  "aliases": [
+   "Sho'senn"
+  ],
+  "text": "The professional soldiers of Asteria. They pilot the simpler Enigmas and Marionettes, a more removed experience than that of Cypher pilots.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Shuuri",
+  "slug": "shuuri",
+  "kind": "group",
+  "aliases": [
+   "Shuuri"
+  ],
+  "text": "Asterians who survive the harsh training and mental conditioning of the Clades and are raised to pilot Cyphers.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Overseers",
+  "slug": "overseers",
+  "kind": "group",
+  "aliases": [],
+  "text": "Ranking Clade officers chosen by lot on the eve of battle to fight in their own flesh. The experience improves them and the Cyphers under them in later battles.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Watchers",
+  "slug": "watchers",
+  "kind": "group",
+  "aliases": [
+   "Shuutavar"
+  ],
+  "text": "Asterians who watch an Overseer or Prime in battle and judge whether he followed his Clade's traditions and kept unity and balance.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Kalyshi",
+  "slug": "kalyshi",
+  "kind": "group",
+  "aliases": [
+   "Kalyshi"
+  ],
+  "text": "The tu'var ho'kalysh, Asterians who reject much machine aid and march to war painted and tattooed with powered ancestral weapons. They dance the Yahkan before battle. The Tesseract says their inclusion is essential to unity, and some clans have tried to join the GCPS.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Dervish priests",
+  "slug": "dervish-priests",
+  "kind": "group",
+  "aliases": [
+   "dervish priests"
+  ],
+  "text": "Asterian priests who teach that death is the final fate of the universe and lead others in that belief.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Magmakkr clan",
+  "slug": "magmakkr-clan",
+  "kind": "group",
+  "aliases": [
+   "Magmakkrs"
+  ],
+  "text": "One of the most powerful Forge Father clans, with many huge families. It fought humanity in the border wars and feuds with the Brotherhood of Frost. Lord Akfrit Magmakkr leads it.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Krestursson clan",
+  "slug": "krestursson-clan",
+  "kind": "group",
+  "aliases": [
+   "Kresturssons"
+  ],
+  "text": "Once a powerful Forge Father clan. Lord Stik Krestursson argued against using the Forge Stars and led the Peace of Stjarnseer.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Strikkhamr clan",
+  "slug": "strikkhamr-clan",
+  "kind": "group",
+  "aliases": [
+   "Strikkhamrs"
+  ],
+  "text": "The Forge Father clan whose Ward ship found human settlers on Spitzenner, starting the border wars. Lord Steen Strikkhamr pushed to use the Forge Stars as weapons.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Harkkolmen clan",
+  "slug": "harkkolmen-clan",
+  "kind": "group",
+  "aliases": [
+   "Harkkolmen"
+  ],
+  "text": "A Forge Father clan that builds and sells suits of armour to the Enforcer Corps. It fought humanity in the border wars.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Brotherhood of Frost",
+  "slug": "brotherhood-of-frost",
+  "kind": "group",
+  "aliases": [
+   "Brotherhood of Frost"
+  ],
+  "text": "A nomadic Forge Father clan of three families, the Hrufssons, Frosturs and Ogruts, led by young Lord Neels Hrufsson. It feuds with the Magmakkrs and wants homeworlds for all three families.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Bitasverd clan",
+  "slug": "bitasverd-clan",
+  "kind": "group",
+  "aliases": [
+   "Bitasverd"
+  ],
+  "text": "A Forge Father clan whose Ward ship and Brokkrs were mining Lagann when a corporation arrived with rights to it. The clan was beaten and left.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Brokkrs",
+  "slug": "brokkrs",
+  "kind": "group",
+  "aliases": [
+   "Brokkrs",
+   "Brokkr",
+   "Brokkvalheim"
+  ],
+  "text": "Officially the lowest caste of Forge Fathers, miners and scrappers. In truth they are what is left of Clan Brokkvalheim, which left the Star Realm for the freer GCPS. They ride Valkyr warbikes.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Steel Warriors",
+  "slug": "steel-warriors",
+  "kind": "group",
+  "aliases": [
+   "Steel Warriors",
+   "Steel Warrior"
+  ],
+  "text": "The platoons most adult male Forge Fathers serve in, armed with Hailstorm rifles or Dragon's Breath flamers. They are the core of a Forge Father army.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Forge Guard",
+  "slug": "forge-guard",
+  "kind": "group",
+  "aliases": [
+   "Forge Guard"
+  ],
+  "text": "The most loyal and deadly Dwarfs of a clan, ready to fight anywhere at any time.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Huscarls",
+  "slug": "huscarls",
+  "kind": "group",
+  "aliases": [
+   "Huscarls",
+   "Huscarl"
+  ],
+  "text": "A Forge Lord's most trusted warriors and advisers, often heads of families. The oldest may be given Iron Ancestor armour.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Hammerfists",
+  "slug": "hammerfists",
+  "kind": "group",
+  "aliases": [
+   "Hammerfists",
+   "Hammerfist"
+  ],
+  "text": "Forge Fathers in Hammerfist armour who drop on enemies from orbit in sub-orbital assaults.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Forge Lords",
+  "slug": "forge-lords",
+  "kind": "group",
+  "aliases": [
+   "Forge Lords",
+   "Forge Lord"
+  ],
+  "text": "The lords of the Forge Father clans, who command great firepower and Ward ships. Their disputes go to a Kret, and they agreed borders and buffer zones with the Council.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Kret",
+  "slug": "kret",
+  "kind": "group",
+  "aliases": [
+   "Kret",
+   "Hearth-Gathering"
+  ],
+  "text": "A Hearth-Gathering of Forge Fathers called to settle a dispute. It can take a long time, but all sides usually accept its ruling.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Red Hand",
+  "slug": "red-hand",
+  "kind": "group",
+  "aliases": [
+   "Red Hand"
+  ],
+  "text": "The Marauder mercenaries of Chief Mahúar, who were on TCx87653c with 20,000 Orc Commandos when the Mandrake Rebellion began.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Cygni Crew",
+  "slug": "cygni-crew",
+  "kind": "group",
+  "aliases": [
+   "Cygni Crew"
+  ],
+  "text": "A Marauder mercenary company led by Captain Orokk.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Three Fingered Thrau",
+  "slug": "three-fingered-thrau",
+  "kind": "group",
+  "aliases": [
+   "Three Fingered Thrau"
+  ],
+  "text": "A Marauder gang that has built its own army, able to beat small planetary defence forces.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Red Maws",
+  "slug": "red-maws",
+  "kind": "group",
+  "aliases": [
+   "Red Maws"
+  ],
+  "text": "A Marauder gang that has built its own army, able to beat small planetary defence forces.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Will Kill for Credits",
+  "slug": "will-kill-for-credits",
+  "kind": "group",
+  "aliases": [
+   "Will Kill for Credits"
+  ],
+  "text": "A Marauder gang that has built its own army, able to beat small planetary defence forces.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Orc Commandos",
+  "slug": "orc-commandos",
+  "kind": "group",
+  "aliases": [
+   "Orc Commandos",
+   "Orc Commando"
+  ],
+  "text": "Elite Orc troops. 20,000 were on TCx87653c when the Mandrake Rebellion began, and Captain Apaugh's Commandos killed over four thousand Forge Fathers for Mars Corp.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Brood Mothers",
+  "slug": "brood-mothers",
+  "kind": "group",
+  "aliases": [
+   "Brood Mothers",
+   "Brood Mother"
+  ],
+  "text": "The heart of a Veer-myn nest, mothers who raise their young wherever there is food and shelter and defend the nest when they must. Every Veer-myn will die for one.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Maligni",
+  "slug": "maligni",
+  "kind": "group",
+  "aliases": [
+   "Maligni",
+   "Malignus"
+  ],
+  "text": "The rare Veer-myn born to be the nest's brains. They live in deep workshops, rebuild stolen parts into weapons and machines, run spy networks and breed Nightmares.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Progenitors",
+  "slug": "progenitors",
+  "kind": "group",
+  "aliases": [
+   "Progenitors",
+   "Progenitor"
+  ],
+  "text": "The fathers of a Veer-myn nest, chosen from the technicians and armourers. Few Veer-myn will risk themselves for one. The leading Progenitor designs the nest's chemical weapons.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Nightcrawlers",
+  "slug": "nightcrawlers",
+  "kind": "group",
+  "aliases": [
+   "Nightcrawlers",
+   "Nightcrawler"
+  ],
+  "text": "The Veer-myn foot soldiers, about human-sized, who walk upright or run on all fours.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Stalkers",
+  "slug": "stalkers",
+  "kind": "group",
+  "aliases": [
+   "Stalkers"
+  ],
+  "text": "Veer-myn gangs that gather goods and steal supplies for the nest. On Terrus they took shipments for the Maligni.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Creepers",
+  "slug": "creepers",
+  "kind": "group",
+  "aliases": [
+   "Creepers"
+  ],
+  "text": "Veer-myn gangs that gather supplies and act as spies and saboteurs, such as cutting Hornet control wires before the Battle of Spree's Bounty.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Plague Lords",
+  "slug": "plague-lords",
+  "kind": "species",
+  "aliases": [
+   "Plague Lords",
+   "Plague Lord",
+   "Stage 1"
+  ],
+  "text": "Stage 1 infected, the first generation of the Plague. They tower up to four metres tall and their brains are unlike their original race's.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Leapers",
+  "slug": "leapers",
+  "kind": "species",
+  "aliases": [
+   "Leapers",
+   "Leaper",
+   "Stage 2A"
+  ],
+  "text": "The standard Stage 2 infected human, a fast, armoured second-generation Plague form.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Stage 2B",
+  "slug": "stage-2b",
+  "kind": "species",
+  "aliases": [
+   "Stage 2B"
+  ],
+  "text": "The second high-threat Stage 2 human form, about the size of a Leaper but less armoured and slower.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Bursters",
+  "slug": "bursters",
+  "kind": "species",
+  "aliases": [
+   "Bursters",
+   "Burster"
+  ],
+  "text": "A Plague form shown among the stages of the Plague in ETCU files.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Stage 3 Ghouls",
+  "slug": "stage-3-ghouls",
+  "kind": "species",
+  "aliases": [
+   "Ghouls",
+   "Uglies",
+   "Stage 3"
+  ],
+  "text": "Stage 3 Plague mutants, called Uglies or Ghouls by GCPS troops. They gain muscle, tougher bones and small spikes, and can still use weapons.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Plague Zombies",
+  "slug": "plague-zombies",
+  "kind": "species",
+  "aliases": [
+   "Zombies"
+  ],
+  "text": "The mindless, brain-dead infected that mark Plague outbreaks.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Plague Hounds",
+  "slug": "plague-hounds",
+  "kind": "species",
+  "aliases": [
+   "Plague Hounds"
+  ],
+  "text": "Packs of mutated dogs that harass and confuse an enemy.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Murderbirds",
+  "slug": "murderbirds",
+  "kind": "species",
+  "aliases": [
+   "Murderbirds"
+  ],
+  "text": "Plague-mutated flying creatures, from insect swarms to large birds.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Nightmares",
+  "slug": "nightmares",
+  "kind": "species",
+  "aliases": [
+   "Nightmares"
+  ],
+  "text": "Veer-myn runts mutated by a Malignus in vat-farms and tissue synthesisers into ferocious monsters.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Cyphers",
+  "slug": "cyphers",
+  "kind": "vehicle",
+  "aliases": [
+   "Cyphers",
+   "Cypher"
+  ],
+  "text": "Asterian battle constructs, biologically linked to their Shuuri pilots of the Clades.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Marionettes",
+  "slug": "marionettes",
+  "kind": "vehicle",
+  "aliases": [
+   "Marionettes",
+   "Marionette"
+  ],
+  "text": "Mass-produced Asterian constructs without the refinements of a Cypher.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Enigmas",
+  "slug": "enigmas",
+  "kind": "vehicle",
+  "aliases": [
+   "Enigmas"
+  ],
+  "text": "Simpler Asterian constructs piloted remotely by the Sho'senn.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Forge Star",
+  "slug": "forge-star",
+  "kind": "item",
+  "aliases": [
+   "Forge Star",
+   "Forge Stars"
+  ],
+  "text": "A star a Forge Lord harnesses to power industry when claiming a system. During the War of the Short Front Terq ul-Ihaq proposed turning them on humanity as weapons.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Force Dome",
+  "slug": "force-dome",
+  "kind": "item",
+  "aliases": [
+   "Force Dome"
+  ],
+  "text": "A strong energy shield that protects a Forge Lord's most valuable battlefield assets.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Primordial Metal",
+  "slug": "primordial-metal",
+  "kind": "item",
+  "aliases": [
+   "Primordial Metal"
+  ],
+  "text": "In Forge Father legend, the ingot given to Farangir. Its destruction by dragon fire scattered the fragments that made everything in the universe.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Plague artefacts",
+  "slug": "plague-artefacts",
+  "kind": "item",
+  "aliases": [
+   "Plague artefacts"
+  ],
+  "text": "Alien relics found on old worlds that release the Plague when disturbed, as on Adriana.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Armourweave",
+  "slug": "armourweave",
+  "kind": "item",
+  "aliases": [
+   "armourweave"
+  ],
+  "text": "The overlapping silicon carbide lattice worn as body armour by most GCPS troops.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)",
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Nanites",
+  "slug": "nanites",
+  "kind": "item",
+  "aliases": [
+   "nanites"
+  ],
+  "text": "Microscopic machines that rewrite genes in the body. Made for Project Ichiban, they keep Enforcers alive, and no Enforcer has yet died of old age.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Regenics",
+  "slug": "regenics",
+  "kind": "item",
+  "aliases": [
+   "regenics"
+  ],
+  "text": "Cosmetic, synthetic and genetic treatments that keep the rich looking young and extend their lives.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Quantum tunnels",
+  "slug": "quantum-tunnels",
+  "kind": "item",
+  "aliases": [
+   "quantum tunnels"
+  ],
+  "text": "Asterian devices linking their worlds so matter, and sometimes Asterians, can cross the Empire instantly. Many were destroyed to stop the Scourge.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
+  ]
+ },
+ {
+  "title": "Galactic Web",
+  "slug": "galactic-web",
+  "kind": "item",
+  "aliases": [
+   "Galactic Web"
+  ],
+  "text": "The network of well-used McKinley travel routes and waypoints across the GCPS, such as Priory Station at Exham IV.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)"
+  ]
+ },
+ {
+  "title": "NavComp",
+  "slug": "navcomp",
+  "kind": "item",
+  "aliases": [
+   "NavComp",
+   "navcomputers"
+  ],
+  "text": "Ship navigation computers and databanks. McKinley routes were erased from them at Nihil Rex, and Adriana was wiped from them.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "G-Net",
+  "slug": "g-net",
+  "kind": "item",
+  "aliases": [
+   "G-Net",
+   "G-net"
+  ],
+  "text": "The GCPS data network, home to public records and to the tech savants the Agency wires into it.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)"
+  ]
+ },
+ {
+  "title": "Heartstones",
+  "slug": "heartstones",
+  "kind": "item",
+  "aliases": [
+   "heartstones"
+  ],
+  "text": "Psycho-reactive stones used in four-dimensional art that sing songs only each viewer can hear.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)"
+  ]
+ },
+ {
+  "title": "Chovar mind-nets",
+  "slug": "chovar-mind-nets",
+  "kind": "item",
+  "aliases": [
+   "mind-nets"
+  ],
+  "text": "Psychic networks of Chovar used in frontier research posts, whose ethics are questioned.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)"
+  ]
+ },
+ {
+  "title": "Sky Scraper jump pack",
+  "slug": "sky-scraper-jump-pack",
+  "kind": "item",
+  "aliases": [
+   "Sky Scraper"
+  ],
+  "text": "The typical Orc jump pack, crude and powerful.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Anti-grav engines",
+  "slug": "anti-grav-engines",
+  "kind": "item",
+  "aliases": [
+   "anti-grav"
+  ],
+  "text": "Technology from the early expansion that lifts Lancer battle tanks and many other GCPS vehicles.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)",
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Shensig tile",
+  "slug": "shensig-tile",
+  "kind": "item",
+  "aliases": [
+   "Shensig tile"
+  ],
+  "text": "A tough armour or building tile that the giant Plague quadrupeds tore like paper.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Accutek Backworlder rifle",
+  "slug": "accutek-backworlder-rifle",
+  "kind": "weapon",
+  "aliases": [
+   "Backworlder"
+  ],
+  "text": "Accutek's mass-produced rifle, carried by Marines and fringe-world security across the galaxy.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Spreadcannon",
+  "slug": "spreadcannon",
+  "kind": "weapon",
+  "aliases": [
+   "spreadcannons",
+   "spreadcannon"
+  ],
+  "text": "An Accutek heavy weapon common to Marines and security forces.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Gersher mortar",
+  "slug": "gersher-mortar",
+  "kind": "weapon",
+  "aliases": [
+   "Gersher mortar"
+  ],
+  "text": "Mortar units made by Gersher Peace Inc.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Hrunka blade",
+  "slug": "hrunka-blade",
+  "kind": "weapon",
+  "aliases": [
+   "Hrunka blade"
+  ],
+  "text": "A heavy Orc close combat blade.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Beastmaster rifle",
+  "slug": "beastmaster-rifle",
+  "kind": "weapon",
+  "aliases": [
+   "Beastmaster rifle"
+  ],
+  "text": "A rifle that even Stage 3 Plague mutants can still use.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Ancestor Forge Hammer",
+  "slug": "ancestor-forge-hammer",
+  "kind": "weapon",
+  "aliases": [
+   "Forge Hammer"
+  ],
+  "text": "The close combat weapon of the Thor pattern Iron Ancestor, which carries two.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS Today chapter (pp. 4–17)",
+   "Warpath Sourcebook, Forge Fathers chapter (pp. 100–117)"
+  ]
+ },
+ {
+  "title": "Perseus Arm",
+  "slug": "perseus-arm",
+  "kind": "place",
+  "aliases": [
+   "Perseus Arm"
+  ],
+  "text": "A galactic arm mostly inside GCPS space, guarded by the Perseus Battalions.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Norma Arm",
+  "slug": "norma-arm",
+  "kind": "place",
+  "aliases": [
+   "Norma Arm"
+  ],
+  "text": "A galactic arm where most new GCPS expansion now happens.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Sagittarius Arm",
+  "slug": "sagittarius-arm",
+  "kind": "place",
+  "aliases": [
+   "Sagittarius Arm"
+  ],
+  "text": "A galactic arm in GCPS space. Turnward of where it meets the Orion Spur lies the Forge Father Star Realm.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The GCPS chapter (pp. 118–139)"
+  ]
+ },
+ {
+  "title": "Kuiper Belt",
+  "slug": "kuiper-belt",
+  "kind": "place",
+  "aliases": [
+   "Kuiper Belt"
+  ],
+  "text": "The icy belt at the edge of Sol's system. The Giant made the first McKinley jump from Io to its inner edge.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)"
+  ]
+ },
+ {
+  "title": "Io",
+  "slug": "io",
+  "kind": "place",
+  "aliases": [],
+  "text": "A moon of Jupiter in Sol's system, starting point of the first McKinley jump.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The McKinley Drive chapter (pp. 46–53)"
+  ]
+ },
+ {
+  "title": "Stratford Sector",
+  "slug": "stratford-sector",
+  "kind": "place",
+  "aliases": [
+   "Stratford Sector"
+  ],
+  "text": "Home of The Rock, an ETCU black site studying the Plague.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "New Lagos",
+  "slug": "new-lagos",
+  "kind": "place",
+  "aliases": [
+   "New Lagos"
+  ],
+  "text": "A world where Klandax's first Marauder regiments put down a rebellion with a massacre that could not be kept secret.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Marauders chapter (pp. 140–153)"
+  ]
+ },
+ {
+  "title": "Rieker City",
+  "slug": "rieker-city",
+  "kind": "place",
+  "aliases": [
+   "Rieker City"
+  ],
+  "text": "A city where an infected scientist had Stage 3 mutants build her a private fief with workshops and laboratories.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Plague chapter (pp. 154–173)"
+  ]
+ },
+ {
+  "title": "Albanus",
+  "slug": "albanus",
+  "kind": "place",
+  "aliases": [
+   "Albanus"
+  ],
+  "text": "A coast on Harmony IV where Holt Starmaker's parents died, supposedly to Zeppelin sharks.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Psalmus",
+  "slug": "psalmus",
+  "kind": "place",
+  "aliases": [
+   "Psalmus"
+  ],
+  "text": "A star system close to Oberine.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Oberine",
+  "slug": "oberine",
+  "kind": "place",
+  "aliases": [
+   "Oberine"
+  ],
+  "text": "A star system close to Psalmus. Before McKinley, travel even between these neighbours was only for the very rich or very poor.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Draconis Major",
+  "slug": "draconis-major",
+  "kind": "place",
+  "aliases": [
+   "Draconis Major"
+  ],
+  "text": "The destination of the first Ichiban Troopers before they met a black hulk at Sushima Point.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)"
+  ]
+ },
+ {
+  "title": "Torstar IV",
+  "slug": "torstar-iv",
+  "kind": "place",
+  "aliases": [
+   "Torstar IV"
+  ],
+  "text": "Home of an ETCU institute.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Veer-myn chapter (pp. 174–193)"
+  ]
+ },
+ {
+  "title": "Vardar Prime",
+  "slug": "vardar-prime",
+  "kind": "place",
+  "aliases": [
+   "Vardar Prime"
+  ],
+  "text": "Headquarters of Tolvit-Hathway and home of Councillor Eskander Hurte, attacked by a mutinous force.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Enforcers chapter (pp. 72–99)"
+  ]
+ },
+ {
+  "title": "Midnight",
+  "slug": "midnight",
+  "kind": "place",
+  "aliases": [],
+  "text": "The most distant GCPS outpost on NaviCorp maps.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Solo",
+  "slug": "solo",
+  "kind": "person",
+  "aliases": [],
+  "text": "A data-activist who hijacks bandwidth to tell the truth about the GCPS, like Karma and Ghost.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Ghost",
+  "slug": "ghost",
+  "kind": "person",
+  "aliases": [],
+  "text": "A data-activist who hijacks bandwidth to tell the truth about the GCPS, like Karma and Solo.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Vet-Reset scheme",
+  "slug": "vet-reset-scheme",
+  "kind": "item",
+  "aliases": [
+   "Vet-Reset"
+  ],
+  "text": "A Council scheme that gave veterans of the Forge Father and other alien wars new lives as colonists.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, A History of the GCPS chapter (pp. 18–31)"
+  ]
+ },
+ {
+  "title": "Tender Wars",
+  "slug": "tender-wars",
+  "kind": "event",
+  "aliases": [
+   "Tender Wars"
+  ],
+  "text": "The conflict at the end of the Third Sphere expansion from which Romasko and other young corporations were born.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, The Mandrake Rebellion chapter (pp. 32–45)"
+  ]
+ },
+ {
+  "title": "Yahkan",
+  "slug": "yahkan",
+  "kind": "event",
+  "aliases": [
+   "Yahkan"
+  ],
+  "text": "The Kalyshi ritual dance and songs to death performed on the eve of battle.",
+  "ew": null,
+  "dz": null,
+  "src": [
+   "Warpath Sourcebook, Asterians chapter (pp. 54–71)"
   ]
  }
 ]
