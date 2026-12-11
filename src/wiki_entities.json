@@ -2143,8 +2143,9 @@
   "slug": "first-contact-with-the-forge-fathers",
   "kind": "event",
   "aliases": [
+   "348 AE",
    "353AE",
-   "348 AE"
+   "Spitzenner"
   ],
   "text": "Spitzenner, in 353 AE, was the first recorded contact between humans and Forge Fathers, during the GCPS's Third Sphere expansion. Corporate settlers had moved onto what looked like an empty world, not knowing that the Strikkhamr clan already claimed it. (The GCPS timeline gives the date of first contact as 348 AE.) The killing of those settlers began the War of the Short Front.",
   "ew": null,
@@ -2273,6 +2274,684 @@
    "Sphere licensing"
   ],
   "text": "The GCPS grew in licensed waves called Spheres. Corporation Central was founded in 0 AE, the start of the GCPS. Second Sphere licensing began in 133 AE and Third Sphere licensing in 340 AE, which led to first contact with the Forge Fathers. The Fourth Sphere began in 635 AE and brought in the Teratons and the Chovar, and the Fifth Sphere took humanity on towards the Death Arc.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pluton III",
+  "slug": "pluton-iii",
+  "kind": "place",
+  "aliases": [
+   "Pluton III",
+   "Pluton City"
+  ],
+  "text": "Pluton III is the planet where Mazon Propulsion Systems built its new facility for testing the Voltex Generator. Test 47a there opened a wormhole that let the first Nightstalkers through. Smaller breakouts followed, and MPS kept quiet about them, until the Pluton Disaster flooded the city with creatures. The Council then had the Enforcer ship in orbit destroy the planet below.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pluton II",
+  "slug": "pluton-ii",
+  "kind": "place",
+  "aliases": [
+   "Pluton II"
+  ],
+  "text": "Pluton II held the sister laboratory that the Voltex Generator wormhole from Pluton III was meant to reach. During test 47a it reported no connection, because the rift had opened somewhere else entirely. A third lab sat on Pluton I.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Neo Matsudo",
+  "slug": "neo-matsudo",
+  "kind": "place",
+  "aliases": [
+   "Neo Matsudo"
+  ],
+  "text": "Neo Matsudo is the home of the Matsudan Houses since the destruction of Matsudo. The Houses of Neo Matsudo arm Matsudan warriors with cutting-edge weapons.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dojomina",
+  "slug": "dojomina",
+  "kind": "place",
+  "aliases": [
+   "Dojomina"
+  ],
+  "text": "Dojomina was the capital city of Matsudo. To show off their advances, the Houses built ever taller skyscrapers there instead of living in small settlements, until the city became a glittering mass of towers breaking through the clouds, each holding a house and its followers.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Kajima Belt",
+  "slug": "kajima-belt",
+  "kind": "place",
+  "aliases": [
+   "Kajima Belt"
+  ],
+  "text": "The Kajima Belt is an entire system of planets that House Kajima brought into its corporation after working with the Matsudan made its share price soar.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Asteria",
+  "slug": "asteria",
+  "kind": "place",
+  "aliases": [
+   "Asteria",
+   "Asteria Prime"
+  ],
+  "text": "Asteria is the heart of the Asterian Empire, which may be the largest territory in the galaxy. It is the opposite of the blunt force of the Forge Fathers' Star Realm: patient, accepting and harmonious. Asteria Prime has guarded its secrets for a very long time, watching the younger races take their first steps.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Star Realm",
+  "slug": "star-realm",
+  "kind": "place",
+  "aliases": [
+   "Star Realm"
+  ],
+  "text": "The Star Realm is the territory of the Forge Fathers, a group of systems coreward of the GCPS, split between many clans.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Death Arc",
+  "slug": "death-arc",
+  "kind": "place",
+  "aliases": [
+   "Death Arc",
+   "Silent Lands",
+   "So-var uk-ulash"
+  ],
+  "text": "The Death Arc is a region in the Fifth Sphere where the Plague was first encountered. The Asterians call it the Silent Lands, or So-var uk-ulash. It was once densely settled by Asterians and full of learning and art, until the Scourge tore through them and the Empire had to lay waste to its own infected worlds. The Asterians warned humanity not to disturb what lay there, and were ignored. The Tesseract now aims to drive humans out of the region and seal it off entirely.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Old Earth",
+  "slug": "old-earth",
+  "kind": "place",
+  "aliases": [
+   "Old Earth"
+  ],
+  "text": "Old Earth is the birthplace of humanity, in the Orion Arm. The Council of Seven was once known as the Council of Old Earth, and the war with the Mojat began as humanity left it in 73 BE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "The Five Spheres",
+  "slug": "the-five-spheres",
+  "kind": "place",
+  "aliases": [
+   "Five Spheres",
+   "First Sphere",
+   "Second Sphere",
+   "Third Sphere",
+   "Fourth Sphere",
+   "Fifth Sphere"
+  ],
+  "text": "The Five Spheres are the zones of GCPS expansion, licensed one after another (see Sphere expansions). The Council sits in the First Sphere and governs the rest. The Fourth Sphere brought in the Teratons and Chovar, and the Fifth, licensed from 963 AE, contains the Death Arc.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Gora",
+  "slug": "gora",
+  "kind": "place",
+  "aliases": [
+   "Gora"
+  ],
+  "text": "Gora is the homeworld of the Gorans, the orcs who became the Marauders. When humans arrived in 644 AE the Gorans were at roughly the technology level of Old Earth's medieval period, yet they destroyed the first Klandax expedition and a 5,000-strong strike force. Chief Mahúar later united its quarrelling tribes.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Exham IV",
+  "slug": "exham-iv",
+  "kind": "place",
+  "aliases": [
+   "Exham IV",
+   "Exham"
+  ],
+  "text": "Exham IV saw a mass exodus of Veer-Myn and a major Forge Father campaign against them. When transmissions around the planet went silent, the final images from an Asterian Recon Unit were enough to stir the Asterians into action. Exham IV is also the name of a Deadzone expansion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "TCx87653c",
+  "slug": "tcx87653c",
+  "kind": "place",
+  "aliases": [
+   "TCx87653c"
+  ],
+  "text": "TCx87653c was an insignificant planet that had just been conquered when the coup behind the Mandrake Rebellion was set in motion. Twenty thousand Orc Commandos and Chief Mahúar were still there.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Mandrake Sector",
+  "slug": "mandrake-sector",
+  "kind": "place",
+  "aliases": [
+   "Mandrake Sector"
+  ],
+  "text": "The Mandrake Sector is where the Orcs rose up in 850 AE, starting the Mandrake Rebellion, which lasted until 855 AE.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Soto Sector",
+  "slug": "soto-sector",
+  "kind": "place",
+  "aliases": [
+   "Soto"
+  ],
+  "text": "The Soto sector was gripped by panic as world after world fell to the Plague after Parris. Half of all the Enforcers in the galaxy were sent there to stop it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Parris",
+  "slug": "parris",
+  "kind": "place",
+  "aliases": [
+   "Parris"
+  ],
+  "text": "Parris was one of the first worlds lost to the Plague, where the brain-dead zombies of later outbreaks were first seen. After Parris, the Plague spread across the Soto sector.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Adriana",
+  "slug": "adriana",
+  "kind": "place",
+  "aliases": [
+   "Adriana"
+  ],
+  "text": "Adriana was the first Plague outbreak linked to an alien artefact. The Containment Protocols were written in response to it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Research Station Gorgon",
+  "slug": "research-station-gorgon",
+  "kind": "place",
+  "aliases": [
+   "Research Station"
+  ],
+  "text": "Research Station Gorgon sat on a former logging planet and was run by Cerebral Logistics, a small rival to Mazon Propulsion Systems founded by former Mazon staff. A former colleague of Hiraku Kaneko brought his stolen wormhole designs there. Ka'la Lightstar's cyphers investigated its distress call and met the Nightstalkers.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Craxis III",
+  "slug": "craxis-iii",
+  "kind": "place",
+  "aliases": [
+   "Craxis III"
+  ],
+  "text": "Craxis III is a world where Ka'la Lightstar once fought a Craxis lurcher.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Cavlax III",
+  "slug": "cavlax-iii",
+  "kind": "place",
+  "aliases": [
+   "Cavlax III"
+  ],
+  "text": "Cavlax III is where, according to files leaked onto Reb-Net, Mazon Labs tested its Red Planet Flu vaccines on the native species. The inhabitants were all but wiped out while the researchers watched from orbit. Artemis Connor dismissed the claims.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Eiras",
+  "slug": "eiras",
+  "kind": "place",
+  "aliases": [
+   "Eiras"
+  ],
+  "text": "Eiras is home to a Mazon complex used to experiment with Vector-P, scene of a disaster beneath its surface. Commander Graves and Dr. Koyner came from its management. The Eiras Contract is also the name of a Star Saga expansion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Perestia",
+  "slug": "perestia",
+  "kind": "place",
+  "aliases": [
+   "Perestia"
+  ],
+  "text": "Perestia is a prison planet. Mazon Labs drafts many of its Plague Victim test subjects from places like it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Niobe Prime",
+  "slug": "niobe-prime",
+  "kind": "place",
+  "aliases": [
+   "Niobe Prime",
+   "Niobe"
+  ],
+  "text": "Niobe Prime, in the Third Sphere, holds the Niobe Prime Correctional Complex, where the ringleaders of riots were sent. Inside agents there and in Corporation Central helped the early Rebellion spread its message.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Triton",
+  "slug": "triton",
+  "kind": "place",
+  "aliases": [
+   "Triton"
+  ],
+  "text": "Triton is a world rich in primordial metal, where Ingulf Krestursson's Steel Warriors besieged the corporate forces and started Operation Heracles.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Kappa Nu",
+  "slug": "kappa-nu",
+  "kind": "place",
+  "aliases": [
+   "Kappa Nu"
+  ],
+  "text": "Kappa Nu was the scene of a conflict between the Asterians and the Halvorakken Forge Father clan.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Tersia Prime",
+  "slug": "tersia-prime",
+  "kind": "place",
+  "aliases": [
+   "Tersia Prime"
+  ],
+  "text": "Tersia Prime is the site of the Asterians' latest involvement in GCPS space.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Eagle Nebula",
+  "slug": "eagle-nebula",
+  "kind": "place",
+  "aliases": [
+   "Eagle Nebula"
+  ],
+  "text": "The Eagle Nebula is a crowded region of emission clouds. Asterian influence over trade concessions to the Forge Father House Varll averted a war there. Nearby is a blank area on human nav computers, hiding the densest cluster of Scourge artefacts outside the Death Arc.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Yukatrin Sector",
+  "slug": "yukatrin-sector",
+  "kind": "place",
+  "aliases": [
+   "Yukatrin"
+  ],
+  "text": "The Yukatrin sector contains the Ewan-Io waypoint, where an Asterian armada destroyed the McAlpine colonisation fleet.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Mariana Curtain",
+  "slug": "mariana-curtain",
+  "kind": "place",
+  "aliases": [
+   "Mariana Curtain"
+  ],
+  "text": "The Mariana Curtain is a nebula with baffling powers that separates the GCPS from the Nameless Federation. Ships can still cross it, and Nameless raids along the border have forced the Council to turn some worlds into Deadzones.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Midnight VII",
+  "slug": "midnight-vii",
+  "kind": "place",
+  "aliases": [
+   "Midnight VII"
+  ],
+  "text": "Midnight VII is the most core-distant GCPS outpost on NaviCorp maps, though it is only a matter of time before a newer one replaces it.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Acreon",
+  "slug": "acreon",
+  "kind": "place",
+  "aliases": [
+   "Acreon"
+  ],
+  "text": "On Acreon, the arrival of a new colony sparked a Veer-Myn uprising and a bitter war.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Argolis",
+  "slug": "argolis",
+  "kind": "place",
+  "aliases": [
+   "Argolis"
+  ],
+  "text": "Argolis is one of the GCPS systems attacked by the Nameless.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Fergal",
+  "slug": "fergal",
+  "kind": "place",
+  "aliases": [
+   "Fergal"
+  ],
+  "text": "Fergal is one of the GCPS systems attacked by the Nameless.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Colema",
+  "slug": "colema",
+  "kind": "place",
+  "aliases": [
+   "Colema"
+  ],
+  "text": "The Colema systems have been attacked by Nameless forces.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Barker's World",
+  "slug": "barkers-world",
+  "kind": "place",
+  "aliases": [
+   "Barker's World"
+  ],
+  "text": "Barker's World is the site of an unexplained incident, named alongside Pluton III as an example of the dangers lurking in the shadows of the GCPS.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Upphämer",
+  "slug": "upphamer",
+  "kind": "place",
+  "aliases": [
+   "Upphämer"
+  ],
+  "text": "Upphämer is a planet whose disputed exploitation rights were settled, at least for a while, by superior firepower. The GCPS lore gives it as a typical example of how such disputes end.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Orion Arm",
+  "slug": "orion-arm",
+  "kind": "place",
+  "aliases": [
+   "Orion Arm"
+  ],
+  "text": "The Orion Arm of the galaxy is where humanity and the GCPS began.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Blackstar Station",
+  "slug": "blackstar-station",
+  "kind": "place",
+  "aliases": [
+   "Blackstar Station"
+  ],
+  "text": "Blackstar Station is the setting of the Star Saga expansion Retake the Blackstar Station.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Humans",
+  "slug": "humans",
+  "kind": "species",
+  "aliases": [
+   "Humans",
+   "Humanity"
+  ],
+  "text": "Humans spread out from Old Earth and, through the corporations of the GCPS, now dominate a huge part of the galaxy. Other races treat them with respect, or even fear. The Asterians see them as reckless children, the Forge Fathers as stubborn rivals, and the Rebellion counts many humans among its ranks.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Orcs",
+  "slug": "orcs",
+  "kind": "species",
+  "aliases": [
+   "Orcs",
+   "Orc",
+   "Gorans",
+   "Goran"
+  ],
+  "text": "Orcs are the core of the Marauders. Gorans are the orcs native to Gora, and through common use the name now covers the species as a whole. They look brutish, with tough hide, sloping brows and big teeth, but they are cunning, learn fast and adapt their tactics to the enemy. Humans have always underestimated them.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Goblins",
+  "slug": "goblins",
+  "kind": "species",
+  "aliases": [
+   "Goblins",
+   "Hobgoblins",
+   "Goblin"
+  ],
+  "text": "Goblins and Hobgoblins fight alongside the Orcs in the Marauders, together with Mawbeasts and Hulks.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Teratons",
+  "slug": "teratons",
+  "kind": "species",
+  "aliases": [
+   "Teratons",
+   "Teraton"
+  ],
+  "text": "Teratons were brought into the GCPS during the Fourth Sphere expansion. Many have suffered under corporate rule, and Teraton warriors fight for the Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Yndij",
+  "slug": "yndij",
+  "kind": "species",
+  "aliases": [
+   "Yndij"
+  ],
+  "text": "Yndij are a species of hunters, many of whom fight for the Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Grogan",
+  "slug": "grogan",
+  "kind": "species",
+  "aliases": [
+   "Grogan"
+  ],
+  "text": "Grogan are a mercenary species found in the Rebellion. Joruk, from the Rebs short story, is a Grogan.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Judwan",
+  "slug": "judwan",
+  "kind": "species",
+  "aliases": [
+   "Judwan"
+  ],
+  "text": "Judwan are the species of the assassin Wrath. Nolan, the Reb killed in the Rebs short story, was also a Judwan.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Chovar",
+  "slug": "chovar",
+  "kind": "species",
+  "aliases": [
+   "Chovar"
+  ],
+  "text": "The Chovar were brought into the GCPS during the Fourth Sphere expansion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Mojat",
+  "slug": "mojat",
+  "kind": "species",
+  "aliases": [
+   "Mojat"
+  ],
+  "text": "The Mojat were an alien race made extinct in a war that began in 73 BE, as humanity left Old Earth.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sphyr",
+  "slug": "sphyr",
+  "kind": "species",
+  "aliases": [
+   "Sphyr"
+  ],
+  "text": "The Sphyr are one of the species who have suffered under the GCPS and joined the Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sorak",
+  "slug": "sorak",
+  "kind": "species",
+  "aliases": [
+   "Sorak"
+  ],
+  "text": "The Sorak are one of the species who have suffered under the GCPS and joined the Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Rin",
+  "slug": "rin",
+  "kind": "species",
+  "aliases": [
+   "Rin nomads"
+  ],
+  "text": "The Rin are nomads, one of the peoples who have suffered under the GCPS and joined the Rebellion.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Kraaw",
+  "slug": "kraaw",
+  "kind": "species",
+  "aliases": [
+   "Kraaw"
+  ],
+  "text": "The Kraaw are a primitive, war-painted species whose sacred lakes were drained by corporate miners. They attacked and were driven off by massed gunfire, but learned quickly, and the Rebs recruited them for their fighting spirit and unusual physical abilities.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Crystallans",
+  "slug": "crystallans",
+  "kind": "species",
+  "aliases": [
+   "Crystallans"
+  ],
+  "text": "The Crystallans have been hostile to the Forge Fathers since an incident that destroyed their home planet.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Tsudoshans",
+  "slug": "tsudoshans",
+  "kind": "species",
+  "aliases": [
+   "Tsudoshans"
+  ],
+  "text": "The Tsudoshans are a civilisation that, like the Forge Fathers and Asterians, woke up to the danger that rapid human expansion posed to the galaxy.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Z'zor",
+  "slug": "zzor",
+  "kind": "species",
+  "aliases": [
+   "Z'zor"
+  ],
+  "text": "The Z'zor are a biohazard serious enough to have their own variant of Containment Protocol.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Orthocs",
+  "slug": "orthocs",
+  "kind": "species",
+  "aliases": [
+   "Orthocs"
+  ],
+  "text": "Orthocs are large Nameless, famous as DreadBall stars.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Undulans",
+  "slug": "undulans",
+  "kind": "species",
+  "aliases": [
+   "Undulans"
+  ],
+  "text": "Undulans are one of the smaller kinds of Nameless.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Caratids",
+  "slug": "caratids",
+  "kind": "species",
+  "aliases": [
+   "Caratids"
+  ],
+  "text": "Caratids are one of the smaller kinds of Nameless.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Argoleans",
+  "slug": "argoleans",
+  "kind": "species",
+  "aliases": [
+   "Argolean"
+  ],
+  "text": "Argolean specialists were the first to translate part of the Nameless language.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Krastavor",
+  "slug": "krastavor",
+  "kind": "species",
+  "aliases": [
+   "Krastavor"
+  ],
+  "text": "The Krastavor are extra-dimensional, cybernetically enhanced arachnid aliens that Mazon Labs deploys alongside its drones, keeping these voracious creatures away from humanoid allies.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Craxis lurcher",
+  "slug": "craxis-lurcher",
+  "kind": "species",
+  "aliases": [
+   "Craxis lurcher"
+  ],
+  "text": "The Craxis lurcher is a winged beast from Craxis III, where Ka'la Lightstar once fought one.",
   "ew": null,
   "dz": null
  }
