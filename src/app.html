@@ -92,6 +92,9 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-card b{font-size:16px}
 .dz-card span{font-size:13px;color:var(--muted)}
 .dz-card:hover,.dz-card:focus-visible{border-color:var(--fac)}
+.dz-card.dz-fac{border-left:4px solid var(--c)}
+.dz-card.dz-fac b{color:var(--c)}
+.dz-card.dz-fac:hover,.dz-card.dz-fac:focus-visible{border-color:var(--c)}
 .dz-back{margin:0 0 12px;padding:6px 12px;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text);cursor:pointer;font:inherit}
 .dz-unit{border:1px solid var(--line2);border-radius:8px;padding:10px 12px;margin:0 0 12px}
 .dz-unit header{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -690,6 +693,7 @@ function renderGame() {
 
 function renderSoon() {
   tab = "list";
+  document.documentElement.style.setProperty("--fac", "#e0a63a");
   const g = GAMES[game];
   $("#bar").innerHTML = "";
   $("#colList").innerHTML = `<div class="soon"><h2>${esc(g.name)} army builder</h2><p>Unit data and rules for ${esc(g.name)} are not in the app yet.</p><p>Choose Epic Warpath above to build a list.</p></div>`;
@@ -701,6 +705,9 @@ function renderSoon() {
 const DZ = __DZTEAMS__;
 const DZ_TEAMS = DZ.teams;
 const DZ_FACTIONS = DZ.factions;
+const DZ_FAC_COLORS = {"asterians":"#7fd3e6","enforcers":"#5b9be6","forge-fathers":"#e0913f","gcps":"#9cbc5e","marauders":"#d6ad3c","matsudan":"#ee7f9f","mazon-labs":"#4fd1b0","nameless":"#bb7ddb","nightstalkers":"#9aa5ff","rebs":"#c9b48a","the-plague":"#8fcc48","veer-myn":"#df6a58"};
+const dzFacColor = fid => DZ_FAC_COLORS[fid] || "#e0a63a";
+const DZ_CUR = "ewp_dz_current_v1";
 const DZ_STATS = ["SP", "RA", "FI", "SV", "AR", "HP", "SZ", "BASE"];
 const DZ_LIMIT = 150;
 const DZ_LIMITS = [100, 150, 200, 250, 300];
@@ -754,13 +761,13 @@ function dzUnitHtml(u, removeIdx, variants) {
 
 function dzTeamCards(idx) {
   if (!idx.length) return `<p class="dz-note">None yet.</p>`;
-  return `<div class="dz-grid">${idx.map(i => { const t = DZ_TEAMS[i]; return `<button class="dz-card" data-team="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts</span><span>${t.units.length} units, ${dzSum(t.units, "vp")} VP</span></button>`; }).join("")}</div>`;
+  return `<div class="dz-grid">${idx.map(i => { const t = DZ_TEAMS[i]; return `<button class="dz-card dz-fac" style="--c:${dzFacColor(t.faction)}" data-team="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts</span><span>${t.units.length} units, ${dzSum(t.units, "vp")} VP</span></button>`; }).join("")}</div>`;
 }
 
 function dzListCards(fid) {
   const ls = dzListsOf(fid);
   if (!ls.length) return `<p class="dz-note">No saved lists yet.</p>`;
-  return `<div class="dz-grid">${ls.map(l => `<button class="dz-card" data-list="${esc(l.id)}"><b>${esc(l.name)}</b><span>${esc(dzFacName(l.faction || null))}</span><span>${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts</span></button>`).join("")}</div>`;
+  return `<div class="dz-grid">${ls.map(l => `<button class="dz-card dz-fac" style="--c:${dzFacColor(l.faction)}" data-list="${esc(l.id)}"><b>${esc(l.name)}</b><span>${esc(dzFacName(l.faction || null))}</span><span>${dzSum(l.units, "pts")} / ${dzLimitOf(l)} pts</span></button>`).join("")}</div>`;
 }
 
 function dzHome() {
@@ -768,7 +775,7 @@ function dzHome() {
     <div class="dz-actions"><button class="dz-btn primary" data-newlist>New list</button></div>
     <p class="dz-note">Choose a faction to build a list, or open a pre-constructed team.</p>
     <h3 class="dz-h3">Factions</h3>
-    <div class="dz-grid">${DZ_FACTIONS.map(f => `<button class="dz-card dz-fac" data-fac="${esc(f.id)}"><b>${esc(f.name)}</b><span>${dzTeamsOf(f.id).length} teams, ${dzListsOf(f.id).length} lists</span></button>`).join("")}</div>
+    <div class="dz-grid">${DZ_FACTIONS.map(f => `<button class="dz-card dz-fac" style="--c:${dzFacColor(f.id)}" data-fac="${esc(f.id)}"><b>${esc(f.name)}</b><span>${dzTeamsOf(f.id).length} teams, ${dzListsOf(f.id).length} lists</span></button>`).join("")}</div>
     <h3 class="dz-h3">My lists</h3>${dzListCards(null)}
     ${dzPreconFold(false)}`;
 }
@@ -903,6 +910,7 @@ function dzListPage(l) {
 function renderTeams() {
   const n = dzNav;
   const l = dzCurList();
+  document.documentElement.style.setProperty("--fac", dzFacColor(l ? l.faction : n.fac));
   if (!l) tab = "list";
   $("#listName").disabled = !l;
   $("#listName").value = l ? l.name : "";
@@ -928,7 +936,7 @@ function dzCreateList(fid) {
 
 function dzNewListDialog() {
   const precons = DZ_TEAMS.map((t, i) => `<button class="dz-card" data-precon="${i}"><b>${esc(t.name)}</b><span>${dzSum(t.units, "pts")} pts, ${dzSum(t.units, "vp")} VP</span><span>${t.units.length} units</span></button>`).join("");
-  const facs = DZ_FACTIONS.map(f => `<button class="facbtn" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("");
+  const facs = DZ_FACTIONS.map(f => `<button class="facbtn" style="--c:${dzFacColor(f.id)}" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${dzTeamsOf(f.id).length} teams</small></button>`).join("");
   const body = `<div class="dz-wrap"><h3 class="dz-h3">Blank list by faction</h3><div class="facgrid">${facs}</div>
     <details class="dz-fold"><summary>Pre-constructed teams (${DZ_TEAMS.length})</summary><div class="dz-grid">${precons}</div></details></div>`;
   return modal("New list", body, o => {
@@ -1029,10 +1037,12 @@ function dzHeaderShare() {
   navigator.clipboard.writeText(dzShareText(l)).then(() => toast("List text copied"), () => toast("Could not copy the list"));
 }
 
-function dzGo(nav) { dzNav = nav; renderTeams(); window.scrollTo(0, 0); }
+function dzGo(nav) { dzNav = nav; if (nav.screen === "list") store(false, DZ_CUR, nav.list); renderTeams(); window.scrollTo(0, 0); }
 const dzHomeNav = () => ({screen: "home", fac: null, team: -1, list: null});
 const dzFacNav = fid => ({screen: "faction", fac: fid, team: -1, list: null});
 const dzListNav = l => ({screen: "list", fac: l.faction || null, team: -1, list: l.id});
+const dzResumeNav = () => { const l = dzFindList(store(true, DZ_CUR)); return l ? dzListNav(l) : dzHomeNav(); };
+dzNav = dzResumeNav();
 
 document.querySelector("main").addEventListener("click", e => {
   const hit = k => e.target.closest(`[${k}]`);
@@ -2123,7 +2133,7 @@ $("#btnPrint").onclick = () => game === "dz" ? dzHeaderPrint() : openPrintDialog
 document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = () => { tab = b.dataset.t; render(); window.scrollTo(0, 0); });
 document.querySelector("#tabs [data-dice]").onclick = () => openDice();
 $("#btnDice").onclick = () => openDice();
-$("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", game); render(); window.scrollTo(0, 0); };
+$("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", game); if (game === "dz") dzNav = dzResumeNav(); render(); window.scrollTo(0, 0); };
 $("#closeDice").onclick = () => $("#drawer").classList.remove("open");
 
 

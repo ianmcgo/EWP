@@ -211,3 +211,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - `src/version.json` holds the version number (`{"v": "1.1"}`); bump it with every update.
 - build.py replaces `__VERSION__` in app.html with "v<number> · <build date and time in UTC>". It shows under the title in the header (brand, `.ver`) and at the top of the footer (`.ver-foot`). The header brand is rewritten on game switch, so the JS constant `APP_VERSION` carries the text.
 - v1.1 (11 Dec 2026): first version stamp; Deadzone single-model pictures from Ian's zip (see src/design.md, Deadzone unit pictures).
+- v1.2 (11 Dec 2026): Deadzone faction colors and Deadzone opens to the last list (see src/design.md, Deadzone faction colors and resume).

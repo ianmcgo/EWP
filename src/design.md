@@ -35,3 +35,11 @@
 - Warmonger Blaine uses `blaine.webp` in all 12 factions. Loose matches: Boomer = "Boomer, Grenadier", Commando Skyscraper = "Sky Scraper", Heavy Inferno Drill = "Inferno Drill", Malignus = "Malignus Chem Thrower" (all Malignus loadouts), Stage 3a 'ghoul' = "Stage 3A", Stage 1a 'plaguelord' = "Stage 1A", Enforcer Strider = Enforcers "Strider", Aberration covers both The Plague Aberration and Mazon Labs Aberration Specimen.
 - Not used yet (no matching Deadzone unit, or the match was unclear): Aqissiaq, Blaine on Jetbike, Brokkr Bike/Engineer/Specialist, Chief Radgrad, Chovar Psychic, Commando Specialist, Cypher Specialist, Drone, Enforcer, Enforcer Engineer/Medic/Specialist, Enforcer with Burst Laser, the "(Strike Team)" variants, Pathfinder Specialist, Rebel Commander, Rebel Specialist, Sphyr Loader, Stage 2A, Stage 3A Loader, Stage 3A Specialist, Steel Warrior variants, The Survivor, Wrath. They stay in `images/units/` for Firefight unit data later.
 - Pictures never appear in the Deadzone printout.
+
+## Deadzone faction colors and resume
+
+- DZ_FAC_COLORS in src/app.html maps each Deadzone faction id to a color. Factions shared with Epic Warpath reuse FAC_COLORS (the-plague uses the Plague color). Matsudan (#ee7f9f), Mazon Labs (#4fd1b0), Nightstalkers (#9aa5ff) and Rebs (#c9b48a) are guesses, picked light enough for the dark #111 text on primary buttons.
+- renderTeams sets --fac from the open list's faction, else dzNav.fac (faction and team pages), else the default amber on Home. renderSoon resets --fac to amber.
+- Faction, list and team cards carry the class dz-fac and --c set to their faction color (colored name and left border). The New list dialog's faction buttons use the same --c.
+- dzGo stores the id of any list it opens under localStorage ewp_dz_current_v1. dzResumeNav returns that list's nav, or Home when no stored list exists (none yet, or it was deleted). It runs at start-up and when the game selector switches to Deadzone, so Deadzone opens to the last opened list the way Epic Warpath does.
+- Printouts are unchanged and use no faction color.
