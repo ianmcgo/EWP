@@ -194,7 +194,7 @@ function gameSections(a) {
   return "";
 }
 
-const KINDS = [["person", "People", "Person"], ["place", "Places", "Place"], ["species", "Species", "Species"], ["event", "History", "History"], ["vehicle", "Vehicles", "Vehicle"], ["weapon", "Weapons", "Weapon"]];
+const KINDS = [["person", "People", "Person"], ["place", "Places", "Place"], ["species", "Species", "Species"], ["event", "History", "History"], ["vehicle", "Vehicles", "Vehicle"], ["weapon", "Weapons", "Weapon"], ["group", "Organisations", "Organisation"], ["item", "Technology and items", "Item"]];
 const KIND_LABEL = Object.fromEntries([["faction", "Faction"], ["lore", "Lore"], ["game", "Game"]].concat(KINDS.map(k => [k[0], k[2]])));
 const byTitle = (x, y) => x.title.localeCompare(y.title);
 const NAV = [
