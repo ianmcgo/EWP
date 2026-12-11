@@ -69,6 +69,15 @@ td.num{white-space:nowrap}
 .btn:hover{border-color:var(--accent)}
 .empty{color:var(--muted);font-style:italic}
 #menuBtn{display:none}
+.hits{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.hit{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--text)}
+.hit:hover{border-color:var(--accent)}
+.hit small{display:block;color:var(--muted);font-size:.8rem}
+.hit b{display:block;font-family:var(--head);font-size:1.1rem}
+.hit span{display:block;font-size:.93rem;color:var(--text)}
+mark{background:rgba(224,166,58,.35);color:inherit;border-radius:2px;padding:0 1px}
+.flash{animation:flash 1.8s}
+@keyframes flash{0%,40%{background:rgba(224,166,58,.18)}100%{background:transparent}}
 @media (max-width:820px){
   .layout{grid-template-columns:minmax(0,1fr);padding:12px 16px}
   nav.index{position:static;max-height:none;display:none;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px}
@@ -84,7 +93,7 @@ td.num{white-space:nowrap}
   <a class="back" href="index.html">← Army builder</a>
   <span class="brand">Warpath Wiki</span>
   <button class="btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="index">Index</button>
-  <input id="q" type="search" placeholder="Search articles" aria-label="Search articles">
+  <input id="q" type="search" placeholder="Search the wiki" aria-label="Search the whole wiki">
 </header>
 <div class="layout">
   <nav class="index" id="index" aria-label="Wiki index"></nav>
@@ -229,14 +238,102 @@ function render() {
   $("#index").classList.remove("open");
   $("#menuBtn").setAttribute("aria-expanded", "false");
   window.scrollTo(0, 0);
+  applyPending();
 }
 $("#menuBtn").onclick = () => {
   const open = $("#index").classList.toggle("open");
   $("#menuBtn").setAttribute("aria-expanded", String(open));
 };
+const plain = t => String(t || "").replace(/\*\*(.+?)\*\*/g, "$1").replace(/(^|[\s(])_(.+?)_(?=[\s).,;:!?]|$)/g, "$1$2").replace(/\s+/g, " ").trim();
+const reEsc = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function buildIndex() {
+  const out = [];
+  const add = (a, head, text) => { const t = plain(text); if (t || head) out.push({slug: a.slug, title: a.title, head, text: t, low: (a.title + " " + head + " " + t).toLowerCase()}); };
+  ARTICLES.forEach(a => {
+    let head = "", buf = [];
+    String(a.text || "").split(/\n\n+/).forEach(p => {
+      const m = p.match(/^#{2,3} (.*)/);
+      if (m) { add(a, head, buf.join(" ")); head = plain(m[1]); buf = []; } else buf.push(p);
+    });
+    add(a, head, buf.join(" "));
+    if (a.ew && FAC[a.ew]) {
+      const f = FAC[a.ew];
+      if (f.rules && f.rules.length) add(a, "Epic Warpath faction rules", f.rules.map(([n, t]) => n + ": " + clean(t)).join(". "));
+      if (f.units.length) add(a, "Epic Warpath units", f.units.map(u => u.name).join(", "));
+    }
+    if (a.dz && (DZ.catalogue || {})[a.dz]) add(a, "Deadzone units", [...new Set(DZ.catalogue[a.dz].map(u => u.name.split(" (")[0]))].join(", "));
+  });
+  return out;
+}
+const INDEX = buildIndex();
+let PENDING = null;
+function searchHtml(raw) {
+  const terms = raw.toLowerCase().split(/\s+/).filter(Boolean);
+  const hits = INDEX.filter(x => terms.every(t => x.low.includes(t))).map(x => {
+    const tl = x.title.toLowerCase(), hl = x.head.toLowerCase();
+    let score = 0;
+    terms.forEach(t => { if (tl.includes(t)) score += 50; if (hl.includes(t)) score += 20; score += Math.min(10, x.low.split(t).length - 1); });
+    return {x, score};
+  }).sort((a, b) => b.score - a.score);
+  const re = new RegExp("(" + terms.map(reEsc).join("|") + ")", "ig");
+  const mk = s => esc(s).replace(re, "<mark>$1</mark>");
+  const list = hits.slice(0, 100).map(({x}) => {
+    const low = x.text.toLowerCase();
+    let i = -1;
+    for (const t of terms) { i = low.indexOf(t); if (i >= 0) break; }
+    const a = Math.max(0, i - 70);
+    const snip = x.text ? (a ? "…" : "") + x.text.slice(a, a + 180) + (x.text.length > a + 180 ? "…" : "") : "";
+    return `<a class="hit" href="#${x.slug}" data-head="${esc(x.head)}"><small>${mk(x.head || "Introduction")}</small><b>${mk(x.title)}</b>${snip ? `<span>${mk(snip)}</span>` : ""}</a>`;
+  }).join("");
+  return `<h1>Search</h1><div class="kind">${hits.length} result${hits.length === 1 ? "" : "s"} for “${esc(raw)}”</div>`
+    + (list ? `<div class="hits">${list}</div>` : `<p class="empty">Nothing found. Try a single word, like a name or a place.</p>`)
+    + (hits.length > 100 ? `<p class="muted">Showing the first 100. Add another word to narrow it down.</p>` : "");
+}
+function markTerms(root, terms) {
+  if (!terms.length) return;
+  const re = new RegExp("(" + terms.map(reEsc).join("|") + ")", "ig");
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentNode.closest("mark,script,style") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT});
+  const nodes = [];
+  while (walker.nextNode()) if (re.test(walker.currentNode.nodeValue)) nodes.push(walker.currentNode);
+  nodes.forEach(n => {
+    const f = document.createDocumentFragment();
+    n.nodeValue.split(re).forEach((part, i) => { if (i % 2) { const m = document.createElement("mark"); m.textContent = part; f.appendChild(m); } else if (part) f.appendChild(document.createTextNode(part)); });
+    n.parentNode.replaceChild(f, n);
+  });
+}
+function applyPending() {
+  if (!PENDING) return;
+  const {head, terms} = PENDING;
+  PENDING = null;
+  const art = $("#article");
+  markTerms(art, terms);
+  const marks = [...art.querySelectorAll("mark")];
+  const hd = head ? [...art.querySelectorAll("h2,h3,h4")].find(h => h.textContent.trim().toLowerCase() === head.toLowerCase()) : null;
+  const inBody = m => !m.closest("h1,h2,h3,h4");
+  let target = hd ? marks.find(m => inBody(m) && (hd.compareDocumentPosition(m) & Node.DOCUMENT_POSITION_FOLLOWING)) : null;
+  if (!target) target = marks.find(inBody) || marks[0] || hd;
+  if (!target) return;
+  const block = target.closest("p,h2,h3,h4,tr,.rule") || target;
+  target.scrollIntoView({block: "center"});
+  block.classList.remove("flash"); void block.offsetWidth; block.classList.add("flash");
+}
 $("#q").addEventListener("input", e => {
-  const q = e.target.value.trim().toLowerCase();
+  const raw = e.target.value.trim();
+  const q = raw.toLowerCase();
   document.querySelectorAll("#index a").forEach(x => { x.hidden = !!q && !x.dataset.t.includes(q); });
+  if (q.length >= 2) { $("#article").innerHTML = searchHtml(raw); document.title = "Search · Warpath Wiki"; }
+  else if (!q) render();
+});
+$("#article").addEventListener("click", e => {
+  const h = e.target.closest("a.hit");
+  if (!h) return;
+  e.preventDefault();
+  const raw = $("#q").value.trim();
+  PENDING = {head: h.dataset.head, terms: raw.toLowerCase().split(/\s+/).filter(Boolean)};
+  $("#q").value = "";
+  document.querySelectorAll("#index a").forEach(x => { x.hidden = false; });
+  const slug = h.getAttribute("href").slice(1);
+  if (decodeURIComponent(location.hash.slice(1)) === slug) render(); else location.hash = slug;
 });
 window.addEventListener("hashchange", render);
 render();
