@@ -18,7 +18,12 @@
   "slug": "genling-weapons",
   "kind": "weapon",
   "aliases": [
-   "Genling 88 Burst Laser"
+   "Genling 88 Burst Laser",
+   "Genling 45 HLR-X",
+   "Genling 32 HLP-X",
+   "58 LSW-X",
+   "Genling 50 APR-X",
+   "LSX"
   ],
   "weapons": [
    "Genling 45 Laser Rifles",
@@ -26,7 +31,7 @@
    "Genling G60 Gatling Array",
    "Genling Laser Pistols"
   ],
-  "text": "The Genling Corporation won the rights to be the sole provider of Enforcer weapons. Its Genling 88 Burst Laser, carried by Enforcer Striders, inspired the Marauders' own H.E.W. technology.",
+  "text": "The Genling Corporation won the rights to be the sole provider of Enforcer weapons. Its Genling 88 Burst Laser, carried by Enforcer Striders, inspired the Marauders' own H.E.W. technology.\n\nWarpath sourcebook: Enforcer kit includes the 45 kg Genling 45 HLR-X rifle, the Genling 32 HLP-X heavy pistol, the 58 LSW-X Burst Laser (a faulty 45 that stutters its beam at over 2,500 shots a minute), the 50 APR-X sniper rifle with a two-kilometre range, and the LSX tag rifle that marks targets for other units.",
   "ew": null,
   "dz": null
  },
@@ -422,12 +427,13 @@
   "slug": "accuser-interceptor",
   "kind": "vehicle",
   "aliases": [
-   "Accuser Interceptor"
+   "Accuser Interceptor",
+   "XSM-784"
   ],
   "units": [
    "Accuser Interceptor"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: The XSM-784 Accuser is the light, fast air-superiority variant of the Xian Seng XSM-78 frame.",
   "ew": null,
   "dz": null
  },
@@ -584,7 +590,7 @@
    "Chira Transporter",
    "Chira"
   ],
-  "text": "The Chira is an Asterian transport. Overseer Ka'la watched from the safety of the Chira in orbit while her cyphers investigated the Nightstalker incursion on the planet below.",
+  "text": "The Chira is an Asterian transport. Overseer Ka'la watched from the safety of the Chira in orbit while her cyphers investigated the Nightstalker incursion on the planet below.\n\nWarpath sourcebook: Carries Marionettes into battle, usually escorted by a triad of Spectra gunships.",
   "ew": null,
   "dz": null
  },
@@ -663,12 +669,13 @@
   "slug": "drakon-light-cruiser",
   "kind": "vehicle",
   "aliases": [
-   "Drakon Light Cruiser"
+   "Drakon Light Cruiser",
+   "XMS-76"
   ],
   "units": [
    "Drakon Light Cruiser"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: The Drakon is the Enforcer fleet's workhorse, carrying several hundred Enforcers, an armoury, Accusers, Persecutors and Stallions. A fully loaded one can fight behind enemy lines for years.",
   "ew": null,
   "dz": null
  },
@@ -798,7 +805,11 @@
   "kind": "vehicle",
   "aliases": [
    "Hornet",
-   "Hornets"
+   "Hornets",
+   "Horntail",
+   "Horntails",
+   "TAD-65",
+   "TAD-67"
   ],
   "units": [
    "GCPS Hornet Gunships",
@@ -809,7 +820,7 @@
    "Plague Hornet Gunships",
    "Plague Hornets"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Trontek's TAD-65 Hornet is the cheap, modular workhorse dropship of corporate armies and shares parts with the Mule. The TAD-67 Horntail swaps the troop bay for weapon pods; some pilots add nose armour that wails like a siren.",
   "ew": null,
   "dz": null
  },
@@ -851,7 +862,7 @@
   "units": [
    "Hultr Halftrack"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Converted from a mining vehicle and easily switched back.",
   "ew": null,
   "dz": null
  },
@@ -866,7 +877,7 @@
   "units": [
    "Iron Ancestors"
   ],
-  "text": "Iron Ancestors are huge Forge Father war machines. Forge Father expeditions into Deadzones sometimes bring one along, and the Asterian Spectra is described as taller than even an Iron Ancestor.",
+  "text": "Iron Ancestors are huge Forge Father war machines. Forge Father expeditions into Deadzones sometimes bring one along, and the Asterian Spectra is described as taller than even an Iron Ancestor.\n\nWarpath sourcebook: An heirloom battlesuit given to a clan's oldest and most honoured warriors. The Thor pattern carries two Forge Hammers. Its connectors let an old Dwarf feel the battlefield as in his prime. The GCPS built Striders after seeing them.",
   "ew": null,
   "dz": null
  },
@@ -874,11 +885,13 @@
   "title": "Jet Bikes",
   "slug": "jet-bikes",
   "kind": "vehicle",
-  "aliases": [],
+  "aliases": [
+   "XSG-65"
+  ],
   "units": [
    "Jet Bikes"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: The Enforcer XSG-65 jet bike has three pairs of aerofoils, gravity emitters that let it be dropped from low altitude, a Zaturnis VC-30 engine scaled down from the Lancer, and a bomb under the seat that goes off if a rider's armour fails the handshake check.",
   "ew": null,
   "dz": null
  },
@@ -962,7 +975,7 @@
    "Lancer APC",
    "Lancer Tank"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: A sixty-tonne hover tank on a Zaturnis VC-60 drive core that can mount anti-infantry or anti-tank guns. Its anti-grav pods date from the Forge Father wars.",
   "ew": null,
   "dz": null
  },
@@ -1048,7 +1061,7 @@
    "Marauder Mule",
    "Plague Mule"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Trontek's multipurpose transport, popular because parts can be swapped between wrecks in the field.",
   "ew": null,
   "dz": null
  },
@@ -1116,12 +1129,13 @@
   "slug": "persecutor-bomber",
   "kind": "vehicle",
   "aliases": [
-   "Persecutor Bomber"
+   "Persecutor Bomber",
+   "XSM-786"
   ],
   "units": [
    "Persecutor Bomber"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: The XSM-786 Persecutor hovers to give close support and drops high-yield bombs on targets tagged by Pathfinder LSX rifles, sometimes from kilometres away.",
   "ew": null,
   "dz": null
  },
@@ -1293,14 +1307,16 @@
   "kind": "vehicle",
   "aliases": [
    "Strider",
-   "Striders"
+   "Striders",
+   "GR77",
+   "GR75"
   ],
   "units": [
    "Enforcer Strider",
    "GCPS Strider",
    "Plague Strider"
   ],
-  "text": "Striders are two-legged combat walkers. The GCPS fields them in its armies, the Enforcers have their own pattern armed with the Genling 88 Burst Laser, and the Plague turns captured ones against their makers. The towering Asterian Spectra is described as standing taller than even a Strider.",
+  "text": "Striders are two-legged combat walkers. The GCPS fields them in its armies, the Enforcers have their own pattern armed with the Genling 88 Burst Laser, and the Plague turns captured ones against their makers. The towering Asterian Spectra is described as standing taller than even a Strider.\n\nWarpath sourcebook: The GR77 grew out of the GR75 hangar loader after the GCPS saw Iron Ancestors fight. It carries its gun in a three-fingered hand and can holster it to lift wrecks; pilots hold unarmed wrestling matches. Enforcer GR75 prototypes took Spire 60 in an afternoon.",
   "ew": null,
   "dz": null
  },
@@ -1328,7 +1344,7 @@
   "units": [
    "Sturnhammer Battle Tank"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Built purely for destruction, unlike many Forge Father vehicles adapted from mining machines.",
   "ew": null,
   "dz": null
  },
@@ -1426,7 +1442,7 @@
   "units": [
    "Tunnel Runners"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Monowheels used as messengers and attack vehicles. Their toxic fuel is thought to slowly destroy their drivers' brains.",
   "ew": null,
   "dz": null
  },
@@ -1442,7 +1458,7 @@
    "Shield Tunneller",
    "Tunneller"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Built from stolen mining parts around an unstable chemical engine. Tunnellers enlarge nests and carry troops, sometimes in trains of several compartments, and can surface right behind enemy lines.",
   "ew": null,
   "dz": null
  },
@@ -1468,7 +1484,7 @@
   "units": [
    "Valkyr"
   ],
-  "text": "",
+  "text": "Warpath sourcebook: Armoured warbikes ridden by gangs of Brokkrs, the fastest part of a Forge Father army.",
   "ew": null,
   "dz": null
  },
@@ -4124,6 +4140,258 @@
    "931 AE"
   ],
   "text": "In 931 AE Enforcers executed thousands of rebels.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Stallion Dropship",
+  "slug": "stallion-dropship",
+  "kind": "vehicle",
+  "aliases": [
+   "Stallion"
+  ],
+  "text": "The XMS-762 Stallion is an Enforcer transport that drops whole patrols into battle from a Drakon's hangar. For some less advanced civilisations, the sight of Stallions descending is the last thing they ever record.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Wyvern Heavy Cruiser",
+  "slug": "wyvern-heavy-cruiser",
+  "kind": "vehicle",
+  "aliases": [
+   "Wyvern"
+  ],
+  "text": "The XSM-85 Wyvern is the mobile base of an Enforcer Strike Force. It carries Drakons, Accusers, Persecutors and Stallions, plus 200-megaton mantlebuster orbit-to-surface missiles, and is sent into battle only when things are dire. The Wyvern Deucalion stopped the exodus from Adriana.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Horizon Battleship",
+  "slug": "horizon-battleship",
+  "kind": "vehicle",
+  "aliases": [
+   "Horizon class"
+  ],
+  "text": "The XSM-100 Horizon is the flagship of an Enforcer Battalion, armed with rail guns, missiles and heavy lasers but too unwieldy to fight often. Carver Inc. also used Horizon battleships in its blockade of Gora.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Ward Ship",
+  "slug": "ward-ship",
+  "kind": "vehicle",
+  "aliases": [
+   "Ward ship",
+   "Ward ships",
+   "Ward Ships"
+  ],
+  "text": "Huge Forge Father clan ships that mine and process whole systems, store a clan's wealth and bombard enemies from orbit. Some, like the Brotherhood of Frost's, are as big as planets, and several roam loose in GCPS space.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Narsa Echo Drone",
+  "slug": "narsa-echo-drone",
+  "kind": "vehicle",
+  "aliases": [
+   "Narsa"
+  ],
+  "text": "Asterian drone that shields Marionettes, strengthens control signals from orbit, and guides Cyphers through short teleport jumps when weapons fire disrupts them.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "D.O.G. Drone",
+  "slug": "d-o-g-drone",
+  "kind": "vehicle",
+  "aliases": [
+   "D.O.G."
+  ],
+  "text": "Accutek's Deployable Offensive Gun Platform gives Enforcer Pathfinder squads heavy firepower and also serves as a supply and communications station.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Black hulks",
+  "slug": "black-hulks",
+  "kind": "vehicle",
+  "aliases": [
+   "black hulks",
+   "black hulk"
+  ],
+  "text": "Huge Marauder barges left powered down at McKinley drop points to ambush passing fleets in the Mandrake Rebellion. The Ichiban Troopers' first battle was against one at Sushima Night.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "MCN Phoebus",
+  "slug": "mcn-phoebus",
+  "kind": "vehicle",
+  "aliases": [
+   "Phoebus"
+  ],
+  "text": "Mars Corp frigate that made the first McKinley drive test, fully crewed and running battle drills. It vanished with all 800 crew.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "MCN Warden",
+  "slug": "mcn-warden",
+  "kind": "vehicle",
+  "aliases": [],
+  "text": "Mars Corp warship lost in the second McKinley drive test.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pioneer",
+  "slug": "pioneer",
+  "kind": "vehicle",
+  "aliases": [],
+  "text": "Mi-Gan cruiser lost in an early McKinley drive test.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Magani Giant",
+  "slug": "magani-giant",
+  "kind": "vehicle",
+  "aliases": [
+   "Magani Giant"
+  ],
+  "text": "Decommissioned cruiser that made the first successful McKinley jump, from Io to the inner Kuiper Belt in under two seconds. It is now a museum on Jupiter Technical University's Pollux campus.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Sitakund",
+  "slug": "sitakund",
+  "kind": "vehicle",
+  "aliases": [
+   "Sitakund"
+  ],
+  "text": "Ship whose crew brought home the first Veer-myn body, frozen after a hold opened to vacuum near a comet.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Arcturus",
+  "slug": "arcturus",
+  "kind": "vehicle",
+  "aliases": [
+   "Arcturus"
+  ],
+  "text": "Colony sleeper ship whose stowaway Veer-myn nest rose up when the colonists landed, in the story of Two-Toes.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "CSS Zloveshy Vassily",
+  "slug": "css-zloveshy-vassily",
+  "kind": "vehicle",
+  "aliases": [
+   "Zloveshy Vassily"
+  ],
+  "text": "Freighter of spacers' legend whose Veer-myn fought its marines for a mysterious cargo. Every teller gives a different ending.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "CSS Gray Tranquillo",
+  "slug": "css-gray-tranquillo",
+  "kind": "vehicle",
+  "aliases": [
+   "Gray Tranquillo"
+  ],
+  "text": "Ship whose marines were wiped out by an infection blamed on Veer-myn Maligni.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Recoil Industries weapons",
+  "slug": "recoil-industries-weapons",
+  "kind": "weapon",
+  "aliases": [
+   "Recoil Industries",
+   "Thermal Rifle",
+   "Fusion Gun",
+   "MPOW-911"
+  ],
+  "text": "Recoil Industries makes the Enforcers' non-laser weapons: the SSW-T Thermal Rifle with its titanium composite barrel, the SSW-F Fusion Gun, whose ammunition is insulated well enough to hold bare-handed, the SSW-I Incinerator with a 25-metre range, and the MPOW-911 missile launcher with programmable incendiary or armour-piercing warheads.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Wristblades",
+  "slug": "wristblades",
+  "kind": "weapon",
+  "aliases": [
+   "wristblades",
+   "Wristblades",
+   "wrist blades"
+  ],
+  "text": "Vibrating monomolecular blades that slide out of an Enforcer's forearm armour, closer to a sword than a knife. Dionetik Corp. first made them for surgery; they spread to spies and gangs before the Enforcers adopted them.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Pysani and Busuri",
+  "slug": "pysani-and-busuri",
+  "kind": "weapon",
+  "aliases": [
+   "Pysani",
+   "Busuri"
+  ],
+  "text": "Kalyshi weapons. Pysani are double-bladed glaives that look wooden but cut nearly as well as Dionetik blades. Busuri are longbows with power cores like noh rifles, firing explosive or mass-driver arrows that pierce the best GCPS armour.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Spray guns",
+  "slug": "spray-guns",
+  "kind": "weapon",
+  "aliases": [
+   "Spray guns",
+   "spray guns",
+   "Chem-thrower",
+   "chem-throwers"
+  ],
+  "text": "Veer-myn weapons that spray a corrosive, foul-smelling chemical brew mixed to each nest's recipe and scented to mark the nest. Chem-throwers lob packets of it. ETCU tests found industrial acids and unknown reactive compounds able to burn through armourweave.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Heat hammers",
+  "slug": "heat-hammers",
+  "kind": "weapon",
+  "aliases": [
+   "heat hammers",
+   "Heat hammers"
+  ],
+  "text": "Forge Guard hammers with a pyrrhic core that melts whatever they strike.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Dragon's Breath",
+  "slug": "dragon-s-breath",
+  "kind": "weapon",
+  "aliases": [
+   "Dragon's Breath",
+   "Dragon’s Breath"
+  ],
+  "text": "Forge Father flamer carried by Steel Warriors.",
+  "ew": null,
+  "dz": null
+ },
+ {
+  "title": "Mantlebuster missiles",
+  "slug": "mantlebuster-missiles",
+  "kind": "weapon",
+  "aliases": [
+   "mantlebuster"
+  ],
+  "text": "200-megaton orbit-to-surface missiles carried by Enforcer Wyvern cruisers.",
   "ew": null,
   "dz": null
  }

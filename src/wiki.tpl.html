@@ -197,19 +197,20 @@ const KINDS = [["person", "People", "Person"], ["place", "Places", "Place"], ["s
 const KIND_LABEL = Object.fromEntries([["faction", "Faction"], ["lore", "Lore"], ["game", "Game"]].concat(KINDS.map(k => [k[0], k[2]])));
 const byTitle = (x, y) => x.title.localeCompare(y.title);
 const NAV = [
-  {label: "Games", items: ["Warpath", "Epic Warpath", "Deadzone", "Firefight", "Star Saga", "DreadBall"]},
-  {label: "Factions", items: ARTICLES.filter(a => a.kind === "faction").map(a => a.title)},
-  {label: "Lore", items: ARTICLES.filter(a => a.kind === "lore").map(a => a.title)},
+  {label: "Games", fold: true, kind: "game", items: ["Warpath", "Epic Warpath", "Deadzone", "Firefight", "Star Saga", "DreadBall"]},
+  {label: "Factions", fold: true, kind: "faction", items: ARTICLES.filter(a => a.kind === "faction").map(a => a.title)},
+  {label: "Lore", fold: true, kind: "lore", items: ARTICLES.filter(a => a.kind === "lore").map(a => a.title)},
 ].concat(KINDS.map(([k, label]) => ({label, fold: true, kind: k, items: ARTICLES.filter(a => a.kind === k).sort(byTitle).map(a => a.title)})).filter(g => g.items.length));
 const BY_SLUG = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
 const TITLE_SLUG = Object.fromEntries(ARTICLES.map(a => [a.title, a.slug]));
 
+const NAV_OPEN = new Set();
 function navHtml(cur) {
   const link = t => { const s = TITLE_SLUG[t] || slugOf(t); return `<a href="#${s}" class="${s === cur ? "on" : ""}" data-t="${esc(t.toLowerCase())}">${esc(t)}</a>`; };
   const curKind = (BY_SLUG[cur] || {}).kind;
   const open = !!$("#q") && $("#q").value.trim().length > 0;
   return NAV.map(g => g.fold
-    ? `<details${open || curKind === g.kind || cur === "list-" + g.kind ? " open" : ""}><summary>${esc(g.label)} (${g.items.length})</summary>${g.items.map(link).join("")}</details>`
+    ? `<details data-g="${esc(g.label)}"${open || NAV_OPEN.has(g.label) || curKind === g.kind || g.items.some(t => (TITLE_SLUG[t] || slugOf(t)) === cur) || cur === "list-" + g.kind ? " open" : ""}><summary>${esc(g.label)} (${g.items.length})</summary>${g.items.map(link).join("")}</details>`
     : `<h5>${esc(g.label)}</h5>` + g.items.map(link).join("")).join("");
 }
 function homeHtml() {
@@ -347,6 +348,7 @@ function render() {
   window.scrollTo(0, 0);
   applyPending();
 }
+$("#index").addEventListener("click", e => { const sm = e.target.closest("summary"); if (!sm) return; const d = sm.parentElement; if (d.open) NAV_OPEN.delete(d.dataset.g); else NAV_OPEN.add(d.dataset.g); });
 $("#menuBtn").onclick = () => {
   const open = $("#index").classList.toggle("open");
   $("#menuBtn").setAttribute("aria-expanded", String(open));
@@ -430,6 +432,7 @@ $("#q").addEventListener("input", e => {
   const raw = e.target.value.trim();
   const q = raw.toLowerCase();
   document.querySelectorAll("#index a").forEach(x => { x.hidden = !!q && !x.dataset.t.includes(q); });
+  if (q) document.querySelectorAll("#index details").forEach(d => { d.open = [...d.querySelectorAll("a")].some(x => !x.hidden); });
   if (q.length >= 2) { $("#article").innerHTML = searchHtml(raw); document.title = "Search · Warpath Wiki"; }
   else if (!q) render();
 });
