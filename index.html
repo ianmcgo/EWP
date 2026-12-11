@@ -87,6 +87,9 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-addcard{cursor:default}
 .dz-addcard .dz-btn{align-self:flex-start;margin-top:4px}
 .dz-note{color:var(--muted);margin:0 0 14px;font-size:14px}
+.dz-body{padding:12px 14px}
+.dz-body .side-sec{padding:12px 0 0;border-bottom:0}
+.ph .cpts{font-family:var(--head);font-weight:700;color:var(--fac)}
 .dz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .dz-card{display:flex;flex-direction:column;gap:4px;text-align:left;padding:12px;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--text);cursor:pointer;font:inherit}
 .dz-card b{font-size:16px}
@@ -617,14 +620,14 @@ a.tbtn{text-decoration:none;display:inline-flex;align-items:center;color:inherit
     <section class="col" data-tab="info" id="colInfo"></section>
   </main>
   <footer>
-    <span class="ver-foot">v1.2 · 11 Dec 2026 00:34 UTC</span><br>
+    <span class="ver-foot">v1.3 · 11 Dec 2026 00:46 UTC</span><br>
     Created by Ian McGonigal · <a href="https://ianmcgo.github.io/website/" target="_blank" rel="noopener">Website</a> · <a href="https://www.patreon.com/cw/ianmcg" target="_blank" rel="noopener">Patreon</a><br>
     <a href="https://www.manticgames.com/wp-content/uploads/2025/07/MGEWM101-Epic-Warpath-Rulebook-EN.pdf" target="_blank" rel="noopener">Rulebook PDF</a> · <a href="https://www.manticgames.com/epic-warpath/getting-started/latest-faq-errata/" target="_blank" rel="noopener">FAQ &amp; Errata</a> · <a href="https://companion.manticgames.com/epic-warpath-rules/" target="_blank" rel="noopener">Free online rules</a><br>
     Unofficial fan tool. Epic Warpath and all related content © Mantic Games. Data from the Epic Warpath Rulebook (1st Edition).
   </footer>
   <nav class="tabs" id="tabs">
-    <button data-t="list" class="on">Army</button>
-    <button data-t="add">Add</button>
+    <button data-t="list" class="on">Units</button>
+    <button data-t="add">Add Units</button>
     <button data-t="info">Summary</button>
     <button data-dice>Dice</button>
     <button data-rules>Rules</button>
@@ -659,7 +662,7 @@ let lists = [];
 let cur = null;
 let activeCompany = 0;
 let openCards = new Set();
-const APP_VERSION = "v1.2 · 11 Dec 2026 00:34 UTC";
+const APP_VERSION = "v1.3 · 11 Dec 2026 00:46 UTC";
 let pickerQuery = "";
 let tab = "list";
 
@@ -817,7 +820,7 @@ function dzCatalogueHtml(fid) {
     const variants = g.items.map((i, k) => `<div class="dz-variant"${k ? " hidden" : ""} data-variant="${i}">${dzUnitHtml(cat[i])}</div>`).join("");
     return `<details class="dz-fold dz-addunit">${head}<label class="dz-field">Loadout <select class="dz-input" data-loadout>${opts}</select></label>${variants}${dzAddBtn(dzCurList(), cat, g.items[0])}</details>`;
   };
-  return `<h3 class="dz-h3">Add units</h3>${groups.map(row).join("")}`;
+  return groups.map(row).join("");
 }
 
 function dzCheck(units) {
@@ -898,13 +901,13 @@ function dzListPage(l) {
   const probs = dzCheck(l.units);
   const unset = l.units.filter(u => !u.type).length;
   const src = l.source !== null && l.source !== undefined ? ` · copied from ${esc(DZ_TEAMS[l.source].name)}` : "";
-  return `<button class="dz-back" data-back>‹ Back</button>
+  return `<div class="panel"><div class="ph"><h2>Units</h2><span class="cpts">${pts} / ${lim} pts</span></div><div class="dz-body">
     <p class="dz-note">${esc(dzFacName(l.faction || null))}${src}</p>
     <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${vp} VP, ${l.units.length} units</p>
     ${probs.length ? `<div class="dz-over"><b>List invalid!</b>${probs.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
     ${unset ? `<p class="dz-note">${unset} unit(s) have no type in the data, so composition is not checked for them.</p>` : ""}
-    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i, dzVariantsOf(l.faction, u))).join("") : `<p class="dz-note">No units yet. Use the Add tab to add units, or copy a pre-constructed team.</p>`}
-    <div class="dz-actions"><button class="dz-btn danger" data-dellist="${esc(l.id)}">Delete list</button></div>`;
+    ${l.units.length ? l.units.map((u, i) => dzUnitHtml(u, i, dzVariantsOf(l.faction, u))).join("") : `<p class="dz-note">No units yet. ${tab === "list" && window.innerWidth <= 900 ? `<br><br><button class="tbtn primary" data-goadd>Add units</button>` : "Pick units from the Add Units list on the right, or copy a pre-constructed team."}</p>`}
+    <div class="dz-actions"><button class="dz-btn danger" data-dellist="${esc(l.id)}">Delete list</button></div></div></div>`;
 }
 
 function renderTeams() {
@@ -914,16 +917,16 @@ function renderTeams() {
   if (!l) tab = "list";
   $("#listName").disabled = !l;
   $("#listName").value = l ? l.name : "";
-  $("#tabs [data-t=\"list\"]").innerHTML = l ? `Army<small>${dzSum(l.units, "pts")} / ${dzLimitOf(l)}</small>` : "Army";
+  $("#tabs [data-t=\"list\"]").innerHTML = l ? `Units<small>${dzSum(l.units, "pts")} / ${dzLimitOf(l)}</small>` : "Units";
   $("#bar").innerHTML = l ? dzBarHtml(l) : "";
-  $("#colAdd").innerHTML = l ? `<div class="dz-wrap">${dzCatalogueHtml(l.faction || null)}</div>` : "";
-  $("#colInfo").innerHTML = l ? `<div class="dz-wrap">${dzSummaryHtml(l)}</div>` : "";
+  $("#colAdd").innerHTML = l ? `<div class="panel picker"><div class="ph"><h2>Add Units</h2></div><div class="dz-body">${dzCatalogueHtml(l.faction || null)}</div></div>` : "";
+  $("#colInfo").innerHTML = l ? `<div class="panel"><div class="ph"><h2>Summary</h2></div><div class="dz-body">${dzSummaryHtml(l)}</div></div>` : "";
   let h;
   if (n.screen === "faction") h = dzFactionPage(n.fac);
   else if (n.screen === "team") h = dzTeamPage(n.team);
   else if (l) h = dzListPage(l);
   else h = dzHome();
-  $("#colList").innerHTML = `<div class="dz-wrap">${h}</div>`;
+  $("#colList").innerHTML = l && n.screen === "list" ? h : `<div class="dz-wrap">${h}</div>`;
   document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
   document.querySelectorAll("#tabs button[data-t]").forEach(b => b.classList.toggle("on", b.dataset.t === tab));
 }
@@ -1053,6 +1056,7 @@ document.querySelector("main").addEventListener("click", e => {
     if (dzNav.screen === "faction") return dzGo(dzHomeNav());
     return dzGo(dzNav.fac ? dzFacNav(dzNav.fac) : dzHomeNav());
   }
+  if (hit("data-goadd")) { tab = "add"; renderTeams(); window.scrollTo(0, 0); return; }
   if (hit("data-newlist")) return dzNewListDialog();
   if ((x = hit("data-copyteam"))) {
     const i = +x.dataset.copyteam, t = DZ_TEAMS[i];
@@ -1290,7 +1294,7 @@ function render() {
   renderInfo();
   document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t === tab));
-  document.querySelector('#tabs [data-t="list"]').innerHTML = `Army<small>${totalPts()} / ${cur.limit}</small>`;
+  document.querySelector('#tabs [data-t="list"]').innerHTML = `Units<small>${totalPts()} / ${cur.limit}</small>`;
 }
 
 function renderBar() {
