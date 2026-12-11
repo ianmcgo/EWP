@@ -52,6 +52,8 @@ print(out, len(html), 'bytes')
 # One combined wiki page, built from the articles and the army data.
 wiki = open(os.path.join(base_dir, 'wiki.tpl.html'), encoding='utf-8').read()
 articles = json.load(open(os.path.join(base_dir, 'wiki_articles.json'), encoding='utf-8'))
+entities = json.load(open(os.path.join(base_dir, 'wiki_entities.json'), encoding='utf-8'))
+articles = articles + entities
 def js(v):
     return json.dumps(v, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 wiki = wiki.replace('__DATA__', js(data))
