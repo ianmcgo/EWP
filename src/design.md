@@ -43,3 +43,12 @@
 - Faction, list and team cards carry the class dz-fac and --c set to their faction color (colored name and left border). The New list dialog's faction buttons use the same --c.
 - dzGo stores the id of any list it opens under localStorage ewp_dz_current_v1. dzResumeNav returns that list's nav, or Home when no stored list exists (none yet, or it was deleted). It runs at start-up and when the game selector switches to Deadzone, so Deadzone opens to the last opened list the way Epic Warpath does.
 - Printouts are unchanged and use no faction color.
+
+## Deadzone list page layout (v1.3, phase 1 of matching Epic Warpath)
+
+- The open list uses the same .panel and .ph heading markup as Epic Warpath: "Units" (with points in the heading) in #colList, "Add Units" (.panel.picker, sticky heading) in #colAdd and "Summary" in #colInfo. Panel content sits in .dz-body. Home, faction and team pages still use .dz-wrap.
+- The main grid is shared, so the open list shows 2 columns below 1360px (Summary drops under Units) and 3 columns from 1360px, the same as Epic Warpath. Phones show one column chosen by the bottom tabs.
+- The list page has no Back button. Faction and team pages keep theirs. Other lists are reached through My Lists.
+- Bottom tabs for both games read Units (with points), Add Units, Summary, Dice, Rules. The empty list shows an "Add units" button on phones (data-goadd) that opens the Add Units tab, like Epic Warpath's empty company.
+- Deadzone Summary keeps its own content (type counts, composition issues, keywords); Epic Warpath's stat tiles, stratagems and Command Dice have no Deadzone equivalent.
+- Phase 2 (not built yet): Add Units entries become picture and name cards that expand for details. Phase 3: polish and print check.
