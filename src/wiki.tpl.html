@@ -132,6 +132,8 @@ function prose(text) {
   return String(text || "").split(/\n\n+/).map(p => {
     if (p.startsWith("### ")) return `<h4>${inline(p.slice(4))}</h4>`;
     if (p.startsWith("## ")) return `<h3>${inline(p.slice(3))}</h3>`;
+    const ls = p.split("\n");
+    if (ls.some(l => l.startsWith("- "))) return ls.map(l => l.startsWith("- ") ? "" : `<p>${inline(l)}</p>`).join("") + `<ul>${ls.filter(l => l.startsWith("- ")).map(l => `<li>${inline(l.slice(2))}</li>`).join("")}</ul>`;
     return `<p>${inline(p)}</p>`;
   }).join("");
 }
@@ -232,11 +234,17 @@ function homeHtml() {
     <h2>Encyclopedia</h2><div class="grid">${KINDS.map(([k, label]) => { const n = ARTICLES.filter(a => a.kind === k).length; return n ? `<a class="card" href="#list-${k}"><b>${esc(label)}</b><small>${n} pages</small></a>` : ""; }).join("")}</div>
     <p class="credit">${esc(CREDIT)}</p>`;
 }
+function miniList() {
+  const fac = (id, n) => { const art = ARTICLES.find(x => x.ew === id || x.dz === id); return art ? `<a class="wl" href="#${art.slug}">${esc(n)}</a>` : esc(n); };
+  const ew = DATA.factions.map(f => `<h4>${fac(f.id, f.n)} (${f.units.length})</h4><p>${f.units.map(u => esc(u.n)).join(", ")}</p>`).join("");
+  const dz = Object.entries(DZ.catalogue || {}).map(([id, list]) => { const names = [...new Set(list.map(u => u.name.split(" (")[0]))]; return `<h4>${fac(id, DZ_NAME[id] || id)} (${names.length})</h4><p>${names.map(esc).join(", ")}</p>`; }).join("");
+  return `<h3>Epic Warpath</h3>${ew}<h3>Deadzone</h3>${dz}`;
+}
 function articleHtml(a) {
   const kind = KIND_LABEL[a.kind] || "Game";
   const ent = KINDS.some(k => k[0] === a.kind);
   const body = a.text && a.text.trim() ? linkify(prose(a.text), a.slug) : ent ? `<p>${esc(autoIntro(a))}</p>` : `<p class="empty">No lore text yet.</p>`;
-  const extra = a.kind === "faction" ? factionSections(a) : ent ? entitySections(a) : gameSections(a);
+  const extra = (a.kind === "faction" ? factionSections(a) : ent ? entitySections(a) : gameSections(a)) + (a.slug === "miniatures" ? miniList() : "");
   return `<h1>${esc(a.title)}</h1><div class="kind">${kind}</div>${body}${extra}<p class="srcs"><b>Sources:</b> ${esc((a.src || []).join("; "))}</p><p class="credit">${esc(CREDIT)}</p>`;
 }
 const EW_UNIT = {};

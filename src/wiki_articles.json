@@ -372,5 +372,33 @@
   "aliases": [
    "Politics"
   ]
+ },
+ {
+  "title": "Miniatures",
+  "slug": "miniatures",
+  "kind": "topic",
+  "game": null,
+  "ew": null,
+  "dz": null,
+  "text": "A running list of the miniatures in each Warpath-universe game, built straight from the army data in this portal. It grows by itself whenever units are added to a game's army builder, so it always matches the builder.\n\nWhat it covers and what it does not:\n\n- Epic Warpath and Deadzone are listed below by faction, one entry per unit or model type.\n- Firefight uses the same Warpath miniature range as Epic Warpath's factions at 28mm scale. It will be listed once Firefight army building is added to the portal.\n- DreadBall teams and Star Saga sets are not in the builder yet, so they are not listed.\n- This is not Mantic's store catalogue. Multi-model boxes, starter sets, bundles and scenery are not listed, and a few store items may be missing. The Mantic store could not be read from this build environment.",
+  "src": [
+   "Epic Warpath army data",
+   "Deadzone army data and rules"
+  ],
+  "aliases": []
+ },
+ {
+  "title": "Books",
+  "slug": "books",
+  "kind": "topic",
+  "game": null,
+  "ew": null,
+  "dz": null,
+  "text": "Rulebooks, sourcebooks and campaign books for each Warpath-universe game. Editions are listed oldest first. This list was put together from Mantic's book pages as they appear in web search and from general knowledge, not from Mantic's full catalogue, so it may be incomplete. Entries marked (unchecked) could not be confirmed.\n\n## Warpath universe (all games)\n\n- Warpath Universe Sourcebook: background for every faction, the history of the GCPS, the Mandrake Rebellion and the McKinley drive. Most of this wiki's lore comes from it.\n\n## Warpath\n\n- Warpath Rulebook (2018 relaunch, mass battle rules with force lists).\n- Warpath Rulebook Collection (rulebook with the sourcebook material).\n- Command Protocols (Warpath rulebook and expansion).\n- Earlier: Warpath first edition beta rules, released free online around 2013 (unchecked).\n\n## Firefight\n\n- Warpath: Firefight (first edition, released with the 2018 Warpath relaunch).\n- Firefight Second Edition Rulebook (2021) (unchecked).\n\n## Epic Warpath\n\n- Epic Warpath rules, released with the Epic Warpath two-player starter and in Mantic's online rules (unchecked as a separate printed book).\n\n## Deadzone\n\n- Deadzone (first edition rulebook, 2013).\n- Deadzone: Infestation (expansion, 2014) (unchecked).\n- Deadzone Second Edition rulebook (2015) (unchecked).\n- Deadzone: Nexus Psi campaign book.\n- Deadzone: Rulebook and Force Lists (second edition).\n- Deadzone 3.0 Rulebook pack (third edition rulebook and counters, 2021).\n- Deadzone: Outbreak (third edition expansion) (unchecked as a separate book).\n\n## DreadBall\n\n- DreadBall: The Futuristic Sports Game (first edition rulebook, 2012).\n- DreadBall Season books 1 to 6 (new teams and rules, one per season) (unchecked count).\n- DreadBall Xtreme (spin-off game, 2014).\n- DreadBall Second Edition (2017).\n\n## Star Saga\n\n- Star Saga: The Eden Uprising (core box with rule and mission books, 2017).\n- Star Saga: Recon Missions (expansion) (unchecked).",
+  "src": [
+   "Mantic Games book pages (via web search titles)",
+   "General knowledge of Mantic releases"
+  ],
+  "aliases": []
  }
 ]
