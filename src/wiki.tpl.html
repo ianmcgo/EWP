@@ -41,6 +41,9 @@ nav.index a{display:block;padding:4px 8px;border-radius:5px;color:var(--text);te
 nav.index a:hover{background:var(--panel2)}
 nav.index a.on{background:var(--panel2);color:var(--accent);font-weight:600}
 nav.index a[hidden]{display:none}
+nav.index details summary{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-size:.8rem;margin:16px 0 6px;cursor:pointer}
+a.wl{color:var(--link);text-decoration:underline dotted;text-underline-offset:2px}
+.mention{columns:2 200px;padding-left:18px}
 main{min-width:0}
 article h1{font-family:var(--head);font-size:2.2rem;margin:0 0 4px;line-height:1.1}
 article .kind{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-size:.8rem;margin-bottom:12px}
@@ -128,8 +131,8 @@ function ruleList(items) {
 }
 function ewUnitsTable(f) {
   if (!f.units.length) return `<p class="empty">No units.</p>`;
-  return `<div class="tablewrap"><table><thead><tr><th>Unit</th><th>Type</th><th>Pts</th><th>VP</th></tr></thead><tbody>${
-    f.units.map(u => `<tr><td>${esc(u.name)}</td><td>${esc(u.type || "")}</td><td class="num">${esc(u.pts ?? "")}</td><td class="num">${esc(u.vp ?? "")}</td></tr>`).join("")
+  return `<div class="tablewrap"><table><thead><tr><th>Unit</th><th>Type</th><th>Pts</th><th>Size</th></tr></thead><tbody>${
+    f.units.map(u => `<tr><td>${linkTo(u.n)}</td><td>${esc(u.t || "")}</td><td class="num">${esc(u.p ?? "")}</td><td class="num">${esc(u.b ?? "")}</td></tr>`).join("")
   }</tbody></table></div>`;
 }
 function dzUnitsTable(fid) {
@@ -182,20 +185,24 @@ function gameSections(a) {
   return "";
 }
 
+const KINDS = [["person", "People", "Person"], ["place", "Places", "Place"], ["species", "Species", "Species"], ["event", "History", "Historical event"], ["vehicle", "Vehicles", "Vehicle"], ["weapon", "Weapons", "Weapon"]];
+const KIND_LABEL = Object.fromEntries([["faction", "Faction"], ["lore", "Lore"], ["game", "Game"]].concat(KINDS.map(k => [k[0], k[2]])));
+const byTitle = (x, y) => x.title.localeCompare(y.title);
 const NAV = [
   {label: "Games", items: ["Warpath", "Epic Warpath", "Deadzone", "Firefight", "Star Saga", "DreadBall"]},
   {label: "Factions", items: ARTICLES.filter(a => a.kind === "faction").map(a => a.title)},
   {label: "Lore", items: ARTICLES.filter(a => a.kind === "lore").map(a => a.title)},
-];
+].concat(KINDS.map(([k, label]) => ({label, fold: true, kind: k, items: ARTICLES.filter(a => a.kind === k).sort(byTitle).map(a => a.title)})).filter(g => g.items.length));
 const BY_SLUG = Object.fromEntries(ARTICLES.map(a => [a.slug, a]));
 const TITLE_SLUG = Object.fromEntries(ARTICLES.map(a => [a.title, a.slug]));
 
 function navHtml(cur) {
-  const groups = NAV.map(g => `<h5>${esc(g.label)}</h5>` + g.items.map(t => {
-    const s = TITLE_SLUG[t] || slugOf(t);
-    return `<a href="#${s}" class="${s === cur ? "on" : ""}" data-t="${esc(t.toLowerCase())}">${esc(t)}</a>`;
-  }).join("")).join("");
-  return groups;
+  const link = t => { const s = TITLE_SLUG[t] || slugOf(t); return `<a href="#${s}" class="${s === cur ? "on" : ""}" data-t="${esc(t.toLowerCase())}">${esc(t)}</a>`; };
+  const curKind = (BY_SLUG[cur] || {}).kind;
+  const open = !!$("#q") && $("#q").value.trim().length > 0;
+  return NAV.map(g => g.fold
+    ? `<details${open || curKind === g.kind || cur === "list-" + g.kind ? " open" : ""}><summary>${esc(g.label)} (${g.items.length})</summary>${g.items.map(link).join("")}</details>`
+    : `<h5>${esc(g.label)}</h5>` + g.items.map(link).join("")).join("");
 }
 function homeHtml() {
   const ew = DATA.factions.reduce((n, f) => n + f.units.length, 0);
@@ -212,13 +219,104 @@ function homeHtml() {
     </div>
     <h2>Factions</h2><div class="grid">${ARTICLES.filter(a => a.kind === "faction").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b><small>${a.ew || a.dz ? "Army data available" : "Lore only"}</small></a>`).join("")}</div>
     <h2>Lore</h2><div class="grid">${ARTICLES.filter(a => a.kind === "lore").map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b></a>`).join("")}</div>
+    <h2>Encyclopedia</h2><div class="grid">${KINDS.map(([k, label]) => { const n = ARTICLES.filter(a => a.kind === k).length; return n ? `<a class="card" href="#list-${k}"><b>${esc(label)}</b><small>${n} pages</small></a>` : ""; }).join("")}</div>
     <p class="credit">${esc(CREDIT)}</p>`;
 }
 function articleHtml(a) {
-  const kind = a.kind === "faction" ? "Faction" : a.kind === "lore" ? "Lore" : "Game";
-  const body = a.text && a.text.trim() ? prose(a.text) : `<p class="empty">No lore text yet.</p>`;
-  const extra = a.kind === "faction" ? factionSections(a) : gameSections(a);
+  const kind = KIND_LABEL[a.kind] || "Game";
+  const ent = KINDS.some(k => k[0] === a.kind);
+  const body = a.text && a.text.trim() ? linkify(prose(a.text), a.slug) : ent ? `<p>${esc(autoIntro(a))}</p>` : `<p class="empty">No lore text yet.</p>`;
+  const extra = a.kind === "faction" ? factionSections(a) : ent ? entitySections(a) : gameSections(a);
   return `<h1>${esc(a.title)}</h1><div class="kind">${kind}</div>${body}${extra}<p class="credit">${esc(CREDIT)}</p>`;
+}
+const EW_UNIT = {};
+DATA.factions.forEach(f => f.units.forEach(u => { (EW_UNIT[u.n] = EW_UNIT[u.n] || []).push({f, u}); }));
+const WEAP = {};
+DATA.factions.forEach(f => f.units.forEach(u => u.w.forEach(([g, nm, r, ad, k]) => {
+  const n = nm.replace(/\s*\(.*?\)/g, "").trim();
+  if (n) (WEAP[n] = WEAP[n] || []).push({game: "Epic Warpath", fac: f.n, unit: u.n, r: r === "A" ? "Assault" : r + '"', st: "AD " + ad, k: k || "-"});
+})));
+Object.entries(DZ.catalogue || {}).forEach(([fid, list]) => {
+  const seen = new Set();
+  list.forEach(u => (u.weapons || []).forEach(w => {
+    const n = w.name.trim(), base = u.name.split(" (")[0], key = n + "|" + base + "|" + w.range + w.ap;
+    if (seen.has(key)) return;
+    seen.add(key);
+    (WEAP[n] = WEAP[n] || []).push({game: "Deadzone", fac: DZ_NAME[fid] || fid, unit: base, r: w.range, st: "AP " + (w.ap || "-"), k: w.keywords || "-"});
+  }));
+});
+const ENT = ARTICLES.filter(a => KINDS.some(k => k[0] === a.kind));
+const OWNED = new Set(ENT.flatMap(a => a.weapons || []));
+const LINKS = [];
+ARTICLES.forEach(a => {
+  const names = new Set(a.aliases || []);
+  if (a.kind === "faction" || a.kind === "lore" || (a.aliases && a.aliases.length)) names.add(a.title);
+  if ((a.kind === "faction" || a.kind === "lore") && a.title.startsWith("The ")) names.add(a.title.slice(4));
+  names.forEach(n => { if (n && n.length > 2) LINKS.push({n, slug: a.slug}); });
+});
+LINKS.sort((x, y) => y.n.length - x.n.length);
+const LINK_RE = LINKS.length ? new RegExp("(?<![\\w’'-])(" + LINKS.map(l => esc(l.n).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(?![\\w’'-])", "g") : null;
+const LINK_OF = Object.fromEntries(LINKS.map(l => [esc(l.n), l.slug]));
+function linkify(html, self) {
+  if (!LINK_RE) return html;
+  const done = new Set([self]);
+  let skip = 0;
+  return html.split(/(<[^>]+>)/).map(part => {
+    if (part.startsWith("<")) { if (/^<h\d/.test(part)) skip = 1; else if (/^<\/h\d/.test(part)) skip = 0; return part; }
+    return skip ? part : part.replace(LINK_RE, m => {
+    const s = LINK_OF[m];
+    if (!s || done.has(s)) return m;
+    done.add(s);
+    return `<a class="wl" href="#${s}">${m}</a>`;
+  });
+  }).join("");
+}
+function linkTo(name) {
+  const hit = LINKS.find(l => l.n === name);
+  return hit ? `<a class="wl" href="#${hit.slug}">${esc(name)}</a>` : esc(name);
+}
+function mentionsOf(a) {
+  const names = [a.title].concat(a.aliases || []).filter(n => n.length > 2);
+  if (!names.length) return [];
+  const re = new RegExp("(?<![\\w’'-])(" + names.map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(?![\\w’'-])");
+  return ARTICLES.filter(x => x.slug !== a.slug && x.text && re.test(x.text)).sort(byTitle);
+}
+function autoIntro(a) {
+  if (a.units && a.units.length) {
+    const facs = [...new Set(a.units.flatMap(n => (EW_UNIT[n] || []).map(x => x.f.n)))];
+    const what = a.kind === "species" ? "creature" : "vehicle";
+    return `${a.title} is a ${what} fielded by ${facs.length > 1 ? facs.slice(0, -1).join(", ") + " and " + facs[facs.length - 1] : facs[0] || "several factions"} in Epic Warpath. There is no background text for it yet, so this page shows its game data.`;
+  }
+  if (a.weapons) return `${a.title} covers ${a.weapons.length} weapon${a.weapons.length === 1 ? "" : "s"} from the army data. The table shows each one's stats and who carries it.`;
+  return "";
+}
+function weaponRows(names) {
+  return names.flatMap(n => (WEAP[n] || []).map(x => `<tr><td>${esc(n)}</td><td>${esc(x.game)}</td><td>${linkTo(x.unit)} <small class="muted">${esc(x.fac)}</small></td><td class="num">${esc(x.r)}</td><td class="num">${esc(x.st)}</td><td>${esc(x.k)}</td></tr>`)).join("");
+}
+function entitySections(a) {
+  let h = "";
+  if (a.units && a.units.length) {
+    const rows = a.units.flatMap(n => (EW_UNIT[n] || []).map(({f, u}) => `<tr><td>${esc(u.n)}</td><td>${linkTo(f.n === "Plague" ? "The Plague" : f.n === "Nameless" ? "The Nameless" : f.n)}</td><td>${esc(u.t)}</td><td class="num">${esc(u.p)}</td><td class="num">${esc(u.s.join(" / "))}</td></tr>`)).join("");
+    if (rows) h += `<h2>Epic Warpath</h2><div class="tablewrap"><table><thead><tr><th>Unit</th><th>Faction</th><th>Type</th><th>Pts</th><th>SP / SH / AS / AR / SV</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    const wn = [...new Set(a.units.flatMap(n => (EW_UNIT[n] || []).flatMap(({u}) => u.w.map(w => w[1]))))];
+    if (wn.length) h += `<h3>Weapons</h3><p>${wn.map(w => linkTo(w.replace(/\s*\(.*?\)/g, "").trim())).join(", ")}</p>`;
+  }
+  if (a.weapons) {
+    const rows = weaponRows(a.weapons);
+    if (rows) h += `<h2>Stats and carriers</h2><div class="tablewrap"><table><thead><tr><th>Weapon</th><th>Game</th><th>Carried by</th><th>Range</th><th>AD / AP</th><th>Keywords</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+  if (a.index) {
+    const names = Object.keys(WEAP).filter(n => !OWNED.has(n)).sort();
+    h += `<h2>All other weapons (${names.length})</h2><div class="tablewrap"><table><thead><tr><th>Weapon</th><th>Game</th><th>Carried by</th><th>Range</th><th>AD / AP</th><th>Keywords</th></tr></thead><tbody>${weaponRows(names)}</tbody></table></div>`;
+  }
+  const m = mentionsOf(a);
+  if (m.length) h += `<h2>Mentioned in</h2><ul class="mention">${m.map(x => `<li><a href="#${x.slug}">${esc(x.title)}</a></li>`).join("")}</ul>`;
+  return h;
+}
+function listHtml(k) {
+  const [, label] = KINDS.find(x => x[0] === k);
+  const items = ARTICLES.filter(a => a.kind === k).sort(byTitle);
+  return `<h1>${esc(label)}</h1><div class="kind">Encyclopedia</div><div class="grid">${items.map(a => `<a class="card" href="#${a.slug}"><b>${esc(a.title)}</b></a>`).join("")}</div><p class="credit">${esc(CREDIT)}</p>`;
 }
 function gameOnlyArticle(title) {
   return {title, slug: slugOf(title), kind: "game", text: "", ew: null, dz: null};
@@ -231,6 +329,7 @@ function render() {
     a = BY_SLUG[slugOf(map[raw])] || gameOnlyArticle(map[raw]);
   }
   if (!raw) { $("#article").innerHTML = homeHtml(); $("#index").innerHTML = navHtml(""); document.title = "Warpath Wiki"; window.scrollTo(0, 0); return; }
+  if (!a && raw.startsWith("list-") && KINDS.some(k => "list-" + k[0] === raw)) { $("#article").innerHTML = listHtml(raw.slice(5)); $("#index").innerHTML = navHtml(raw); document.title = "Warpath Wiki"; window.scrollTo(0, 0); return; }
   if (!a) { $("#article").innerHTML = `<h1>Not found</h1><p>There is no wiki article called “${esc(raw)}”.</p><p><a href="#">Back to the wiki home</a></p>`; $("#index").innerHTML = navHtml(""); return; }
   $("#article").innerHTML = articleHtml(a);
   $("#index").innerHTML = navHtml(a.slug);
@@ -261,6 +360,8 @@ function buildIndex() {
       if (f.rules && f.rules.length) add(a, "Epic Warpath faction rules", f.rules.map(([n, t]) => n + ": " + clean(t)).join(". "));
       if (f.units.length) add(a, "Epic Warpath units", f.units.map(u => u.name).join(", "));
     }
+    if (a.units && a.units.length) add(a, "Units", a.units.join(", "));
+    if (a.weapons && a.weapons.length) add(a, "Weapons", a.weapons.join(", "));
     if (a.dz && (DZ.catalogue || {})[a.dz]) add(a, "Deadzone units", [...new Set(DZ.catalogue[a.dz].map(u => u.name.split(" (")[0]))].join(", "));
   });
   return out;
