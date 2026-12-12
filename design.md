@@ -252,3 +252,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.19 (11 Dec 2026): Religion and Politics pages in a new Overviews group (see Wiki).
 - v1.20 (11 Dec 2026): Miniatures and Books pages in Overviews, bullet lists in wiki text (see Wiki).
 - v1.21 (12 Dec 2026): Firefight rules intro lore in the wiki, Firefight Missions rules, and the Firefight list builder (see src/design.md, Firefight).
+- v1.22 (12 Dec 2026): Firefight Asterian units from Ian's saved Mantic Companion page, with model and weapon options; Firefight faction list matches the Companion (see src/design.md, Firefight units).

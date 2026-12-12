@@ -117,6 +117,14 @@ main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(330px,1fr);gap:1
 .dz-wp{width:100%;border-collapse:collapse;font-size:13px}
 .dz-wp th,.dz-wp td{border-top:1px solid var(--line2);padding:4px 6px;text-align:left;vertical-align:top}
 @media (max-width:600px){.dz-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.dz-stats.ff-stats{grid-template-columns:repeat(9,minmax(0,1fr))}
+.ff-wpwrap{overflow-x:auto}
+.ff-wp td.ff-comp{min-width:120px}
+.ff-wp td.ff-comp select{margin-top:4px;padding:4px;font-size:12px}
+.ff-opt{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+.ff-x{color:var(--muted);font-size:12px}
+.ff-wp tr.ff-off td{opacity:.45}
+@media (max-width:600px){.dz-stats.ff-stats{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .app.nogame .listname,.app.nogame #btnLists,.app.nogame #btnExport,.app.nogame #btnShare,.app.nogame #btnPrint,.app.nogame #bar,.app.nogame [data-t]{display:none!important}
 .app.dz-nolist #bar,.app.dz-nolist #tabs [data-t="add"],.app.dz-nolist #tabs [data-t="info"]{display:none!important}
 .app.norules #btnRules,.app.norules [data-rules]{display:none!important}
@@ -1185,8 +1193,32 @@ $("#bar").addEventListener("change", e => {
   if (l) { l.limit = +e.target.value; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
 });
 
-const FF_FACTIONS = [{id: "asterians", name: "Asterians"}, {id: "enforcers", name: "Enforcers"}, {id: "forge-fathers", name: "Forge Fathers"}, {id: "gcps", name: "GCPS"}, {id: "marauders", name: "Marauders"}, {id: "plague", name: "Plague"}, {id: "veer-myn", name: "Veer-myn"}];
-const ffFacColor = fid => FAC_COLORS[fid] || "#e0a63a";
+const FF_FACTIONS = [{id: "asterians", name: "Asterians"}, {id: "enforcers", name: "Enforcers"}, {id: "forge-fathers", name: "Forge Fathers"}, {id: "gcps", name: "GCPS"}, {id: "marauders", name: "Marauders"}, {id: "mazon-labs", name: "Mazon Labs"}, {id: "nameless", name: "Nameless"}, {id: "nightstalkers", name: "Nightstalkers"}, {id: "plague", name: "Plague"}, {id: "veer-myn", name: "Veer-myn"}];
+const ffFacColor = fid => FAC_COLORS[fid] || DZ_FAC_COLORS[fid] || "#e0a63a";
+const FF_UNITS = __FFUNITS__;
+const FF_STATS = ["SP", "SH", "AS", "AR", "HP", "NE", "HE", "BASE", "US"];
+const ffCat = fid => FF_UNITS[fid] || [];
+const ffBase = u => ffCat(u.fac).find(c => c.id === u.cid) || null;
+const ffCh = (u, i) => (u.sel && u.sel[i]) || {n: 0, u: 0, g: 0};
+const ffOpenAdd = new Set();
+function ffUnitCost(u) {
+  const b = ffBase(u);
+  if (!b) return u.pts || 0;
+  return b.comps.reduce((a, c, i) => { const ch = ffCh(u, i); return a + (c.extra && ch.n ? c.extra[ch.n - 1] : 0) + (c.up && ch.u ? c.up[ch.u - 1].p : 0) + (c.gup && ch.g ? c.gup.p[ch.g - 1] : 0); }, b.pts);
+}
+function ffModels(u) {
+  const b = ffBase(u);
+  if (!b) return 0;
+  return b.comps.reduce((a, c, i) => a + (c.drone ? 0 : (c.extraKind === "optional" ? ffCh(u, i).n : c.x + ffCh(u, i).n)), 0);
+}
+const ffUnitUS = u => { const b = ffBase(u); return b ? (+b.stats.US || 0) : 0; };
+const ffCountOf = (l, cid) => l.units.filter(u => u.cid === cid).length;
+function ffAddBlock(l, b) {
+  if (!l || !b) return "";
+  if (ffPts(l) + b.pts > ffLimitOf(l)) return `Over the ${ffLimitOf(l)} point limit`;
+  if (b.max && ffCountOf(l, b.id) >= b.max) return `Limited to ${b.max} per list`;
+  return "";
+}
 const ffFacName = id => (FF_FACTIONS.find(f => f.id === id) || {name: "Unassigned"}).name;
 const FF_TYPES = ["Command", "Troop", "Specialist", "Support"];
 const FF_TYPE_LABEL = {"Command": "Command", "Troop": "Troops", "Specialist": "Specialists", "Support": "Support"};
@@ -1199,8 +1231,8 @@ let ffLists = [];
 try { ffLists = JSON.parse(store(true, FF_LS) || "[]"); } catch (e) { ffLists = []; }
 const ffSaveLists = () => store(false, FF_LS, JSON.stringify(ffLists));
 const ffLimitOf = l => (l && l.limit) || FF_LIMIT;
-const ffPts = l => (l.units || []).reduce((a, u) => a + (u.pts || 0), 0);
-const ffUS = l => (l.units || []).reduce((a, u) => a + (u.us || 0), 0);
+const ffPts = l => (l.units || []).reduce((a, u) => a + ffUnitCost(u), 0);
+const ffUS = l => (l.units || []).reduce((a, u) => a + ffUnitUS(u), 0);
 const ffFindList = id => ffLists.find(l => l.id === id) || null;
 const ffListsOf = fid => ffLists.filter(l => fid === null || (l.faction || null) === fid);
 let ffNav = {screen: "home", fac: null, list: null};
@@ -1210,7 +1242,7 @@ const ffListNav = l => ({screen: "list", fac: l.faction || null, list: l.id});
 const ffResumeNav = () => { const l = ffFindList(store(true, FF_CUR)); return l ? ffListNav(l) : ffHomeNav(); };
 const ffCurList = () => ffNav.screen === "list" ? ffFindList(ffNav.list) : null;
 ffNav = ffResumeNav();
-const FF_NODATA = "Firefight unit profiles are not in the app yet. They come from the Force Lists book, which has not been added.";
+const ffNoData = fid => `${ffFacName(fid)} units are not in the app yet. Only Asterians have Firefight unit profiles so far.`;
 
 function ffGo(nav) { ffNav = nav; if (nav.screen === "list") store(false, FF_CUR, nav.list); renderFF(); window.scrollTo(0, 0); }
 
@@ -1236,29 +1268,75 @@ function ffFactionPage(fid) {
     <h3 class="dz-h3">My lists</h3>${ffListCards(fid)}`;
 }
 
+function ffOptSel(idx, i, kind, opts, val) {
+  return `<select class="dz-input" data-ffopt="${idx}:${i}:${kind}" aria-label="Options">${opts.map((t, k) => `<option value="${k}"${k === val ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>`;
+}
+function ffCompHtml(b, u, idx) {
+  const edit = idx !== undefined;
+  return b.comps.map((c, i) => {
+    const ch = ffCh(u || {}, i);
+    const n = c.extraKind === "optional" ? ch.n : c.x + ch.n;
+    const off = c.extraKind === "optional" && !ch.n;
+    const ws = c.up && ch.u ? c.up[ch.u - 1].w : c.w;
+    let ctl = "";
+    if (c.extra) ctl += edit ? ffOptSel(idx, i, "n", [c.extraKind === "optional" ? "Not selected" : "No additional models", ...c.extra.map((p, k) => `${c.extraKind === "optional" ? "x " : "+ "}${k + 1} (+${p} pts)`)], ch.n) : `<small class="ff-opt">${c.extraKind === "optional" ? "Optional, up to" : "Up to"} ${c.extra.length}${c.extraKind === "optional" ? "" : " more"}, +${c.extra[0]} pts each</small>`;
+    if (c.up) ctl += edit ? ffOptSel(idx, i, "u", ["Default loadout", ...c.up.map(o => `${o.n} (+${o.p} pts)`)], ch.u) : `<small class="ff-opt">Swap: ${c.up.map(o => `${esc(o.n)} +${o.p}`).join(", ")}</small>`;
+    if (c.gup) ctl += edit ? ffOptSel(idx, i, "g", ["Default loadout", ...c.gup.p.map((p, k) => `${k + 1} with ${c.gup.n} (+${p} pts)`)], ch.g) : `<small class="ff-opt">Up to ${c.gup.p.length} may take ${esc(c.gup.n)}, +${c.gup.p[0]} pts each</small>`;
+    const gw = c.gup && ch.g ? c.gup.w.map(w => ({...w, n: `${w.n} (${ch.g} models)`})) : [];
+    const rows = [...ws, ...gw];
+    const name = `<b>${esc(c.n)}</b>${n > 1 || c.extra ? ` <span class="ff-x">×${n}</span>` : ""}${ctl}`;
+    return rows.map((w, k) => `<tr class="${off ? "ff-off" : ""}">${k === 0 ? `<td rowspan="${rows.length}" class="ff-comp">${name}</td>` : ""}<td>${esc(w.n)}</td><td>${esc(w.r)}</td><td>${esc(w.d)}</td><td>${esc(w.ap)}</td><td>${esc(w.k)}</td></tr>`).join("");
+  }).join("");
+}
+function ffUnitHtml(b, u, idx) {
+  const rm = idx === undefined ? "" : `<button class="dz-btn small" data-ffrm="${idx}">Remove</button>`;
+  const cost = u ? ffUnitCost(u) : b.pts;
+  const models = u ? ` · ${ffModels(u)} model${ffModels(u) === 1 ? "" : "s"}` : "";
+  return `<article class="dz-unit"><header><h4>${esc(b.name)}</h4><span class="dz-pts">${esc(b.type)}${models}</span><span class="dz-pts">[${cost}${u ? "" : "+"}]</span>${rm}</header>
+    <div class="dz-stats ff-stats">${FF_STATS.map(k => `<div><b>${k}</b><span>${esc(b.stats[k] || "-")}</span></div>`).join("")}</div>
+    ${b.kw.length ? `<p><b>Keywords:</b> ${b.kw.map(esc).join(", ")}</p>` : ""}
+    ${b.orders.length ? `<p><b>Orders:</b> ${b.orders.map(esc).join(", ")}</p>` : ""}
+    ${b.cmd ? `<p><b>Commander Orders:</b> ${esc(b.cmd)}</p>` : ""}
+    ${b.note ? `<p class="dz-note">${esc(b.note.replace(/^\*+\s*/, ""))}</p>` : ""}
+    ${b.max ? `<p class="dz-note">Limited to ${b.max} per list.</p>` : ""}
+    <div class="ff-wpwrap"><table class="dz-wp ff-wp"><thead><tr><th>Component</th><th>Weapon</th><th>Range</th><th>Dice</th><th>AP</th><th>Keywords</th></tr></thead><tbody>${ffCompHtml(b, u, idx)}</tbody></table></div></article>`;
+}
+
 function ffListPage(l) {
   const pts = ffPts(l), lim = ffLimitOf(l);
+  const has = ffCat(l.faction).length > 0;
   const groups = FF_TYPES.map(t => {
-    const us = l.units.filter(u => u.type === t);
-    return `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div>${us.length ? us.map(u => `<p class="dz-note">${esc(u.name)}</p>`).join("") : `<p class="dz-note">None</p>`}`;
+    const rows = l.units.map((u, i) => [u, i]).filter(([u]) => (ffBase(u) || {}).type === t);
+    if (!rows.length) return "";
+    return `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div>${rows.map(([u, i]) => ffUnitHtml(ffBase(u), u, i)).join("")}`;
   }).join("");
+  const empty = has ? (tab === "list" && window.innerWidth <= 900 ? `No units yet.<br><br><button class="tbtn primary" data-ffgoadd>Add units</button>` : "No units yet. Pick units from the Add Units list on the right.") : `No units yet. ${esc(ffNoData(l.faction))}`;
   return `<div class="panel"><div class="ph"><h2>Units</h2><span class="cpts">${pts} / ${lim} pts</span></div><div class="dz-body">
     <p class="dz-note">${esc(ffFacName(l.faction || null))} · Strike Force</p>
-    <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${l.units.length} units</p>
-    ${groups}
-    <p class="dz-note">No units yet. ${FF_NODATA}${tab === "list" && window.innerWidth <= 900 ? `<br><br><button class="tbtn primary" data-ffgoadd>Add units</button>` : ""}</p>
+    <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${l.units.length} units, Unit Strength ${ffUS(l)}</p>
+    ${l.units.length ? groups : `<p class="dz-note">${empty}</p>`}
     <div class="dz-actions"><button class="dz-btn danger" data-ffdel="${esc(l.id)}">Delete list</button></div></div></div>`;
 }
 
 function ffAddHtml(l) {
-  return FF_TYPES.map(t => `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div><p class="dz-note">No ${esc(ffFacName(l.faction))} ${FF_TYPE_LABEL[t].toLowerCase()} in the app yet.</p>`).join("") + `<p class="hint dz-pickhint">${FF_NODATA}</p>`;
+  const cat = ffCat(l.faction);
+  if (!cat.length) return FF_TYPES.map(t => `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div><p class="dz-note">None in the app yet.</p>`).join("") + `<p class="hint dz-pickhint">${esc(ffNoData(l.faction))}</p>`;
+  return FF_TYPES.map(t => {
+    const us = cat.filter(b => b.type === t);
+    if (!us.length) return "";
+    return `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div>${us.map(b => {
+      const why = ffAddBlock(l, b);
+      const head = `<summary class="prow${why ? " off" : ""}"><span class="thumb none"></span><div class="nm"><b>${esc(b.name)}</b><span class="sub">${esc(b.type)} · US ${esc(b.stats.US)}</span><span class="why">${esc(why)}</span></div><span class="p">${b.pts}+</span><button class="add" data-ffadd="${b.id}"${why ? ` disabled title="${esc(why)}"` : ` title="Add to list"`} aria-label="Add ${esc(b.name)}">+</button></summary>`;
+      return `<details class="dz-addunit" data-ffbase="${b.id}"${ffOpenAdd.has(b.id) ? " open" : ""}>${head}<div class="dz-addbody">${ffUnitHtml(b)}<button class="dz-btn primary small" data-ffadd="${b.id}"${why ? ` disabled title="${esc(why)}"` : ""}>Add to list</button><span class="dz-why">${esc(why)}</span></div></details>`;
+    }).join("")}`;
+  }).join("") + `<p class="hint dz-pickhint">Tap a unit to see its profile and options. + adds it with the default loadout; change models and weapons on the Units tab.</p>`;
 }
 
 function ffSummaryHtml(l) {
-  const rows = FF_TYPES.map(t => `<tr><td>${t}</td><td>${l.units.filter(u => u.type === t).length}</td></tr>`).join("");
+  const rows = FF_TYPES.map(t => `<tr><td>${t}</td><td>${l.units.filter(u => (ffBase(u) || {}).type === t).length}</td></tr>`).join("");
   return `<p class="dz-note">${esc(ffFacName(l.faction || null))} · ${ffPts(l)} / ${ffLimitOf(l)} pts · ${l.units.length} units</p>
     <table class="dz-wp"><thead><tr><th>Type</th><th>Units</th></tr></thead><tbody>${rows}</tbody></table>
-    <p class="dz-note" style="margin-top:10px">Total Unit Strength: ${ffUS(l)}</p>
+    <p class="dz-note" style="margin-top:10px">Total Unit Strength: ${ffUS(l)} · Models: ${l.units.reduce((a, u) => a + ffModels(u), 0)}</p>
     <div class="side-sec"><h3>Game size</h3><p class="dz-note">Smaller games are around 1,000 to 1,250 points each on a 4' x 4' table. For 1,500 points or more, use a larger table such as 6' x 4'. A Strike Force counts as the full agreed size even if it spends a little less.</p></div>
     <div class="side-sec"><h3>Missions</h3><p class="dz-note">Battle Missions in the Rules: Meeting Engagement and Occupation.</p><button class="tbtn" data-ffmissions>📖 Open Missions</button></div>`;
 }
@@ -1315,7 +1393,7 @@ function ffOpenLists() {
 
 function ffShareText(l) {
   const lines = [`${l.name} (${ffFacName(l.faction || null)}, Firefight)`, `${ffPts(l)} / ${ffLimitOf(l)} pts`];
-  l.units.forEach(u => lines.push(`- ${u.name}${u.type ? ` [${u.type}]` : ""}${u.pts ? ` ${u.pts} pts` : ""}`));
+  l.units.forEach(u => { const b = ffBase(u); if (!b) return; const opts = b.comps.map((c, i) => { const ch = ffCh(u, i), o = []; if (c.extra && ch.n) o.push(`${c.n} ${c.extraKind === "optional" ? "x" : "+"}${ch.n}`); if (c.up && ch.u) o.push(`${c.n}: ${c.up[ch.u - 1].n}`); if (c.gup && ch.g) o.push(`${ch.g} ${c.gup.n}`); return o.join(", "); }).filter(Boolean); lines.push(`- ${b.name} [${b.type}] ${ffUnitCost(u)} pts${opts.length ? ` (${opts.join("; ")})` : ""}`); });
   return lines.join("\n");
 }
 function ffHeaderExport() { const l = ffCurList(); if (l) dzExport(l); else toast("Open a list, then press Export"); }
@@ -1328,7 +1406,7 @@ function ffHeaderShare() {
 function ffPrint(l) {
   const w = window.open("", "_blank");
   if (!w) { toast("Allow pop-ups to print the list"); return; }
-  const rows = FF_TYPES.map(t => { const us = l.units.filter(u => u.type === t); return `<h2>${FF_TYPE_LABEL[t]}</h2>${us.length ? `<ul>${us.map(u => `<li>${esc(u.name)}${u.pts ? ` · ${u.pts} pts` : ""}</li>`).join("")}</ul>` : "<p>None</p>"}`; }).join("");
+  const rows = FF_TYPES.map(t => { const us = l.units.filter(u => (ffBase(u) || {}).type === t); return us.length ? `<h2>${FF_TYPE_LABEL[t]}</h2>${us.map(u => { const b = ffBase(u); return `<div class="pu"><div class="t"><b>${esc(b.name)}</b><span>${esc(b.type)} · ${ffModels(u)} model${ffModels(u) === 1 ? "" : "s"}</span><em>${ffUnitCost(u)} pts</em></div><table><tr>${FF_STATS.map(k => `<th>${k}</th>`).join("")}</tr><tr>${FF_STATS.map(k => `<td>${esc(b.stats[k] || "-")}</td>`).join("")}</tr></table><div class="kw">${esc(b.kw.join(", "))}${b.orders.length ? ` · Orders: ${esc(b.orders.join(", "))}` : ""}${b.cmd ? ` · Commander: ${esc(b.cmd)}` : ""}</div><table><tr><th style="text-align:left">Component</th><th style="text-align:left">Weapon</th><th>Range</th><th>Dice</th><th>AP</th><th>Keywords</th></tr>${ffCompHtml(b, u).replace(/<small class="ff-opt">.*?<\/small>/g, "")}</table></div>`; }).join("")}` : ""; }).join("") || "<p>No units added.</p>";
   w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(l.name)}</title><style>
   @page{margin:.3in}
   body{font:11px/1.35 Arial,Helvetica,sans-serif;color:#111;margin:0}
@@ -1341,6 +1419,17 @@ function ffPrint(l) {
   .strip small{display:block;font-size:7.5px;letter-spacing:.08em;text-transform:uppercase;color:#666;font-weight:700}
   .strip b{font-size:15px}
   h2{font:700 14px Georgia,serif;letter-spacing:.1em;text-transform:uppercase;margin:10px 0 4px}
+  .pu{break-inside:avoid;border:1px solid #999;border-radius:5px;overflow:hidden;margin-bottom:6px}
+  .pu .t{display:flex;align-items:baseline;gap:8px;background:#222;color:#fff;padding:3px 6px}
+  .pu .t b{font:700 13px Georgia,serif}
+  .pu .t span{font-size:9px;color:#ccc}
+  .pu .t em{font-style:normal;font-weight:700;margin-left:auto}
+  table{border-collapse:collapse;width:100%}
+  th,td{border:1px solid #ddd;padding:1.5px 4px;text-align:center;vertical-align:middle;font-size:9.5px}
+  th{background:#ececec;font-size:7.5px;letter-spacing:.06em;text-transform:uppercase}
+  td.ff-comp{text-align:left}
+  tr.ff-off{display:none}
+  .kw{text-align:center;font-style:italic;padding:2px 6px;font-size:9px}
   .foot{text-align:center;color:#888;font-size:8px;margin-top:12px}
   </style></head><body>
   <div class="head"><h1>${esc(l.name)}</h1><div class="fac">${esc(ffFacName(l.faction || null))} · Firefight</div>
@@ -1360,6 +1449,15 @@ function ffClick(e) {
   if (hit("data-ffback")) return ffGo(ffHomeNav());
   if ((x = hit("data-ffnew"))) { if (x.dataset.ffnew) { const l = ffCreateList(x.dataset.ffnew); return ffGo(ffListNav(l)); } return ffNewListDialog(); }
   if ((x = hit("data-fflist"))) { const l = ffFindList(x.dataset.fflist); if (l) return ffGo(ffListNav(l)); }
+  if ((x = hit("data-ffadd"))) {
+    e.preventDefault();
+    const l = ffCurList(), b = l && ffCat(l.faction).find(c => c.id === +x.dataset.ffadd);
+    const why = ffAddBlock(l, b);
+    if (why) { toast(why); return; }
+    if (b) { l.units.push({cid: b.id, fac: l.faction, sel: {}}); l.updated = Date.now(); ffSaveLists(); renderFF(); toast(`${b.name} added`); }
+    return;
+  }
+  if ((x = hit("data-ffrm"))) { const l = ffCurList(); if (l) { l.units.splice(+x.dataset.ffrm, 1); l.updated = Date.now(); ffSaveLists(); renderFF(); } return; }
   if (hit("data-ffgoadd")) { tab = "add"; renderFF(); window.scrollTo(0, 0); return; }
   if (hit("data-ffmissions")) { const i = RCH.findIndex(c => /battle missions/i.test(c.t)); openRules(i < 0 ? undefined : i); return; }
   if ((x = hit("data-ffdel"))) {
@@ -1373,6 +1471,23 @@ $("#bar").addEventListener("change", e => {
   const l = ffCurList();
   if (l) { l.limit = +e.target.value; l.updated = Date.now(); ffSaveLists(); renderFF(); }
 });
+document.querySelector("main").addEventListener("change", e => {
+  if (game !== "ff" || !e.target.matches("[data-ffopt]")) return;
+  const l = ffCurList();
+  const [idx, i, k] = e.target.dataset.ffopt.split(":");
+  const u = l && l.units[+idx];
+  if (!u) return;
+  u.sel = u.sel || {};
+  const old = JSON.stringify(u.sel[i] || {});
+  u.sel[i] = Object.assign({n: 0, u: 0, g: 0}, u.sel[i], {[k]: +e.target.value});
+  if (ffPts(l) > ffLimitOf(l)) { u.sel[i] = JSON.parse(old); toast(`Over the ${ffLimitOf(l)} point limit`); }
+  l.updated = Date.now(); ffSaveLists(); renderFF();
+});
+document.querySelector("main").addEventListener("toggle", e => {
+  const d = e.target;
+  if (!d.matches || !d.matches(".dz-addunit[data-ffbase]")) return;
+  if (d.open) ffOpenAdd.add(+d.dataset.ffbase); else ffOpenAdd.delete(+d.dataset.ffbase);
+}, true);
 
 function newList(fid) {
   return {id: uidGen(), name: (FAC[fid] ? FAC[fid].n : "New") + " Army", faction: fid, limit: 2000,
