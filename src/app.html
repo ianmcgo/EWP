@@ -714,7 +714,7 @@ function store(get, key, val) {
 
 const GAMES = {
   ew: {name: "Epic Warpath", ready: true, rules: true},
-  ff: {name: "Firefight", ready: false, rules: false},
+  ff: {name: "Firefight", ready: false, rules: true},
   dz: {name: "Deadzone", ready: false, rules: true, teams: true}
 };
 let game = GAMES[store(true, "ewp.game")] ? store(true, "ewp.game") : "ew";
@@ -3409,7 +3409,8 @@ async function play3D(kind, arg) {
 
 const RULESETS = {
   ew: {rules: __RULES__, ext: true, ref: true, intro: "From the Mantic Companion online rules, with FAQ &amp; Errata v1.2 keyword changes."},
-  dz: {rules: __DZRULES__, ext: false, ref: false, intro: "Deadzone rules, summarised with page references. Work in progress: more chapters are added as the rulebook is transcribed."}
+  dz: {rules: __DZRULES__, ext: false, ref: false, intro: "Deadzone rules, summarised with page references. Work in progress: more chapters are added as the rulebook is transcribed."},
+  ff: {rules: __FFRULES__, ext: false, ref: false, intro: "Firefight rules, summarised with page references. Work in progress: only the Missions pages are in so far."}
 };
 const NO_RULES = {v: "", c: []};
 let rd = {ch: -1, q: ""};

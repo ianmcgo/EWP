@@ -1,0 +1,158 @@
+{
+ "v": "Firefight Rules (in progress: Missions, pp. 48-52)",
+ "c": [
+  {
+   "t": "Missions",
+   "s": [
+    {
+     "m": "",
+     "t": "Missions",
+     "p": "P48",
+     "l": 1,
+     "h": "<p>In Firefight, armies clash over land, strategic objectives, or just to crush the enemy. A game can be a brief encounter or a key battle in a larger story, so every game has a specific <b>Mission</b> that the players try to achieve to win.</p><p>There are two types of Missions:</p><ul><li><b>Battle Missions</b> for more balanced and competitive play.</li><li><b>Narrative Missions</b> for more story-driven games.</li></ul><p class=\"hint\">Only the two Battle Missions on p.52 (Meeting Engagement and Occupation) were in the pages provided. The other Battle Missions and the Narrative Missions are not in the app yet.</p>"
+    },
+    {
+     "m": "",
+     "t": "Getting Ready to Play",
+     "p": "P48",
+     "l": 1,
+     "h": "<p>You have an opponent and your models. Follow these steps to set up a game.</p>"
+    },
+    {
+     "m": "",
+     "t": "Decide on the Game Size",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>You can play with just a few units each, without worrying about the sides being equally matched. This is good for learning the game.</p><p>Once you know the rules and have a larger collection, play games where both armies are balanced so each player has an equal chance of winning. To do this, both players pick a Strike Force before the game by spending a number of <b>points</b>.</p><ul><li>Smaller games: around 1,000 to 1,250 points each, on a 4' x 4' table.</li><li>1,500 points or more: use a larger table (for example 6' x 4').</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "Choose Your Strike Force",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>Each player picks units from their chosen list in the <i>Force Lists</i> book. Each unit costs the points shown in its entry; more powerful or specialist units cost more. Keep adding units until you reach the agreed total. You can spend less than the total, but never a single point more.</p><p>A Strike Force still counts as the size of the agreed maximum (a Strike Force of 995 points is a 1,000 point Strike Force).</p><p>For more on choosing units and building a Strike Force, see the <i>Force Lists</i> book.</p>"
+    },
+    {
+     "m": "",
+     "t": "Determine the Mission",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>Choose one of the Missions, or roll a die to pick a Battle Mission or Narrative Mission at random.</p>"
+    },
+    {
+     "m": "",
+     "t": "Place Terrain",
+     "p": "P48",
+     "l": 2,
+     "h": "<p>Unless the Mission says otherwise, place terrain like this for a dramatic, tactical battlefield:</p><ul><li>One piece of terrain (about 6\" x 6\") in each 12\" square area of the table, plus one more piece.</li><li>Optionally, the same number of linear obstacles (or similar): one per 12\" square area, plus one more.</li><li>Place all terrain in a way both players accept.</li></ul><p>For example, on a 4' x 4' table place five pieces of terrain about 6\" x 6\" each, and up to five smaller linear obstacles or similar items.</p><p>If both players agree, you can use as much or as little terrain as you like.</p>"
+    },
+    {
+     "m": "",
+     "t": "Mission Descriptions",
+     "p": "P49",
+     "l": 1,
+     "h": "<p>Each Mission details the elements that change how the game is set up and played.</p>"
+    },
+    {
+     "m": "",
+     "t": "Terrain",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>Some Missions have specific requirements for what terrain to use and where to place it. Other terrain is chosen and placed as normal. Unless stated otherwise, place terrain and any Objectives before any Initiative roll or deployment.</p>"
+    },
+    {
+     "m": "",
+     "t": "Deployment",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>Placing units onto the table at the start of the game is called <b>Deployment</b>. Units are normally placed in each player's <b>Deployment Zone</b>. Each Mission has a map showing where each player deploys, and says whether there are restrictions on Reserves or Scouts.</p>"
+    },
+    {
+     "m": "",
+     "t": "Game Length",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>Each Mission lasts a set number of Rounds before a winner is decided.</p>"
+    },
+    {
+     "m": "",
+     "t": "Special Rules",
+     "p": "P49",
+     "l": 2,
+     "h": "<p>Some Missions restrict how you build your Strike Force or add special in-game actions. This is more common in Narrative Missions.</p>"
+    },
+    {
+     "m": "",
+     "t": "Recon Roll",
+     "p": "P50",
+     "l": 1,
+     "h": "<p>Every game starts with a <b>Recon Roll</b>. Each player rolls Command Dice equal to those provided by the <b>Command</b> units in their Strike Force and compares the total score. Re-roll a draw. Command Dice from any source other than Command units do not count.</p><p>The highest score wins and may take the <b>Initiative</b> or give it to their opponent. The player with the Initiative chooses which board edge and Deployment Zone to take, deploys their whole Strike Force first, and takes the first Turn in Round one.</p>"
+    },
+    {
+     "m": "",
+     "t": "Deploying Models",
+     "p": "P50",
+     "l": 1,
+     "h": "<p>The player with the Initiative deploys their entire Strike Force, unit by unit, wholly in their deployment area, and records any unit kept in Reserve (off the table). Units must be placed in Coherency and in legal positions (for example, a Vehicle cannot be deployed in a building). Their opponent then does the same.</p><p>The player who deploys first may <b>withhold</b> a number of units up to the difference in successes between the two Recon Rolls instead of deploying them. Tell your opponent which units are withheld. Withholding is not the same as putting units in Reserve.</p><p>Once the opponent has finished deploying, the withheld units deploy in their own Deployment Zone under the normal Mission rules, with the advantage of knowing where the enemy has set up. A transport and the units inside it count as one withheld unit for the transport plus one for each unit inside.</p><p><i>Example: Sam scores 3 and Graham scores 5 on their Recon Rolls. Graham wins by two and takes the Initiative, picks his Deployment Zone and deploys his units, including Reserves, but withholds up to two units until Sam has finished. Once Sam is done, Graham deploys the two withheld units in his Deployment Zone. He could also have put one or more of them In Reserve, if allowed.</i></p>"
+    },
+    {
+     "m": "",
+     "t": "First Player",
+     "p": "P51",
+     "l": 1,
+     "h": "<p>In Round 1 the player with the Initiative takes the first Turn.</p><p>In each later Round, the player who finished activating their units first in the previous Round has the Initiative and takes the first Turn.</p><p><i>Example: Graham has the Initiative in Round one. Sam finishes activating her units first that Round, so Sam has the Initiative and the first Turn in Round two.</i></p>"
+    },
+    {
+     "m": "",
+     "t": "Unit Strength",
+     "p": "P51",
+     "l": 1,
+     "h": "<p>Some Missions can only be achieved if the right troops hold the Mission Objectives. <b>Unit Strength</b> (US) measures a unit's presence and tactical ability to do this. Each unit's US is in its profile.</p>"
+    },
+    {
+     "m": "",
+     "t": "Last One Standing",
+     "p": "P51",
+     "l": 2,
+     "h": "<p>A Troop or Specialist unit reduced to a single model has a Unit Strength of zero. This does not apply to Support or Command units.</p>"
+    },
+    {
+     "m": "",
+     "t": "Objectives",
+     "p": "P51",
+     "l": 1,
+     "h": "<p>Some Missions have <b>Objectives</b> that players must claim to win, either at the end of the game or at the end of each Round. Objectives can be vital Intel, hardware, ammunition or even food. Use the tokens provided or model them on 40mm bases. Objectives do not block LOS or affect movement.</p><p>To claim an Objective, a unit needs at least one model in base contact with it and its Leader model within 3\" of it. If several units qualify, the player with the most combined <b>Unit Strength</b> among the eligible units claims it. On a tie, neither side claims it.</p><ul><li>A unit can only claim one Objective at a time, even if it could claim more.</li><li>Units with the <i>Vehicle</i> or <i>Beast</i> Keywords cannot claim Objectives.</li><li>Vehicles with the <i>Fly</i> keyword cannot claim an Objective or be placed with their base touching one.</li><li>Some Objectives need a model to interact with them as an action, as described in the Mission's special rules.</li></ul><p><i>Example: Sam has two units contesting an Objective with Unit Strengths of 1 and 2. Graham has one unit with US 2. Sam's total is 3, so Sam claims the Objective.</i></p>"
+    }
+   ]
+  },
+  {
+   "t": "Battle Missions",
+   "s": [
+    {
+     "m": "",
+     "t": "Battle Missions",
+     "p": "P52",
+     "l": 1,
+     "h": "<p>Battle Missions are designed for more balanced or competitive play, but you can use them for any type of game.</p>"
+    },
+    {
+     "m": "",
+     "t": "Meeting Engagement",
+     "p": "P52",
+     "l": 1,
+     "h": "<p><i>Even on the futuristic battlefields of Firefight, not everything goes to plan. Sometimes armies just blunder into each other without fixed objectives, in a brief but violent encounter.</i></p><h4>Terrain</h4><p>No specific terrain requirements.</p><h4>Deployment</h4><p>12\" Deployment Zones for each player along the longest opposite table edges.</p><h4>Game Length</h4><p>5 Rounds.</p><h4>Victory Conditions</h4><p>At the end of the game, compare the points values of all units each side destroyed. If the difference is at least 10%, the player who destroyed the most wins. For example, with 1,000 point Strike Forces you must destroy at least 100 points more than your opponent to win.</p>",
+     "img": "ff-meeting-engagement.jpg"
+    },
+    {
+     "m": "",
+     "t": "Occupation",
+     "p": "P52",
+     "l": 1,
+     "h": "<p><i>Your Strike Force must occupy a communications hub vital to this sector: a communications array, transmission tower, power plant or military HQ.</i></p><h4>Terrain</h4><p>Mark a circular area 12\" across at the exact centre of the table. This is the communications hub. Place one building of Capacity (10) inside this central zone.</p><h4>Deployment</h4><p>12\" Deployment Zones for each player along the longest opposite table edges.</p><h4>Game Length</h4><p>5 Rounds.</p><h4>Victory Conditions</h4><p>At the end of the game, the Strike Force with the most combined Unit Strength fully within the central zone (all models in a unit) wins.</p>",
+     "img": "ff-occupation.jpg"
+    }
+   ]
+  }
+ ],
+ "g": []
+}
