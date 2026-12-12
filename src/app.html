@@ -1292,7 +1292,7 @@ function ffUnitHtml(b, u, idx) {
   const rm = idx === undefined ? "" : `<button class="dz-btn small" data-ffrm="${idx}">Remove</button>`;
   const cost = u ? ffUnitCost(u) : b.pts;
   const models = u ? ` · ${ffModels(u)} model${ffModels(u) === 1 ? "" : "s"}` : "";
-  return `<article class="dz-unit"><header><h4>${esc(b.name)}</h4><span class="dz-pts">${esc(b.type)}${models}</span><span class="dz-pts">[${cost}${u ? "" : "+"}]</span>${rm}</header>
+  return `<article class="dz-unit">${b.img ? `<div class="uimg"><img src="${esc(b.img)}" alt="${esc(b.name)} miniature" loading="lazy" onerror="this.parentNode.remove()"></div>` : ""}<header><h4>${esc(b.name)}</h4><span class="dz-pts">${esc(b.type)}${models}</span><span class="dz-pts">[${cost}${u ? "" : "+"}]</span>${rm}</header>
     <div class="dz-stats ff-stats">${FF_STATS.map(k => `<div><b>${k}</b><span>${esc(b.stats[k] || "-")}</span></div>`).join("")}</div>
     ${b.kw.length ? `<p><b>Keywords:</b> ${b.kw.map(esc).join(", ")}</p>` : ""}
     ${b.orders.length ? `<p><b>Orders:</b> ${b.orders.map(esc).join(", ")}</p>` : ""}
@@ -1326,7 +1326,8 @@ function ffAddHtml(l) {
     if (!us.length) return "";
     return `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div>${us.map(b => {
       const why = ffAddBlock(l, b);
-      const head = `<summary class="prow${why ? " off" : ""}"><span class="thumb none"></span><div class="nm"><b>${esc(b.name)}</b><span class="sub">${esc(b.type)} · US ${esc(b.stats.US)}</span><span class="why">${esc(why)}</span></div><span class="p">${b.pts}+</span><button class="add" data-ffadd="${b.id}"${why ? ` disabled title="${esc(why)}"` : ` title="Add to list"`} aria-label="Add ${esc(b.name)}">+</button></summary>`;
+      const thumb = b.img ? `<img class="thumb" src="${esc(b.img)}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;thumb none&quot;></span>'">` : `<span class="thumb none"></span>`;
+      const head = `<summary class="prow${why ? " off" : ""}">${thumb}<div class="nm"><b>${esc(b.name)}</b><span class="sub">${esc(b.type)} · US ${esc(b.stats.US)}</span><span class="why">${esc(why)}</span></div><span class="p">${b.pts}+</span><button class="add" data-ffadd="${b.id}"${why ? ` disabled title="${esc(why)}"` : ` title="Add to list"`} aria-label="Add ${esc(b.name)}">+</button></summary>`;
       return `<details class="dz-addunit" data-ffbase="${b.id}"${ffOpenAdd.has(b.id) ? " open" : ""}>${head}<div class="dz-addbody">${ffUnitHtml(b)}<button class="dz-btn primary small" data-ffadd="${b.id}"${why ? ` disabled title="${esc(why)}"` : ""}>Add to list</button><span class="dz-why">${esc(why)}</span></div></details>`;
     }).join("")}`;
   }).join("") + `<p class="hint dz-pickhint">Tap a unit to see its profile and options. + adds it with the default loadout; change models and weapons on the Units tab.</p>`;
