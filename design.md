@@ -255,3 +255,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.22 (12 Dec 2026): Firefight Asterian units from Ian's saved Mantic Companion page, with model and weapon options; Firefight faction list matches the Companion (see src/design.md, Firefight units).
 - v1.23 (12 Dec 2026): Firefight Enforcers, Forge Fathers and GCPS units (see src/design.md, Firefight units, more factions).
 - v1.24 (12 Dec 2026): Firefight Marauders units.
+- v1.25 (12 Dec 2026): Firefight Mazon Labs units.
