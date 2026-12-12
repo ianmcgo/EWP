@@ -261,3 +261,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.28 (12 Dec 2026): Firefight Plague units.
 - v1.29 (12 Dec 2026): Firefight Veer-myn units.
 - v1.30 (12 Dec 2026): Firefight sourcebook lore in the wiki (see src/design.md, Firefight sourcebook).
+- v1.31 (12 Dec 2026): Firefight classic missions from the sourcebook in the rules reader.
