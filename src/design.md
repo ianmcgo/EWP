@@ -126,9 +126,9 @@
 - Not done: keyword and order descriptions (the Companion locks them behind a subscription, so none were in the page), Strike Force slot rules (the page only shows "Current Slots Available" without the formula), unit pictures, custom unit names.
 - Tested 1280 px and 390 px: add units, limit-1 unit blocks a second copy, option selects change points and model counts, print (no pictures), share text.
 
-## Firefight units, more factions (v1.23)
-- Enforcers (26 units), Forge Fathers (28), GCPS (27) parsed with src/ff_parse.py from Ian's saved Companion pages, unchanged parser. After parsing, a trailing "[n]" in the name is removed and stored as max (same as Xyressa Dawnstrike). "(BETA)" is kept in names because the Companion marks those units as beta.
+## Firefight units, more factions (v1.23, v1.24)
+- Enforcers (26 units), Forge Fathers (28), GCPS (27), Marauders (29, v1.24) parsed with src/ff_parse.py from Ian's saved Companion pages, unchanged parser. After parsing, a trailing "[n]" in the name is removed and stored as max (same as Xyressa Dawnstrike). "(BETA)" is kept in names because the Companion marks those units as beta.
 - Adding a faction: unpack the .mht text/html part, run ff_parse.py, strip "[n]" into max, store the list under the FF_FACTIONS id in src/ff_units.json. No app code change needed.
 - Notes such as "the second upgradeable model only at 5+ (or 8+) models" are shown as text only; the builder does not enforce them.
-- Still missing: Marauders, Mazon Labs, Nameless, Nightstalkers, Plague, Veer-myn (waiting on Ian's saved pages).
+- Still missing: Mazon Labs, Nameless, Nightstalkers, Plague, Veer-myn (waiting on Ian's saved pages).
 - Tested 1280 px and 390 px: every unit of the three factions added, every option select set to its last choice, no script errors.
