@@ -20,16 +20,20 @@ html = html.replace('__DATA__', json.dumps(data, ensure_ascii=False, separators=
 rules = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rules.json')))
 html = html.replace('__RULES__', json.dumps(rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 base_dir = os.path.dirname(os.path.abspath(__file__))
-dz_rules = json.load(open(os.path.join(base_dir, 'deadzone_rules.json')))
 import base64
-for ch in dz_rules['c']:
-    for sec in ch['s']:
-        if sec.get('img'):
-            with open(os.path.join(base_dir, 'maps', sec['img']), 'rb') as f:
-                uri = 'data:image/jpeg;base64,' + base64.b64encode(f.read()).decode('ascii')
-            sec['h'] = '<figure class="dzmap"><img src="' + uri + '" alt="Battlefield map for ' + sec['t'].replace('"', '') + '"></figure>' + sec['h']
-            del sec['img']
+def embed_maps(rules):
+    for ch in rules['c']:
+        for sec in ch['s']:
+            if sec.get('img'):
+                with open(os.path.join(base_dir, 'maps', sec['img']), 'rb') as f:
+                    uri = 'data:image/jpeg;base64,' + base64.b64encode(f.read()).decode('ascii')
+                sec['h'] = '<figure class="dzmap"><img src="' + uri + '" alt="Battlefield map for ' + sec['t'].replace('"', '') + '"></figure>' + sec['h']
+                del sec['img']
+    return rules
+dz_rules = embed_maps(json.load(open(os.path.join(base_dir, 'deadzone_rules.json'))))
 html = html.replace('__DZRULES__', json.dumps(dz_rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+ff_rules = embed_maps(json.load(open(os.path.join(base_dir, 'firefight_rules.json'), encoding='utf-8')))
+html = html.replace('__FFRULES__', json.dumps(ff_rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 dz_teams = json.load(open(os.path.join(base_dir, 'dz_teams.json'), encoding='utf-8'))
 dz_imgs = json.load(open(os.path.join(base_dir, 'dz_images.json'), encoding='utf-8'))
 n_dz = 0

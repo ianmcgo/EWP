@@ -714,7 +714,7 @@ function store(get, key, val) {
 
 const GAMES = {
   ew: {name: "Epic Warpath", ready: true, rules: true},
-  ff: {name: "Firefight", ready: false, rules: false},
+  ff: {name: "Firefight", ready: false, rules: true, ff: true},
   dz: {name: "Deadzone", ready: false, rules: true, teams: true}
 };
 let game = GAMES[store(true, "ewp.game")] ? store(true, "ewp.game") : "ew";
@@ -724,7 +724,7 @@ function renderGame() {
   $("#brand").innerHTML = `${esc(g.name)} <span>Army Builder</span><small class="ver">${esc(APP_VERSION)}</small>`;
   document.title = `${g.name} Army Builder`;
   $("#gameSel").value = game;
-  $("#app").classList.toggle("nogame", !g.ready && !g.teams);
+  $("#app").classList.toggle("nogame", !g.ready && !g.teams && !g.ff);
   $("#app").classList.toggle("norules", !g.rules);
   $("#app").classList.remove("dz-nolist");
   loadRules();
@@ -1101,6 +1101,7 @@ const dzResumeNav = () => { const l = dzFindList(store(true, DZ_CUR)); return l 
 dzNav = dzResumeNav();
 
 document.querySelector("main").addEventListener("click", e => {
+  if (game === "ff") return ffClick(e);
   const hit = k => e.target.closest(`[${k}]`);
   let x;
   if ((x = hit("data-fac"))) return dzGo(dzFacNav(x.dataset.fac));
@@ -1182,6 +1183,195 @@ $("#bar").addEventListener("change", e => {
   if (e.target.id !== "dzLimit") return;
   const l = dzCurList();
   if (l) { l.limit = +e.target.value; l.updated = Date.now(); dzSaveLists(); renderTeams(); }
+});
+
+const FF_FACTIONS = [{id: "asterians", name: "Asterians"}, {id: "enforcers", name: "Enforcers"}, {id: "forge-fathers", name: "Forge Fathers"}, {id: "gcps", name: "GCPS"}, {id: "marauders", name: "Marauders"}, {id: "plague", name: "Plague"}, {id: "veer-myn", name: "Veer-myn"}];
+const ffFacColor = fid => FAC_COLORS[fid] || "#e0a63a";
+const ffFacName = id => (FF_FACTIONS.find(f => f.id === id) || {name: "Unassigned"}).name;
+const FF_TYPES = ["Command", "Troop", "Specialist", "Support"];
+const FF_TYPE_LABEL = {"Command": "Command", "Troop": "Troops", "Specialist": "Specialists", "Support": "Support"};
+const FF_TYPE_VAR = {"Command": "--hq", "Troop": "--troop", "Specialist": "--spec", "Support": "--sup"};
+const FF_LIMIT = 1000;
+const FF_LIMITS = [750, 1000, 1250, 1500, 2000];
+const FF_LS = "ewp_ff_lists_v1";
+const FF_CUR = "ewp_ff_current_v1";
+let ffLists = [];
+try { ffLists = JSON.parse(store(true, FF_LS) || "[]"); } catch (e) { ffLists = []; }
+const ffSaveLists = () => store(false, FF_LS, JSON.stringify(ffLists));
+const ffLimitOf = l => (l && l.limit) || FF_LIMIT;
+const ffPts = l => (l.units || []).reduce((a, u) => a + (u.pts || 0), 0);
+const ffUS = l => (l.units || []).reduce((a, u) => a + (u.us || 0), 0);
+const ffFindList = id => ffLists.find(l => l.id === id) || null;
+const ffListsOf = fid => ffLists.filter(l => fid === null || (l.faction || null) === fid);
+let ffNav = {screen: "home", fac: null, list: null};
+const ffHomeNav = () => ({screen: "home", fac: null, list: null});
+const ffFacNav = fid => ({screen: "faction", fac: fid, list: null});
+const ffListNav = l => ({screen: "list", fac: l.faction || null, list: l.id});
+const ffResumeNav = () => { const l = ffFindList(store(true, FF_CUR)); return l ? ffListNav(l) : ffHomeNav(); };
+const ffCurList = () => ffNav.screen === "list" ? ffFindList(ffNav.list) : null;
+ffNav = ffResumeNav();
+const FF_NODATA = "Firefight unit profiles are not in the app yet. They come from the Force Lists book, which has not been added.";
+
+function ffGo(nav) { ffNav = nav; if (nav.screen === "list") store(false, FF_CUR, nav.list); renderFF(); window.scrollTo(0, 0); }
+
+function ffListCards(fid) {
+  const ls = ffListsOf(fid);
+  if (!ls.length) return `<p class="dz-note">No saved lists yet.</p>`;
+  return `<div class="dz-grid">${ls.map(l => `<button class="dz-card dz-fac" style="--c:${ffFacColor(l.faction)}" data-fflist="${esc(l.id)}"><b>${esc(l.name)}</b><span>${esc(ffFacName(l.faction || null))}</span><span>${ffPts(l)} / ${ffLimitOf(l)} pts</span></button>`).join("")}</div>`;
+}
+
+function ffHome() {
+  return `<h2>Firefight army builder</h2>
+    <div class="dz-actions"><button class="dz-btn primary" data-ffnew>New list</button></div>
+    <p class="dz-note">Choose a faction to build a Strike Force.</p>
+    <h3 class="dz-h3">Factions</h3>
+    <div class="dz-grid">${FF_FACTIONS.map(f => `<button class="dz-card dz-fac" style="--c:${ffFacColor(f.id)}" data-fffac="${esc(f.id)}"><b>${esc(f.name)}</b><span>${ffListsOf(f.id).length} lists</span></button>`).join("")}</div>
+    <h3 class="dz-h3">My lists</h3>${ffListCards(null)}`;
+}
+
+function ffFactionPage(fid) {
+  return `<button class="dz-back" data-ffback>‹ Factions</button>
+    <h2>${esc(ffFacName(fid))}</h2>
+    <div class="dz-actions"><button class="dz-btn primary" data-ffnew="${esc(fid)}">New list</button></div>
+    <h3 class="dz-h3">My lists</h3>${ffListCards(fid)}`;
+}
+
+function ffListPage(l) {
+  const pts = ffPts(l), lim = ffLimitOf(l);
+  const groups = FF_TYPES.map(t => {
+    const us = l.units.filter(u => u.type === t);
+    return `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div>${us.length ? us.map(u => `<p class="dz-note">${esc(u.name)}</p>`).join("") : `<p class="dz-note">None</p>`}`;
+  }).join("");
+  return `<div class="panel"><div class="ph"><h2>Units</h2><span class="cpts">${pts} / ${lim} pts</span></div><div class="dz-body">
+    <p class="dz-note">${esc(ffFacName(l.faction || null))} · Strike Force</p>
+    <p class="dz-note${pts > lim ? " dz-over" : ""}"><b>${pts} / ${lim} pts</b>, ${l.units.length} units</p>
+    ${groups}
+    <p class="dz-note">No units yet. ${FF_NODATA}${tab === "list" && window.innerWidth <= 900 ? `<br><br><button class="tbtn primary" data-ffgoadd>Add units</button>` : ""}</p>
+    <div class="dz-actions"><button class="dz-btn danger" data-ffdel="${esc(l.id)}">Delete list</button></div></div></div>`;
+}
+
+function ffAddHtml(l) {
+  return FF_TYPES.map(t => `<div class="grp dz-grp"><i class="sw" style="background:var(${FF_TYPE_VAR[t]})"></i>${FF_TYPE_LABEL[t]}</div><p class="dz-note">No ${esc(ffFacName(l.faction))} ${FF_TYPE_LABEL[t].toLowerCase()} in the app yet.</p>`).join("") + `<p class="hint dz-pickhint">${FF_NODATA}</p>`;
+}
+
+function ffSummaryHtml(l) {
+  const rows = FF_TYPES.map(t => `<tr><td>${t}</td><td>${l.units.filter(u => u.type === t).length}</td></tr>`).join("");
+  return `<p class="dz-note">${esc(ffFacName(l.faction || null))} · ${ffPts(l)} / ${ffLimitOf(l)} pts · ${l.units.length} units</p>
+    <table class="dz-wp"><thead><tr><th>Type</th><th>Units</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="dz-note" style="margin-top:10px">Total Unit Strength: ${ffUS(l)}</p>
+    <div class="side-sec"><h3>Game size</h3><p class="dz-note">Smaller games are around 1,000 to 1,250 points each on a 4' x 4' table. For 1,500 points or more, use a larger table such as 6' x 4'. A Strike Force counts as the full agreed size even if it spends a little less.</p></div>
+    <div class="side-sec"><h3>Missions</h3><p class="dz-note">Battle Missions in the Rules: Meeting Engagement and Occupation.</p><button class="tbtn" data-ffmissions>📖 Open Missions</button></div>`;
+}
+
+function ffBarHtml(l) {
+  const pts = ffPts(l), lim = ffLimitOf(l), left = lim - pts, pct = Math.min(100, lim ? pts / lim * 100 : 0);
+  return `<div class="field"><label for="ffLimit">Points</label><select id="ffLimit">${FF_LIMITS.map(v => `<option value="${v}"${v === lim ? " selected" : ""}>${v}</option>`).join("")}</select></div>
+    <div class="pts"><div class="ptsline"><span>${pts} / ${lim} pts</span><span class="left">${left >= 0 ? left + " to spend" : (-left) + " over"}</span></div>
+    <div class="meter ${pts > lim ? "over" : ""}"><i style="width:${pct}%"></i></div></div>
+    <div class="status ${pts > lim ? "bad" : "ok"}"><span class="dot"></span>${pts > lim ? "Over the points limit" : "Valid list"}</div>`;
+}
+
+function renderFF() {
+  const n = ffNav;
+  const l = ffCurList();
+  document.documentElement.style.setProperty("--fac", ffFacColor(l ? l.faction : n.fac));
+  $("#app").classList.toggle("dz-nolist", !l);
+  if (!l) tab = "list";
+  $("#listName").disabled = !l;
+  $("#listName").value = l ? l.name : "";
+  $("#tabs [data-t=\"list\"]").innerHTML = l ? `Units<small>${ffPts(l)} / ${ffLimitOf(l)}</small>` : "Units";
+  $("#bar").innerHTML = l ? ffBarHtml(l) : "";
+  $("#colAdd").innerHTML = l ? `<div class="panel picker"><div class="ph"><h2>Add Units</h2></div><div class="dz-body">${ffAddHtml(l)}</div></div>` : "";
+  $("#colInfo").innerHTML = l ? `<div class="panel"><div class="ph"><h2>Summary</h2></div><div class="dz-body">${ffSummaryHtml(l)}</div></div>` : "";
+  const h = n.screen === "faction" ? ffFactionPage(n.fac) : l ? ffListPage(l) : ffHome();
+  $("#colList").innerHTML = l ? h : `<div class="dz-wrap">${h}</div>`;
+  document.querySelectorAll(".col[data-tab]").forEach(c => c.classList.toggle("on", c.dataset.tab === tab));
+  document.querySelectorAll("#tabs button[data-t]").forEach(b => b.classList.toggle("on", b.dataset.t === tab));
+}
+
+function ffCreateList(fid) {
+  const l = {id: uidGen(), name: `${ffFacName(fid)} Strike Force`, faction: fid, limit: FF_LIMIT, units: [], updated: Date.now()};
+  ffLists.unshift(l); ffSaveLists();
+  return l;
+}
+
+function ffNewListDialog() {
+  const facs = FF_FACTIONS.map(f => `<button class="facbtn" style="--c:${ffFacColor(f.id)}" data-f="${esc(f.id)}"><b>${esc(f.name)}</b><small>${ffListsOf(f.id).length} lists</small></button>`).join("");
+  return modal("New Firefight list", `<div class="dz-wrap"><h3 class="dz-h3">Choose a faction</h3><div class="facgrid">${facs}</div></div>`, o => {
+    o.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { const l = ffCreateList(b.dataset.f); o.remove(); ffGo(ffListNav(l)); });
+  });
+}
+
+function ffOpenLists() {
+  const rows = ffLists.map(l => `<div class="lrow"><div class="nm" data-open="${esc(l.id)}"><b>${esc(l.name)}</b><small>${esc(ffFacName(l.faction || null))} · ${ffPts(l)} / ${ffLimitOf(l)} pts</small></div></div>`).join("");
+  const body = `<button class="tbtn primary" data-new style="margin-bottom:12px">+ New list</button>
+    ${rows || `<p class="hint">No saved lists yet.</p>`}
+    <p class="hint">Lists are saved in this browser automatically.</p>`;
+  return modal("Firefight Lists", body, o => {
+    o.querySelector("[data-new]").onclick = () => { o.remove(); ffNewListDialog(); };
+    o.querySelectorAll("[data-open]").forEach(b => b.onclick = () => { const l = ffFindList(b.dataset.open); o.remove(); if (l) ffGo(ffListNav(l)); });
+  });
+}
+
+function ffShareText(l) {
+  const lines = [`${l.name} (${ffFacName(l.faction || null)}, Firefight)`, `${ffPts(l)} / ${ffLimitOf(l)} pts`];
+  l.units.forEach(u => lines.push(`- ${u.name}${u.type ? ` [${u.type}]` : ""}${u.pts ? ` ${u.pts} pts` : ""}`));
+  return lines.join("\n");
+}
+function ffHeaderExport() { const l = ffCurList(); if (l) dzExport(l); else toast("Open a list, then press Export"); }
+function ffHeaderShare() {
+  const l = ffCurList();
+  if (!l) { toast("Open a list, then press Share"); return; }
+  navigator.clipboard.writeText(ffShareText(l)).then(() => toast("List text copied"), () => toast("Could not copy the list"));
+}
+
+function ffPrint(l) {
+  const w = window.open("", "_blank");
+  if (!w) { toast("Allow pop-ups to print the list"); return; }
+  const rows = FF_TYPES.map(t => { const us = l.units.filter(u => u.type === t); return `<h2>${FF_TYPE_LABEL[t]}</h2>${us.length ? `<ul>${us.map(u => `<li>${esc(u.name)}${u.pts ? ` · ${u.pts} pts` : ""}</li>`).join("")}</ul>` : "<p>None</p>"}`; }).join("");
+  w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(l.name)}</title><style>
+  @page{margin:.3in}
+  body{font:11px/1.35 Arial,Helvetica,sans-serif;color:#111;margin:0}
+  .head{text-align:center;padding-bottom:6px;border-bottom:2px solid #111;margin-bottom:8px}
+  .head h1{font:700 22px Georgia,serif;letter-spacing:.04em;text-transform:uppercase;margin:0}
+  .head .fac{font:700 13px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#555;margin:2px 0 6px}
+  .strip{display:flex;justify-content:center;width:max-content;margin:0 auto;border:1px solid #bbb;border-radius:6px;overflow:hidden}
+  .strip div{padding:3px 12px;text-align:center;border-right:1px solid #bbb}
+  .strip div:last-child{border-right:0}
+  .strip small{display:block;font-size:7.5px;letter-spacing:.08em;text-transform:uppercase;color:#666;font-weight:700}
+  .strip b{font-size:15px}
+  h2{font:700 14px Georgia,serif;letter-spacing:.1em;text-transform:uppercase;margin:10px 0 4px}
+  .foot{text-align:center;color:#888;font-size:8px;margin-top:12px}
+  </style></head><body>
+  <div class="head"><h1>${esc(l.name)}</h1><div class="fac">${esc(ffFacName(l.faction || null))} · Firefight</div>
+    <div class="strip"><div><small>Points</small><b>${ffPts(l)} / ${ffLimitOf(l)}</b></div><div><small>Units</small><b>${l.units.length}</b></div><div><small>Unit Strength</small><b>${ffUS(l)}</b></div></div></div>
+  ${rows}
+  <div class="foot">Firefight Army Builder · Created by Ian McGonigal · Rules © Mantic Games</div>
+  </body></html>`);
+  w.document.close();
+  setTimeout(() => { w.focus(); w.print(); }, 300);
+}
+function ffHeaderPrint() { const l = ffCurList(); if (l) ffPrint(l); else toast("Open a list, then press Print"); }
+
+function ffClick(e) {
+  const hit = k => e.target.closest(`[${k}]`);
+  let x;
+  if ((x = hit("data-fffac"))) return ffGo(ffFacNav(x.dataset.fffac));
+  if (hit("data-ffback")) return ffGo(ffHomeNav());
+  if ((x = hit("data-ffnew"))) { if (x.dataset.ffnew) { const l = ffCreateList(x.dataset.ffnew); return ffGo(ffListNav(l)); } return ffNewListDialog(); }
+  if ((x = hit("data-fflist"))) { const l = ffFindList(x.dataset.fflist); if (l) return ffGo(ffListNav(l)); }
+  if (hit("data-ffgoadd")) { tab = "add"; renderFF(); window.scrollTo(0, 0); return; }
+  if (hit("data-ffmissions")) { const i = RCH.findIndex(c => /battle missions/i.test(c.t)); openRules(i < 0 ? undefined : i); return; }
+  if ((x = hit("data-ffdel"))) {
+    if (!confirm("Delete this list?")) return;
+    ffLists = ffLists.filter(l => l.id !== x.dataset.ffdel); ffSaveLists();
+    return ffGo(ffNav.fac ? ffFacNav(ffNav.fac) : ffHomeNav());
+  }
+}
+$("#bar").addEventListener("change", e => {
+  if (e.target.id !== "ffLimit") return;
+  const l = ffCurList();
+  if (l) { l.limit = +e.target.value; l.updated = Date.now(); ffSaveLists(); renderFF(); }
 });
 
 function newList(fid) {
@@ -1345,6 +1535,7 @@ function setFacColor() {
 
 function render() {
   renderGame();
+  if (GAMES[game].ff) { renderFF(); return; }
   if (GAMES[game].teams) { renderTeams(); return; }
   if (!GAMES[game].ready) { renderSoon(); return; }
   setFacColor();
@@ -2189,16 +2380,17 @@ function start() {
 
 $("#listName").addEventListener("input", e => {
   if (game === "dz") { const l = dzCurList(); if (l) { l.name = e.target.value; l.updated = Date.now(); dzSaveLists(); } return; }
+  if (game === "ff") { const l = ffCurList(); if (l) { l.name = e.target.value; l.updated = Date.now(); ffSaveLists(); } return; }
   cur.name = e.target.value; save();
 });
-$("#btnLists").onclick = () => game === "dz" ? dzOpenLists() : openLists();
-$("#btnExport").onclick = () => game === "dz" ? dzHeaderExport() : openExport();
-$("#btnShare").onclick = () => game === "dz" ? dzHeaderShare() : openShare();
-$("#btnPrint").onclick = () => game === "dz" ? dzHeaderPrint() : openPrintDialog();
+$("#btnLists").onclick = () => game === "dz" ? dzOpenLists() : game === "ff" ? ffOpenLists() : openLists();
+$("#btnExport").onclick = () => game === "dz" ? dzHeaderExport() : game === "ff" ? ffHeaderExport() : openExport();
+$("#btnShare").onclick = () => game === "dz" ? dzHeaderShare() : game === "ff" ? ffHeaderShare() : openShare();
+$("#btnPrint").onclick = () => game === "dz" ? dzHeaderPrint() : game === "ff" ? ffHeaderPrint() : openPrintDialog();
 document.querySelectorAll("#tabs button[data-t]").forEach(b => b.onclick = () => { tab = b.dataset.t; render(); window.scrollTo(0, 0); });
 document.querySelector("#tabs [data-dice]").onclick = () => openDice();
 $("#btnDice").onclick = () => openDice();
-$("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", game); if (game === "dz") dzNav = dzResumeNav(); render(); window.scrollTo(0, 0); };
+$("#gameSel").onchange = e => { game = e.target.value; store(false, "ewp.game", game); if (game === "dz") dzNav = dzResumeNav(); if (game === "ff") ffNav = ffResumeNav(); render(); window.scrollTo(0, 0); };
 $("#closeDice").onclick = () => $("#drawer").classList.remove("open");
 
 
@@ -3409,7 +3601,8 @@ async function play3D(kind, arg) {
 
 const RULESETS = {
   ew: {rules: __RULES__, ext: true, ref: true, intro: "From the Mantic Companion online rules, with FAQ &amp; Errata v1.2 keyword changes."},
-  dz: {rules: __DZRULES__, ext: false, ref: false, intro: "Deadzone rules, summarised with page references. Work in progress: more chapters are added as the rulebook is transcribed."}
+  dz: {rules: __DZRULES__, ext: false, ref: false, intro: "Deadzone rules, summarised with page references. Work in progress: more chapters are added as the rulebook is transcribed."},
+  ff: {rules: __FFRULES__, ext: false, ref: false, intro: "Firefight rules, summarised with page references. Work in progress: only the Missions pages are in so far."}
 };
 const NO_RULES = {v: "", c: []};
 let rd = {ch: -1, q: ""};

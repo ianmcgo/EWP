@@ -187,11 +187,11 @@ Unofficial fan tool. Epic Warpath, its rules text and its product images are © 
 
 ## Game switcher
 
-The header has a game selector (Epic Warpath, Firefight, Deadzone). The choice is kept in localStorage under `ewp.game`. Only Epic Warpath has unit data, so `GAMES` in `src/app.html` marks it `ready: true`. For Firefight and Deadzone (`ready: false`), the app hides the list-building controls and shows a placeholder. The faction picker is also skipped while a game is not ready. Adding a game means adding its data and rules, then setting its `ready` flag to true. Firefight and Deadzone have different rules from Epic Warpath, so their list-building logic is not built yet.
+The header has a game selector (Epic Warpath, Firefight, Deadzone). The choice is kept in localStorage under `ewp.game`. Only Epic Warpath has unit data, so `GAMES` in `src/app.html` marks it `ready: true`. For Firefight and Deadzone (`ready: false`), the app hides the list-building controls and shows a placeholder. The faction picker is also skipped while a game is not ready. Adding a game means adding its data and rules, then setting its `ready` flag to true. Deadzone (`teams: true`) and Firefight (`ff: true`) have their own list builders instead (see src/design.md).
 
 ## Rules per game
 
-Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entry holds the rules data (`__RULES__` for Epic Warpath from `src/rules.json`, `__DZRULES__` for Deadzone from `src/deadzone_rules.json`, both injected by `src/build.py`), the intro line shown under the title, whether the Epic Warpath PDF and FAQ links appear (`ext`), and whether the Rules Reference sheet appears (`ref`). `loadRules()` rebuilds the reader's chapter list when the game changes. The Rules button is hidden for games with `rules: false` in `GAMES`. Deadzone's Rules button works before its army data exists, so the Deadzone reader is usable while the list builder is still a placeholder.
+Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entry holds the rules data (`__RULES__` for Epic Warpath from `src/rules.json`, `__DZRULES__` for Deadzone from `src/deadzone_rules.json`, `__FFRULES__` for Firefight from `src/firefight_rules.json`, all injected by `src/build.py`; `embed_maps()` turns any section `img` into an inline map from `src/maps/`), the intro line shown under the title, whether the Epic Warpath PDF and FAQ links appear (`ext`), and whether the Rules Reference sheet appears (`ref`). `loadRules()` rebuilds the reader's chapter list when the game changes. The Rules button is hidden for games with `rules: false` in `GAMES`. Deadzone's Rules button works before its army data exists, so the Deadzone reader is usable while the list builder is still a placeholder.
 
 ## Wiki
 
@@ -251,3 +251,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.18 (11 Dec 2026): 154 more sourcebook pages, new Organisations and Technology and items groups (see Wiki).
 - v1.19 (11 Dec 2026): Religion and Politics pages in a new Overviews group (see Wiki).
 - v1.20 (11 Dec 2026): Miniatures and Books pages in Overviews, bullet lists in wiki text (see Wiki).
+- v1.21 (12 Dec 2026): Firefight rules intro lore in the wiki, Firefight Missions rules, and the Firefight list builder (see src/design.md, Firefight).
