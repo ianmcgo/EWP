@@ -132,3 +132,7 @@
 - Notes such as "the second upgradeable model only at 5+ (or 8+) models" are shown as text only; the builder does not enforce them.
 - All ten Companion factions now have units (v1.29).
 - Tested 1280 px and 390 px: every unit of the three factions added, every option select set to its last choice, no script errors.
+
+## Firefight sourcebook (v1.30+)
+- Source: Ian's 03_warpath_firefight_edited.pdf (70 pages, older Warpath Firefight edition, printed pp. 4-150). Ian: use lore, black boxes, army summary pages, missions and model pictures; never its general rules or unit stats.
+- v1.30 wiki: "From the Firefight sourcebook" sections (condensed rewrites) on Firefight, Asterians, Enforcers, GCPS, Marauders, The Plague, Veer-myn, Forge Fathers. Black boxes were found by rendering pages and keeping text blocks on dark backgrounds. The book has no Forge Fathers summary page, so their section uses the p. 8 story text and the p. 33 mission quote. Faction orders and secondary objectives on the summary pages are rules of the old edition and were left out.
