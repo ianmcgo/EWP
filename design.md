@@ -257,3 +257,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.24 (12 Dec 2026): Firefight Marauders units.
 - v1.25 (12 Dec 2026): Firefight Mazon Labs units.
 - v1.26 (12 Dec 2026): Firefight Nameless units.
+- v1.27 (12 Dec 2026): Firefight Nightstalkers units.
