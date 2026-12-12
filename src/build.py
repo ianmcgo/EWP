@@ -34,6 +34,11 @@ dz_rules = embed_maps(json.load(open(os.path.join(base_dir, 'deadzone_rules.json
 html = html.replace('__DZRULES__', json.dumps(dz_rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 ff_rules = embed_maps(json.load(open(os.path.join(base_dir, 'firefight_rules.json'), encoding='utf-8')))
 ff_units = json.load(open(os.path.join(base_dir, 'ff_units.json'), encoding='utf-8'))
+ff_imgs = json.load(open(os.path.join(base_dir, 'ff_images.json'), encoding='utf-8'))
+for fid, units in ff_units.items():
+    for u in units:
+        if ff_imgs.get(fid, {}).get(u['name']):
+            u['img'] = ff_imgs[fid][u['name']]
 html = html.replace('__FFUNITS__', json.dumps(ff_units, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 html = html.replace('__FFRULES__', json.dumps(ff_rules, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 dz_teams = json.load(open(os.path.join(base_dir, 'dz_teams.json'), encoding='utf-8'))
