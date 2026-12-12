@@ -260,3 +260,4 @@ Each game with a rulebook has an entry in `RULESETS` in `src/app.html`. The entr
 - v1.27 (12 Dec 2026): Firefight Nightstalkers units.
 - v1.28 (12 Dec 2026): Firefight Plague units.
 - v1.29 (12 Dec 2026): Firefight Veer-myn units.
+- v1.30 (12 Dec 2026): Firefight sourcebook lore in the wiki (see src/design.md, Firefight sourcebook).
