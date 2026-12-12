@@ -1,5 +1,5 @@
 {
- "v": "Firefight Rules (in progress: Missions, pp. 48-52)",
+ "v": "Firefight Rules (Missions pp. 48-52, plus classic missions from the Warpath Firefight sourcebook)",
  "c": [
   {
    "t": "Missions",
@@ -150,6 +150,108 @@
      "l": 1,
      "h": "<p><i>Your Strike Force must occupy a communications hub vital to this sector: a communications array, transmission tower, power plant or military HQ.</i></p><h4>Terrain</h4><p>Mark a circular area 12\" across at the exact centre of the table. This is the communications hub. Place one building of Capacity (10) inside this central zone.</p><h4>Deployment</h4><p>12\" Deployment Zones for each player along the longest opposite table edges.</p><h4>Game Length</h4><p>5 Rounds.</p><h4>Victory Conditions</h4><p>At the end of the game, the Strike Force with the most combined Unit Strength fully within the central zone (all models in a unit) wins.</p>",
      "img": "ff-occupation.jpg"
+    }
+   ]
+  },
+  {
+   "t": "Classic Missions (older edition)",
+   "s": [
+    {
+     "m": "",
+     "t": "About these missions",
+     "p": "P29",
+     "l": 1,
+     "h": "<p>These six missions come from the older <i>Warpath Firefight</i> sourcebook (pp. 29-37). They use that edition's Victory Points system, explained below, instead of the current mission rules. Terms such as Kill Total, Strategic Assets, Initiative, Reserves, grounded and recovery rolls belong to that edition. Its general rules and unit stats are not in the app.</p>"
+    },
+    {
+     "m": "",
+     "t": "Victory Points",
+     "p": "P29",
+     "l": 1,
+     "h": "<p>Each mission lists primary and secondary objectives and how many victory points (VPs) each is worth. If one player's force is entirely wiped out, the game ends at once and the opponent scores a <b>major victory</b>. Otherwise, when the Turn limit is reached both players add up their VPs:</p><ul><li>A difference of 5 or more: the player with the higher total scores a <b>major victory</b>.</li><li>A difference of 2-4: the higher total scores a <b>minor victory</b>.</li><li>Anything else is a <b>draw</b>.</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "Strategic Assets",
+     "p": "P29",
+     "l": 2,
+     "h": "<p>After rolling for Initiative, each player rolls D3+1 on a 4' x 4' table, or D3+2 on a 6' x 4' table, and takes that many Strategic Asset counters. Starting with the player with the Initiative, players take turns placing them anywhere outside the deployment zones, at least 6\" from any other counter. A counter may only go in fortified terrain if that terrain is entirely outside both deployment zones; the whole terrain piece then counts as the Strategic Asset.</p><p>To <b>claim</b> a Strategic Asset, a unit must be in base contact with the counter (or occupy its terrain piece) with no enemy units within 6\" of it at the end of the game. Any unit can claim an asset, and any unit can stop an enemy claiming it.</p>"
+    },
+    {
+     "m": "",
+     "t": "Kill Total",
+     "p": "P29",
+     "l": 2,
+     "h": "<p>You gain VPs for destroying the enemy force, based on its starting size. For example, at 1VP for every 10%, a 2000 point game gives 1VP for every 200 points destroyed. Count the full points of every unit completely destroyed, and half the points of each unit reduced below 50% of its starting models.</p>"
+    },
+    {
+     "m": "",
+     "t": "Secondary Objectives",
+     "p": "P30",
+     "l": 2,
+     "h": "<p>The mission says how many secondary objectives each player rolls. After Strategic Assets are placed, roll a D66 on the Secondary Objectives table for each. Re-roll duplicates, and re-roll any objective that cannot be done in this mission (for example 11-12 in a mission without Strategic Assets). Mantic's objective cards can be drawn instead of rolling.</p><p>Secondary objectives are secret: note them down or tell a third person, and reveal them at the end of the game. They score VPs like primary objectives. A number in brackets is the most extra VPs that objective can give. If an objective asks you to pick a unit or terrain piece, note it on your roster.</p>"
+    },
+    {
+     "m": "",
+     "t": "Secondary Objectives table",
+     "p": "P31",
+     "l": 2,
+     "h": "<table><tr><th>D66</th><th>Objective</th></tr><tr><td>11-12</td><td>If you have claimed more Strategic Assets than your opponent at the end of the game, gain 3VPs.</td></tr><tr><td>13-14</td><td>If your opponent has lost a higher proportion of their force than you at the end of the game, gain 3VPs.</td></tr><tr><td>15</td><td>Pick one of your Commanders. If that model survives the battle, gain 3VPs.</td></tr><tr><td>16</td><td>If your General survives the battle, gain 3VPs.</td></tr><tr><td>21</td><td>The enemy General is worth an additional 3VPs when destroyed.</td></tr><tr><td>22</td><td>Each enemy Commander is worth an additional 1VP when destroyed (max 3).</td></tr><tr><td>23</td><td>Each enemy Vehicle or Massive Infantry unit is worth an extra 1VP when destroyed (max 3).</td></tr><tr><td>24</td><td>Each enemy Regular or Large Infantry unit is worth an additional 1VP when destroyed (max 3).</td></tr><tr><td>25</td><td>The enemy unit with the highest points value is worth an additional 3VPs when destroyed. If several units tie, you choose one.</td></tr><tr><td>26</td><td>Pick a piece of defensible terrain that is not in either deployment zone. Occupying it at the end of the game scores 3VPs.</td></tr><tr><td>31-32</td><td>Each piece of defensible terrain you occupy at the end of the game scores 1VP.</td></tr><tr><td>33-34</td><td>Each unit at least partially inside the opponent's deployment zone at the end of the game scores 1VP.</td></tr><tr><td>35-36</td><td>If there are no enemy units inside your deployment zone at the end of the game, gain 3VPs.</td></tr><tr><td>41-54</td><td>Strategic Asset A (41), B (42), C (43), D (44), E (45), F (46), G (51), H (52), I (53) or J (54) is worth triple the number of VPs for this mission.</td></tr><tr><td>55-56</td><td>Pick any objective of your choice from this table.</td></tr><tr><td>61-62</td><td>Faction Specific Objective A (see below).</td></tr><tr><td>63-64</td><td>Faction Specific Objective B (see below).</td></tr><tr><td>65-66</td><td>Faction Specific Objective C (see below).</td></tr></table>"
+    },
+    {
+     "m": "",
+     "t": "Faction Secondary Objectives",
+     "p": "P81",
+     "l": 2,
+     "h": "<p>The sourcebook gives faction objectives only for these four factions. For other factions, re-roll a 61-66 result.</p>\n<p><b>Asterians</b></p><ul><li><b>A, Preservation of Life:</b> gain 1VP for each Infantry unit on either side that is still alive, or was teleported to safety, at the end of the game (max 3).</li><li><b>B, Embrace the Yahkan:</b> gain 1VP for each enemy unit destroyed in Assault (max 3).</li><li><b>C, Maintain the Balance:</b> if the first comparison of scores is a draw, the Asterian player gains 2VPs and the result is worked out again.</li></ul>\n<p><b>Enforcers</b></p><ul><li><b>A, And They Shall Know Fear:</b> gain 1VP for every enemy unit destroyed while grounded, or that flees after a recovery roll (max 3).</li><li><b>B, Bag and Tag:</b> randomly choose an enemy Infantry unit; it carries a key asset the Council needs. Destroy it in Assault to gain 3VPs.</li><li><b>C, No Loose Ends:</b> gain 1VP for each Infantry unit taken from its starting models to nothing by a single Shooting attack (max 3).</li></ul>\n<p><b>The Plague</b></p><ul><li><b>A, Infection:</b> every Infantry team destroyed in Assault by a unit with the Infection special rule adds 1VP (max 3).</li><li><b>B, Mindless Destruction:</b> all your Commanders may use the Sabotage Objective Specialised Order; gain 2VPs for every Strategic Asset they destroy.</li><li><b>C, Carnage:</b> gain 1VP for every turn in which at least 3 enemy units are destroyed in Assault (max 3).</li></ul>\n<p><b>Veer-Myn</b></p><ul><li><b>A, Surprise Attack:</b> gain 1VP for every enemy unit destroyed by a Veer-Myn Reserve unit on the turn it arrives.</li><li><b>B, Loot the Wreckage:</b> any enemy Vehicle destroyed but left on the table becomes a Strategic Asset; each one you claim at the end of the game is worth 1 bonus VP (max 3).</li><li><b>C, Sabotage:</b> all your Commanders may use the Sabotage Objective Specialised Order; gain 2VPs for every Strategic Asset they destroy.</li></ul>"
+    },
+    {
+     "m": "",
+     "t": "1. Violent Encounter",
+     "p": "P32",
+     "l": 1,
+     "h": "<p><i>Sometimes there is no real objective to a battle. Two forces stumble on each other while chasing their own goals, or one side just wants to kill the other. Either way, these pitched battles are always bloody.</i></p><p><b>Forces:</b> There are no restrictions for this mission.</p><p><b>Terrain:</b> There is no specific terrain requirement for this mission.</p><p><b>Deployment:</b> Two deployment zones 12\" deep on opposite table edges, with 24\" between them (see map).</p><p><b>First Activation:</b> The player with the Initiative may choose who goes first.</p><p><b>Game Length:</b> 6 Turns.</p><p><b>Primary Objectives:</b></p><ul><li>Kill Total: 1VP for every full 5% of the enemy's force that is destroyed.</li><li>Strategic Assets: 1VP for each Strategic Asset claimed.</li></ul><p><b>Secondary Objectives:</b> Each player rolls 3 secondary objectives.</p><blockquote>\"Tactical objectives are a fine thing. It gives the brass something to obsess and argue over while us sergeants go out there and win the fight for them.\" Gunnery Sergeant Martyna Polisnka, 4th Heavy Infantry, Mars Corp.</blockquote>",
+     "img": "ff-classic-violent-encounter.jpg"
+    },
+    {
+     "m": "",
+     "t": "2. Occupation",
+     "p": "P33",
+     "l": 1,
+     "h": "<p><i>Some points on the battlefield give an advantage to whoever holds them: a fortification, a supply dump, or just the top of a hill. Fights over them get messy, fast.</i></p><p><b>Forces:</b> There are no restrictions for this mission.</p><p><b>Terrain:</b> There is no specific terrain requirement for this mission.</p><p><b>Deployment:</b> Two deployment zones 12\" deep on opposite table edges, with 24\" between them (see map).</p><p><b>First Activation:</b> The player with the Initiative may choose who goes first.</p><p><b>Game Length:</b> 5 Turns.</p><p><b>Primary Objectives:</b></p><ul><li>Kill Total: 1VP for every full 10% of the enemy's force that is destroyed.</li><li>Strategic Assets: 2VPs for each Strategic Asset claimed.</li></ul><p><b>Secondary Objectives:</b> Each player rolls 3 secondary objectives.</p>",
+     "img": "ff-classic-occupation.jpg"
+    },
+    {
+     "m": "",
+     "t": "3. Take Back the Town",
+     "p": "P34",
+     "l": 1,
+     "h": "<p><i>With so many races living so close together, territorial disputes are common. A lost town, settlement or facility can always be won back, even if not by its original owners.</i></p><p><b>Forces:</b> There are no restrictions for this mission.</p><p><b>Terrain:</b> The battle is fought in a town with an urban theme. Use at least 12 pieces of defensible terrain on a 4' x 4' table, or 18 on a 6' x 4' table, spread out roughly as on the map. At least one piece in each deployment zone and at least four in no-man's land must be fortified terrain.</p><p><b>Deployment:</b> Two deployment zones 12\" deep on opposite edges, with a 24\" no-man's land between them (see map).</p><p><b>First Activation:</b> The player with the Initiative may choose who goes first.</p><p><b>Game Length:</b> 5 Turns.</p><p><b>Special Rules:</b></p><p>All Strategic Assets must be placed inside terrain pieces.</p><p><b>Primary Objectives:</b></p><ul><li>1VP for each terrain piece in no-man's land that you occupy at the end of the game.</li><li>3VPs for each terrain piece in the enemy deployment zone that you occupy at the end of the game.</li><li>Kill Total: 1VP for every full 10% of the enemy's force that is destroyed.</li><li>Strategic Assets: 1VP for each Strategic Asset claimed.</li></ul><p><b>Secondary Objectives:</b> Each player rolls 3 secondary objectives.</p>",
+     "img": "ff-classic-take-back-the-town.jpg"
+    },
+    {
+     "m": "",
+     "t": "4. Breakthrough",
+     "p": "P35",
+     "l": 1,
+     "h": "<p><i>Sometimes damage and ground do not matter. What matters is smashing through the enemy line to reach whatever lies beyond it, be it treasure, land or a way out.</i></p><p><b>Forces:</b> There are no restrictions for this mission. This mission has an Attacker and a Defender.</p><p><b>Terrain:</b> There is no specific terrain requirement for this mission.</p><p><b>Deployment:</b> Two deployment zones 12\" deep on opposite table edges, with 24\" between them (see map).</p><p><b>First Activation:</b> The player with the Initiative may choose who goes first.</p><p><b>Game Length:</b> 5 Turns.</p><p><b>Special Rules:</b></p><ul><li>Units may leave the table by the opponent's board edge with any Move action that brings them into contact with it. They do not count as destroyed.</li><li>The Defender may only bring Reserves on by their own board edge.</li></ul><p><b>Primary Objectives:</b></p><ul><li>1VP to the Attacker for each Infantry unit that leaves the table by the Defender's board edge (units inside a Transport do not count).</li><li>2VPs to the Attacker for each Commander in an Infantry unit that leaves the table by the Defender's board edge (not inside a Transport).</li><li>1VP to the Defender for each Attacking Infantry unit destroyed.</li><li>2VPs to the Defender for each Attacking Commander destroyed.</li><li>Kill Total: 1VP for every full 10% of the enemy's force that is destroyed.</li><li>Strategic Assets: 1VP for each Strategic Asset claimed.</li></ul><p><b>Secondary Objectives:</b> Each player rolls 3 secondary objectives.</p><blockquote>Jiva'pani watched the Dwarfs build their bulky walls. They raised a fort admirably fast, but why so ugly? All that metal would mean nothing once his Marionettes sprang from the shallow trenches beneath the Dwarfs' feet.</blockquote>",
+     "img": "ff-classic-breakthrough.jpg"
+    },
+    {
+     "m": "",
+     "t": "5. Last Stand",
+     "p": "P36",
+     "l": 1,
+     "h": "<p><i>Last stands are not about glory. They are about holding on while someone more important wins elsewhere. But that is exactly the kind of thing that wins wars.</i></p><p><b>Forces:</b> There are no restrictions for this mission. This mission has an Attacker and a Defender.</p><p><b>Terrain:</b> There is no specific terrain requirement for this mission.</p><p><b>Deployment:</b> Two deployment zones 12\" deep on opposite table edges, with 24\" between them (see map).</p><p><b>First Activation:</b> The player with the Initiative may choose who goes first.</p><p><b>Game Length:</b> 5 Turns.</p><p><b>Special Rules:</b></p><p>The Defender is buying time while their main force takes a more important objective elsewhere. From Turn 4, the Attacker realises this and may leave the table to meet the new threat, by the left or right board edge (the Defender chooses which at the start of Turn 4), with any Move action that brings a unit into contact with it. These units do not count as destroyed.</p><p><b>Primary Objectives:</b></p><ul><li>2VPs to the Attacker for each friendly unit that leaves the table in Turn 4.</li><li>1VP to the Attacker for each friendly unit that leaves the table in Turn 5 or later.</li><li>Kill Total: 1VP to the Attacker for every full 10% of the enemy's force that is destroyed.</li><li>Kill Total: 1VP to the Defender for every full 5% of the enemy's force that is destroyed.</li><li>Strategic Assets: 1VP for each Strategic Asset claimed.</li></ul><p><b>Secondary Objectives:</b> This mission does not use secondary objectives.</p>",
+     "img": "ff-classic-last-stand.jpg"
+    },
+    {
+     "m": "",
+     "t": "6. Ambush",
+     "p": "P37",
+     "l": 1,
+     "h": "<p><i>An ambush is desperate for both sides. The attacker must press the advantage fast, and the defender must fight with naked ferocity to break free before being overrun.</i></p><p><b>Forces:</b> There are no restrictions for this mission. This mission has an Attacker and a Defender.</p><p><b>Terrain:</b> There is no specific terrain requirement for this mission.</p><p><b>Deployment:</b> The Attacker deploys in two zones 6\" deep along opposite table edges. The Defender deploys in the centre, in a zone 12\" either side of the centre line and 6\" either side of the middle (see map). On a 6' x 4' table the Defender's zone extends to 18\" either side of the centre.</p><p><b>First Activation:</b> The Attacker may take the first Activation.</p><p><b>Game Length:</b> 5 Turns.</p><p><b>Special Rules:</b></p><ul><li>The Defender may not place any troops in reserve.</li><li>The centre of the board counts as the Defender's board edge for units that fall back.</li></ul><p><b>Primary Objectives:</b></p><ul><li>Kill Total: 1VP for every full 10% of the enemy's force that is destroyed.</li><li>Strategic Assets: 1VP for each Strategic Asset claimed.</li></ul><p><b>Secondary Objectives:</b> Each player rolls 3 secondary objectives.</p><blockquote>Orgoth crushed the communicator. \"Good news and bad news, boys. First: we're cut off. No support, no relief. We're going to have to fight our way out.\" One of the Commandos stood. \"What's the bad news, sarg?\"</blockquote>",
+     "img": "ff-classic-ambush.jpg"
     }
    ]
   }
